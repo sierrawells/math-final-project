@@ -1,0 +1,2470 @@
+cve_mun,nom_ent,nom_mun,pop_women,pop_men,pop_total
+01001,Aguascalientes,Aguascalientes,486917,462073,948990
+01002,Aguascalientes,Asientos,26275,25261,51536
+01003,Aguascalientes,Calvillo,29687,28563,58250
+01004,Aguascalientes,Cosío,8708,8292,17000
+01005,Aguascalientes,Jesús María,65710,64219,129929
+01006,Aguascalientes,Pabellón de Arteaga,24269,23377,47646
+01007,Aguascalientes,Rincón de Romos,29268,28101,57369
+01008,Aguascalientes,San José de Gracia,5020,4532,9552
+01009,Aguascalientes,Tepezalá,11371,11114,22485
+01010,Aguascalientes,El Llano,10407,10446,20853
+01011,Aguascalientes,San Francisco de los Romo,31292,30705,61997
+02001,Baja California,Ensenada,222500,221307,443807
+02002,Baja California,Mexicali,520544,529248,1049792
+02003,Baja California,Tecate,51310,57130,108440
+02004,Baja California,Tijuana,953783,968740,1922523
+02005,Baja California,Playas de Rosarito,62504,64386,126890
+02006,Baja California,San Quintín,57790,59778,117568
+03001,Baja California Sur,Comondú,36217,36804,73021
+03002,Baja California Sur,Mulegé,30951,33071,64022
+03003,Baja California Sur,La Paz,146438,145803,292241
+03008,Baja California Sur,Los Cabos,170167,180944,351111
+03009,Baja California Sur,Loreto,8795,9257,18052
+04001,Campeche,Calkiní,30062,29170,59232
+04002,Campeche,Campeche,152522,141555,294077
+04003,Campeche,Carmen,125802,123043,248845
+04004,Campeche,Champotón,39140,39030,78170
+04005,Campeche,Hecelchakán,16204,15713,31917
+04006,Campeche,Hopelchén,20812,21328,42140
+04007,Campeche,Palizada,4260,4423,8683
+04008,Campeche,Tenabo,5655,5797,11452
+04009,Campeche,Escárcega,30455,29468,59923
+04010,Campeche,Calakmul,15613,16101,31714
+04011,Campeche,Candelaria,23239,23674,46913
+04012,Campeche,Seybaplaya,7660,7637,15297
+05001,Coahuila de Zaragoza,Abasolo,487,535,1022
+05002,Coahuila de Zaragoza,Acuña,81115,81943,163058
+05003,Coahuila de Zaragoza,Allende,11610,11446,23056
+05004,Coahuila de Zaragoza,Arteaga,14623,14955,29578
+05005,Coahuila de Zaragoza,Candela,800,843,1643
+05006,Coahuila de Zaragoza,Castaños,14532,14596,29128
+05007,Coahuila de Zaragoza,Cuatro Ciénegas,6350,6365,12715
+05008,Coahuila de Zaragoza,Escobedo,1518,1529,3047
+05009,Coahuila de Zaragoza,Francisco I. Madero,29818,29217,59035
+05010,Coahuila de Zaragoza,Frontera,41200,41209,82409
+05011,Coahuila de Zaragoza,General Cepeda,5807,6091,11898
+05012,Coahuila de Zaragoza,Guerrero,760,883,1643
+05013,Coahuila de Zaragoza,Hidalgo,839,896,1735
+05014,Coahuila de Zaragoza,Jiménez,4645,4857,9502
+05015,Coahuila de Zaragoza,Juárez,798,786,1584
+05016,Coahuila de Zaragoza,Lamadrid,836,928,1764
+05017,Coahuila de Zaragoza,Matamoros,59645,58692,118337
+05018,Coahuila de Zaragoza,Monclova,119893,118058,237951
+05019,Coahuila de Zaragoza,Morelos,3993,3935,7928
+05020,Coahuila de Zaragoza,Múzquiz,35771,35856,71627
+05021,Coahuila de Zaragoza,Nadadores,3296,3243,6539
+05022,Coahuila de Zaragoza,Nava,16530,16599,33129
+05023,Coahuila de Zaragoza,Ocampo,4650,4992,9642
+05024,Coahuila de Zaragoza,Parras,21938,22534,44472
+05025,Coahuila de Zaragoza,Piedras Negras,87616,88711,176327
+05026,Coahuila de Zaragoza,Progreso,1605,1634,3239
+05027,Coahuila de Zaragoza,Ramos Arizpe,59521,62722,122243
+05028,Coahuila de Zaragoza,Sabinas,32574,32237,64811
+05029,Coahuila de Zaragoza,Sacramento,1229,1242,2471
+05030,Coahuila de Zaragoza,Saltillo,442166,437792,879958
+05031,Coahuila de Zaragoza,San Buenaventura,12484,12275,24759
+05032,Coahuila de Zaragoza,San Juan de Sabinas,21338,20922,42260
+05033,Coahuila de Zaragoza,San Pedro,51092,49949,101041
+05034,Coahuila de Zaragoza,Sierra Mojada,3217,3527,6744
+05035,Coahuila de Zaragoza,Torreón,369095,351753,720848
+05036,Coahuila de Zaragoza,Viesca,10075,10230,20305
+05037,Coahuila de Zaragoza,Villa Unión,3058,3130,6188
+05038,Coahuila de Zaragoza,Zaragoza,6578,6557,13135
+06001,Colima,Armería,13686,13940,27626
+06002,Colima,Colima,80893,76155,157048
+06003,Colima,Comala,10768,10893,21661
+06004,Colima,Coquimatlán,10353,10484,20837
+06005,Colima,Cuauhtémoc,15538,15729,31267
+06006,Colima,Ixtlahuacán,2736,2887,5623
+06007,Colima,Manzanillo,95914,95117,191031
+06008,Colima,Minatitlán,4997,5234,10231
+06009,Colima,Tecomán,58476,57829,116305
+06010,Colima,Villa de Álvarez,77408,72354,149762
+07001,Chiapas,Acacoyagua,8997,8997,17994
+07002,Chiapas,Acala,10773,10414,21187
+07003,Chiapas,Acapetahua,13714,13185,26899
+07004,Chiapas,Altamirano,18128,18032,36160
+07005,Chiapas,Amatán,12184,12328,24512
+07006,Chiapas,Amatenango de la Frontera,16307,15428,31735
+07007,Chiapas,Amatenango del Valle,5910,5373,11283
+07008,Chiapas,Angel Albino Corzo,16042,15905,31947
+07009,Chiapas,Arriaga,21181,19954,41135
+07010,Chiapas,Bejucal de Ocampo,3713,3652,7365
+07011,Chiapas,Bella Vista,10155,10002,20157
+07012,Chiapas,Berriozábal,32718,31914,64632
+07013,Chiapas,Bochil,19055,18208,37263
+07014,Chiapas,El Bosque,12562,11711,24273
+07015,Chiapas,Cacahoatán,25685,24427,50112
+07016,Chiapas,Catazajá,8737,8882,17619
+07017,Chiapas,Cintalapa,44429,43677,88106
+07018,Chiapas,Coapilla,5027,4873,9900
+07019,Chiapas,Comitán de Domínguez,86738,79440,166178
+07020,Chiapas,La Concordia,24787,25133,49920
+07021,Chiapas,Copainalá,11346,10846,22192
+07022,Chiapas,Chalchihuitán,11042,10873,21915
+07023,Chiapas,Chamula,55019,46948,101967
+07024,Chiapas,Chanal,6944,6734,13678
+07025,Chiapas,Chapultenango,3737,3735,7472
+07026,Chiapas,Chenalhó,24177,23194,47371
+07027,Chiapas,Chiapa de Corzo,56909,55166,112075
+07028,Chiapas,Chiapilla,3050,3106,6156
+07029,Chiapas,Chicoasén,2701,2701,5402
+07030,Chiapas,Chicomuselo,18646,18139,36785
+07031,Chiapas,Chilón,69945,67317,137262
+07032,Chiapas,Escuintla,15682,15214,30896
+07033,Chiapas,Francisco León,3572,3673,7245
+07034,Chiapas,Frontera Comalapa,41738,39159,80897
+07035,Chiapas,Frontera Hidalgo,7380,7176,14556
+07036,Chiapas,La Grandeza,3936,3765,7701
+07037,Chiapas,Huehuetán,18622,17711,36333
+07038,Chiapas,Huixtán,11711,11264,22975
+07039,Chiapas,Huitiupán,13898,13995,27893
+07040,Chiapas,Huixtla,27163,26079,53242
+07041,Chiapas,La Independencia,23832,22577,46409
+07042,Chiapas,Ixhuatán,5838,5539,11377
+07043,Chiapas,Ixtacomitán,5542,5419,10961
+07044,Chiapas,Ixtapa,14713,14286,28999
+07045,Chiapas,Ixtapangajoya,3162,3122,6284
+07046,Chiapas,Jiquipilas,20693,20370,41063
+07047,Chiapas,Jitotol,12539,12427,24966
+07048,Chiapas,Juárez,11035,10772,21807
+07049,Chiapas,Larráinzar,16055,15204,31259
+07050,Chiapas,La Libertad,2625,2607,5232
+07051,Chiapas,Mapastepec,23349,22781,46130
+07052,Chiapas,Las Margaritas,72136,68891,141027
+07053,Chiapas,Mazapa de Madero,4006,3895,7901
+07054,Chiapas,Mazatán,14233,14017,28250
+07055,Chiapas,Metapa,3120,2756,5876
+07056,Chiapas,Mitontic,7022,6733,13755
+07057,Chiapas,Motozintla,38973,37425,76398
+07058,Chiapas,Nicolás Ruíz,2325,2440,4765
+07059,Chiapas,Ocosingo,118892,115769,234661
+07060,Chiapas,Ocotepec,7209,6879,14088
+07061,Chiapas,Ocozocoautla de Espinosa,49327,48070,97397
+07062,Chiapas,Ostuacán,9281,9188,18469
+07063,Chiapas,Osumacinta,2004,1979,3983
+07064,Chiapas,Oxchuc,27418,27514,54932
+07065,Chiapas,Palenque,67189,65076,132265
+07066,Chiapas,Pantelhó,13441,12950,26391
+07067,Chiapas,Pantepec,6212,6054,12266
+07068,Chiapas,Pichucalco,16267,15652,31919
+07069,Chiapas,Pijijiapan,26082,25111,51193
+07070,Chiapas,El Porvenir,6159,6104,12263
+07071,Chiapas,Villa Comaltitlán,14719,15578,30297
+07072,Chiapas,Pueblo Nuevo Solistahuacán,15204,14432,29636
+07073,Chiapas,Rayón,5518,5348,10866
+07074,Chiapas,Reforma,22921,21908,44829
+07075,Chiapas,Las Rosas,14695,14134,28829
+07076,Chiapas,Sabanilla,14968,14921,29889
+07077,Chiapas,Salto de Agua,32405,31846,64251
+07078,Chiapas,San Cristóbal de las Casas,113582,102292,215874
+07079,Chiapas,San Fernando,20921,20872,41793
+07080,Chiapas,Siltepec,12911,13026,25937
+07081,Chiapas,Simojovel,27047,25888,52935
+07082,Chiapas,Sitalá,7894,7624,15518
+07083,Chiapas,Socoltenango,9679,9413,19092
+07084,Chiapas,Solosuchiapa,4217,4344,8561
+07085,Chiapas,Soyaló,5425,5465,10890
+07086,Chiapas,Suchiapa,12871,12756,25627
+07087,Chiapas,Suchiate,21191,20481,41672
+07088,Chiapas,Sunuapa,1133,1175,2308
+07089,Chiapas,Tapachula,182096,171610,353706
+07090,Chiapas,Tapalapa,2338,2209,4547
+07091,Chiapas,Tapilula,7030,6562,13592
+07092,Chiapas,Tecpatán,10762,10664,21426
+07093,Chiapas,Tenejapa,24854,23308,48162
+07094,Chiapas,Teopisca,25555,23944,49499
+07096,Chiapas,Tila,41804,41701,83505
+07097,Chiapas,Tonalá,46632,45281,91913
+07098,Chiapas,Totolapa,3571,3640,7211
+07099,Chiapas,La Trinitaria,42999,40112,83111
+07100,Chiapas,Tumbalá,19518,18507,38025
+07101,Chiapas,Tuxtla Gutiérrez,316623,287524,604147
+07102,Chiapas,Tuxtla Chico,21247,19777,41024
+07103,Chiapas,Tuzantán,15402,14900,30302
+07104,Chiapas,Tzimol,8442,8118,16560
+07105,Chiapas,Unión Juárez,8161,7847,16008
+07106,Chiapas,Venustiano Carranza,33793,33499,67292
+07107,Chiapas,Villa Corzo,33298,32345,65643
+07108,Chiapas,Villaflores,55728,53808,109536
+07109,Chiapas,Yajalón,20695,19590,40285
+07110,Chiapas,San Lucas,3734,3792,7526
+07111,Chiapas,Zinacantán,24258,21115,45373
+07112,Chiapas,San Juan Cancuc,19431,18517,37948
+07113,Chiapas,Aldama,4440,4040,8480
+07114,Chiapas,Benemérito de las Américas,11789,11814,23603
+07115,Chiapas,Maravilla Tenejapa,7382,7332,14714
+07116,Chiapas,Marqués de Comillas,6394,6498,12892
+07117,Chiapas,Montecristo de Guerrero,4197,4215,8412
+07118,Chiapas,San Andrés Duraznal,3119,2928,6047
+07119,Chiapas,Santiago el Pinar,2508,2451,4959
+07120,Chiapas,Capitán Luis Ángel Vidal,2041,2274,4315
+07121,Chiapas,Rincón Chamula San Pedro,4691,4027,8718
+07122,Chiapas,El Parral,7996,7591,15587
+07123,Chiapas,Emiliano Zapata,5412,5371,10783
+07124,Chiapas,Mezcalapa,12148,11699,23847
+07125,Chiapas,Honduras de la Sierra,5753,5897,11650
+08001,Chihuahua,Ahumada,7258,7377,14635
+08002,Chihuahua,Aldama,13205,12842,26047
+08003,Chihuahua,Allende,4231,4256,8487
+08004,Chihuahua,Aquiles Serdán,10850,13494,24344
+08005,Chihuahua,Ascensión,12862,13231,26093
+08006,Chihuahua,Bachíniva,2865,2942,5807
+08007,Chihuahua,Balleza,8298,8142,16440
+08008,Chihuahua,Batopilas de Manuel Gómez Morín,5673,5597,11270
+08009,Chihuahua,Bocoyna,12373,10978,23351
+08010,Chihuahua,Buenaventura,12637,12509,25146
+08011,Chihuahua,Camargo,25052,24447,49499
+08012,Chihuahua,Carichí,4117,3996,8113
+08013,Chihuahua,Casas Grandes,5790,6025,11815
+08014,Chihuahua,Coronado,975,1059,2034
+08015,Chihuahua,Coyame del Sotol,597,633,1230
+08016,Chihuahua,La Cruz,1823,1881,3704
+08017,Chihuahua,Cuauhtémoc,92221,88417,180638
+08018,Chihuahua,Cusihuiriachi,2439,2660,5099
+08019,Chihuahua,Chihuahua,480434,457240,937674
+08020,Chihuahua,Chínipas,3066,3156,6222
+08021,Chihuahua,Delicias,76679,73827,150506
+08022,Chihuahua,Dr. Belisario Domínguez,1212,1244,2456
+08023,Chihuahua,Galeana,3357,3299,6656
+08024,Chihuahua,Santa Isabel,1927,1864,3791
+08025,Chihuahua,Gómez Farías,3558,3465,7023
+08026,Chihuahua,Gran Morelos,1197,1251,2448
+08027,Chihuahua,Guachochi,25882,24298,50180
+08028,Chihuahua,Guadalupe,2104,2133,4237
+08029,Chihuahua,Guadalupe y Calvo,25336,25178,50514
+08030,Chihuahua,Guazapares,4091,4105,8196
+08031,Chihuahua,Guerrero,17771,17702,35473
+08032,Chihuahua,Hidalgo del Parral,60415,56247,116662
+08033,Chihuahua,Huejotitán,413,411,824
+08034,Chihuahua,Ignacio Zaragoza,2591,2605,5196
+08035,Chihuahua,Janos,5245,5760,11005
+08036,Chihuahua,Jiménez,20671,20188,40859
+08037,Chihuahua,Juárez,755473,756977,1512450
+08038,Chihuahua,Julimes,2463,2517,4980
+08039,Chihuahua,López,2005,2117,4122
+08040,Chihuahua,Madera,12738,12406,25144
+08041,Chihuahua,Maguarichi,681,621,1302
+08042,Chihuahua,Manuel Benavides,552,626,1178
+08043,Chihuahua,Matachí,1328,1414,2742
+08044,Chihuahua,Matamoros,2151,2163,4314
+08045,Chihuahua,Meoqui,22472,22381,44853
+08046,Chihuahua,Morelos,3601,3665,7266
+08047,Chihuahua,Moris,2113,2334,4447
+08048,Chihuahua,Namiquipa,11322,11390,22712
+08049,Chihuahua,Nonoava,1380,1377,2757
+08050,Chihuahua,Nuevo Casas Grandes,33614,32139,65753
+08051,Chihuahua,Ocampo,4017,4110,8127
+08052,Chihuahua,Ojinaga,12341,12193,24534
+08053,Chihuahua,Praxedis G. Guerrero,2512,2599,5111
+08054,Chihuahua,Riva Palacio,3802,3893,7695
+08055,Chihuahua,Rosales,8361,8415,16776
+08056,Chihuahua,Rosario,997,1082,2079
+08057,Chihuahua,San Francisco de Borja,1045,1152,2197
+08058,Chihuahua,San Francisco de Conchos,1295,1401,2696
+08059,Chihuahua,San Francisco del Oro,2520,2484,5004
+08060,Chihuahua,Santa Bárbara,5765,5817,11582
+08061,Chihuahua,Satevó,1609,1805,3414
+08062,Chihuahua,Saucillo,15034,14828,29862
+08063,Chihuahua,Temósachic,2654,2666,5320
+08064,Chihuahua,El Tule,722,726,1448
+08065,Chihuahua,Urique,8685,8358,17043
+08066,Chihuahua,Uruachi,3224,3288,6512
+08067,Chihuahua,Valle de Zaragoza,2356,2419,4775
+09002,Ciudad de México,Azcapotzalco,227255,204950,432205
+09003,Ciudad de México,Coyoacán,325337,289110,614447
+09004,Ciudad de México,Cuajimalpa de Morelos,113537,104149,217686
+09005,Ciudad de México,Gustavo A. Madero,609477,563874,1173351
+09006,Ciudad de México,Iztacalco,212343,192352,404695
+09007,Ciudad de México,Iztapalapa,947835,887651,1835486
+09008,Ciudad de México,La Magdalena Contreras,129335,118287,247622
+09009,Ciudad de México,Milpa Alta,78314,74371,152685
+09010,Ciudad de México,Álvaro Obregón,398130,361007,759137
+09011,Ciudad de México,Tláhuac,202123,190190,392313
+09012,Ciudad de México,Tlalpan,365051,334877,699928
+09013,Ciudad de México,Xochimilco,226726,215452,442178
+09014,Ciudad de México,Benito Juárez,232032,202121,434153
+09015,Ciudad de México,Cuauhtémoc,284933,260951,545884
+09016,Ciudad de México,Miguel Hidalgo,219003,195467,414470
+09017,Ciudad de México,Venustiano Carranza,233586,210118,443704
+10001,Durango,Canatlán,15803,15651,31454
+10002,Durango,Canelas,2111,2210,4321
+10003,Durango,Coneto de Comonfort,2020,2064,4084
+10004,Durango,Cuencamé,17440,17515,34955
+10005,Durango,Durango,353285,335412,688697
+10006,Durango,General Simón Bolívar,5057,4981,10038
+10007,Durango,Gómez Palacio,188213,184537,372750
+10008,Durango,Guadalupe Victoria,18635,18060,36695
+10009,Durango,Guanaceví,4716,5153,9869
+10010,Durango,Hidalgo,1907,1936,3843
+10011,Durango,Indé,2374,2374,4748
+10012,Durango,Lerdo,82457,80856,163313
+10013,Durango,Mapimí,13462,13470,26932
+10014,Durango,Mezquital,24725,23858,48583
+10015,Durango,Nazas,6369,6525,12894
+10016,Durango,Nombre de Dios,9552,9508,19060
+10017,Durango,Ocampo,3911,4092,8003
+10018,Durango,El Oro,5201,5183,10384
+10019,Durango,Otáez,2332,2592,4924
+10020,Durango,Pánuco de Coronado,6353,6303,12656
+10021,Durango,Peñón Blanco,5506,5612,11118
+10022,Durango,Poanas,13004,12619,25623
+10023,Durango,Pueblo Nuevo,25887,25382,51269
+10024,Durango,Rodeo,6314,6504,12818
+10025,Durango,San Bernardo,1308,1529,2837
+10026,Durango,San Dimas,8462,8871,17333
+10027,Durango,San Juan de Guadalupe,2630,2621,5251
+10028,Durango,San Juan del Río,6092,5921,12013
+10029,Durango,San Luis del Cordero,1037,1066,2103
+10030,Durango,San Pedro del Gallo,782,851,1633
+10031,Durango,Santa Clara,3373,3354,6727
+10032,Durango,Santiago Papasquiaro,24260,24947,49207
+10033,Durango,Súchil,3524,3393,6917
+10034,Durango,Tamazula,12794,13506,26300
+10035,Durango,Tepehuanes,5629,5749,11378
+10036,Durango,Tlahualilo,10606,10537,21143
+10037,Durango,Topia,4561,4759,9320
+10038,Durango,Vicente Guerrero,11996,11480,23476
+10039,Durango,Nuevo Ideal,14096,13885,27981
+11001,Guanajuato,Abasolo,47187,44853,92040
+11002,Guanajuato,Acámbaro,56489,52208,108697
+11003,Guanajuato,San Miguel de Allende,91538,83077,174615
+11004,Guanajuato,Apaseo el Alto,32842,30550,63392
+11005,Guanajuato,Apaseo el Grande,60630,57253,117883
+11006,Guanajuato,Atarjea,2713,2583,5296
+11007,Guanajuato,Celaya,268124,253045,521169
+11008,Guanajuato,Manuel Doblado,21463,19777,41240
+11009,Guanajuato,Comonfort,43483,38733,82216
+11010,Guanajuato,Coroneo,5813,5270,11083
+11011,Guanajuato,Cortazar,50393,47535,97928
+11012,Guanajuato,Cuerámaro,15990,14867,30857
+11013,Guanajuato,Doctor Mora,14257,13133,27390
+11014,Guanajuato,Dolores Hidalgo Cuna de la Independencia Nacional,86327,76711,163038
+11015,Guanajuato,Guanajuato,100462,94038,194500
+11016,Guanajuato,Huanímaro,11137,9991,21128
+11017,Guanajuato,Irapuato,302183,290770,592953
+11018,Guanajuato,Jaral del Progreso,19935,18847,38782
+11019,Guanajuato,Jerécuaro,25903,23614,49517
+11020,Guanajuato,León,874542,846673,1721215
+11021,Guanajuato,Moroleón,24559,22702,47261
+11022,Guanajuato,Ocampo,12881,13502,26383
+11023,Guanajuato,Pénjamo,80543,74417,154960
+11024,Guanajuato,Pueblo Nuevo,6482,5921,12403
+11025,Guanajuato,Purísima del Rincón,42508,41334,83842
+11026,Guanajuato,Romita,33513,32253,65766
+11027,Guanajuato,Salamanca,141139,132278,273417
+11028,Guanajuato,Salvatierra,48679,45447,94126
+11029,Guanajuato,San Diego de la Unión,21809,19245,41054
+11030,Guanajuato,San Felipe,61706,58087,119793
+11031,Guanajuato,San Francisco del Rincón,66889,63982,130871
+11032,Guanajuato,San José Iturbide,46139,43419,89558
+11033,Guanajuato,San Luis de la Paz,67884,60652,128536
+11034,Guanajuato,Santa Catarina,3030,2693,5723
+11035,Guanajuato,Santa Cruz de Juventino Rosas,43178,39162,82340
+11036,Guanajuato,Santiago Maravatío,3495,3219,6714
+11037,Guanajuato,Silao de la Victoria,103483,100073,203556
+11038,Guanajuato,Tarandacuao,5810,5494,11304
+11039,Guanajuato,Tarimoro,18505,17400,35905
+11040,Guanajuato,Tierra Blanca,10347,9660,20007
+11041,Guanajuato,Uriangato,31862,29632,61494
+11042,Guanajuato,Valle de Santiago,77750,72304,150054
+11043,Guanajuato,Victoria,11318,9935,21253
+11044,Guanajuato,Villagrán,33804,31987,65791
+11045,Guanajuato,Xichú,5873,5270,11143
+11046,Guanajuato,Yuriria,35883,32858,68741
+12001,Guerrero,Acapulco de Juárez,407772,371794,779566
+12002,Guerrero,Ahuacuotzingo,13443,11762,25205
+12003,Guerrero,Ajuchitlán del Progreso,19277,18378,37655
+12004,Guerrero,Alcozauca de Guerrero,11330,9895,21225
+12005,Guerrero,Alpoyeca,4111,3702,7813
+12006,Guerrero,Apaxtla,5709,5403,11112
+12007,Guerrero,Arcelia,17208,16059,33267
+12008,Guerrero,Atenango del Río,4735,4412,9147
+12009,Guerrero,Atlamajalcingo del Monte,3096,2715,5811
+12010,Guerrero,Atlixtac,14985,13506,28491
+12011,Guerrero,Atoyac de Álvarez,31201,29479,60680
+12012,Guerrero,Ayutla de los Libres,35645,33478,69123
+12013,Guerrero,Azoyú,7712,7387,15099
+12014,Guerrero,Benito Juárez,7874,7568,15442
+12015,Guerrero,Buenavista de Cuéllar,6732,6250,12982
+12016,Guerrero,Coahuayutla de José María Izazaga,6149,6259,12408
+12017,Guerrero,Cocula,7948,7631,15579
+12018,Guerrero,Copala,7479,6984,14463
+12019,Guerrero,Copalillo,8122,7476,15598
+12020,Guerrero,Copanatoyac,11618,10030,21648
+12021,Guerrero,Coyuca de Benítez,37541,35515,73056
+12022,Guerrero,Coyuca de Catalán,19529,19025,38554
+12023,Guerrero,Cuajinicuilapa,13443,13184,26627
+12024,Guerrero,Cualác,4098,3776,7874
+12025,Guerrero,Cuautepec,8755,8269,17024
+12026,Guerrero,Cuetzala del Progreso,4180,4092,8272
+12027,Guerrero,Cutzamala de Pinzón,10349,10188,20537
+12028,Guerrero,Chilapa de Álvarez,65981,57741,123722
+12029,Guerrero,Chilpancingo de los Bravo,148857,134497,283354
+12030,Guerrero,Florencio Villarreal,11343,10907,22250
+12031,Guerrero,General Canuto A. Neri,3223,3055,6278
+12032,Guerrero,General Heliodoro Castillo,19000,18254,37254
+12033,Guerrero,Huamuxtitlán,9196,8292,17488
+12034,Guerrero,Huitzuco de los Figueroa,19084,17509,36593
+12035,Guerrero,Iguala de la Independencia,80237,73936,154173
+12036,Guerrero,Igualapa,6140,5599,11739
+12037,Guerrero,Ixcateopan de Cuauhtémoc,3140,2998,6138
+12038,Guerrero,Zihuatanejo de Azueta,64564,61437,126001
+12039,Guerrero,Juan R. Escudero,13332,12761,26093
+12040,Guerrero,Leonardo Bravo,13560,12797,26357
+12041,Guerrero,Malinaltepec,15738,13887,29625
+12042,Guerrero,Mártir de Cuilapan,9926,8687,18613
+12043,Guerrero,Metlatónoc,10084,8775,18859
+12044,Guerrero,Mochitlán,6378,6024,12402
+12045,Guerrero,Olinalá,14937,13509,28446
+12046,Guerrero,Ometepec,35166,33041,68207
+12047,Guerrero,Pedro Ascencio Alquisiras,3724,3352,7076
+12048,Guerrero,Petatlán,22691,21892,44583
+12049,Guerrero,Pilcaya,6510,6243,12753
+12050,Guerrero,Pungarabato,19693,18789,38482
+12051,Guerrero,Quechultenango,18795,17348,36143
+12052,Guerrero,San Luis Acatlán,23627,22643,46270
+12053,Guerrero,San Marcos,25550,24574,50124
+12054,Guerrero,San Miguel Totolapan,12272,11867,24139
+12055,Guerrero,Taxco de Alarcón,55221,50365,105586
+12056,Guerrero,Tecoanapa,23475,22588,46063
+12057,Guerrero,Técpan de Galeana,32836,32401,65237
+12058,Guerrero,Teloloapan,28132,25685,53817
+12059,Guerrero,Tepecoacuilco de Trujano,15966,14840,30806
+12060,Guerrero,Tetipac,6954,6598,13552
+12061,Guerrero,Tixtla de Guerrero,22564,20607,43171
+12062,Guerrero,Tlacoachistlahuaca,12170,10611,22781
+12063,Guerrero,Tlacoapa,5359,4733,10092
+12064,Guerrero,Tlalchapa,5861,5820,11681
+12065,Guerrero,Tlalixtaquilla de Maldonado,3902,3700,7602
+12066,Guerrero,Tlapa de Comonfort,51104,45021,96125
+12067,Guerrero,Tlapehuala,11334,10875,22209
+12068,Guerrero,La Unión de Isidoro Montes de Oca,12988,13361,26349
+12069,Guerrero,Xalpatláhuac,6545,5421,11966
+12070,Guerrero,Xochihuehuetlán,4122,3740,7862
+12071,Guerrero,Xochistlahuaca,15631,14260,29891
+12072,Guerrero,Zapotitlán Tablas,6175,5829,12004
+12073,Guerrero,Zirándaro,8952,9079,18031
+12074,Guerrero,Zitlala,11926,10051,21977
+12075,Guerrero,Eduardo Neri,27401,25725,53126
+12076,Guerrero,Acatepec,20657,19540,40197
+12077,Guerrero,Marquelia,7253,7027,14280
+12078,Guerrero,Cochoapa el Grande,11312,9929,21241
+12079,Guerrero,José Joaquín de Herrera,9590,8791,18381
+12080,Guerrero,Juchitán,3741,3818,7559
+12081,Guerrero,Iliatenco,6113,5566,11679
+13001,Hidalgo,Acatlán,11563,10705,22268
+13002,Hidalgo,Acaxochitlán,24348,21717,46065
+13003,Hidalgo,Actopan,31925,29077,61002
+13004,Hidalgo,Agua Blanca de Iturbide,5400,4913,10313
+13005,Hidalgo,Ajacuba,9764,9108,18872
+13006,Hidalgo,Alfajayucan,9964,9198,19162
+13007,Hidalgo,Almoloya,6476,6070,12546
+13008,Hidalgo,Apan,24393,22288,46681
+13009,Hidalgo,El Arenal,10261,9575,19836
+13010,Hidalgo,Atitalaquia,16044,15481,31525
+13011,Hidalgo,Atlapexco,10301,9511,19812
+13012,Hidalgo,Atotonilco el Grande,15874,14261,30135
+13013,Hidalgo,Atotonilco de Tula,32056,30414,62470
+13014,Hidalgo,Calnali,8406,7744,16150
+13015,Hidalgo,Cardonal,10123,9308,19431
+13016,Hidalgo,Cuautepec de Hinojosa,31555,28866,60421
+13017,Hidalgo,Chapantongo,6690,6277,12967
+13018,Hidalgo,Chapulhuacán,11641,11262,22903
+13019,Hidalgo,Chilcuautla,9719,9190,18909
+13020,Hidalgo,Eloxochitlán,1354,1239,2593
+13021,Hidalgo,Emiliano Zapata,7837,7338,15175
+13022,Hidalgo,Epazoyucan,8406,7879,16285
+13023,Hidalgo,Francisco I. Madero,18952,17296,36248
+13024,Hidalgo,Huasca de Ocampo,9288,8319,17607
+13025,Hidalgo,Huautla,10812,9861,20673
+13026,Hidalgo,Huazalingo,6571,6195,12766
+13027,Hidalgo,Huehuetla,11830,11016,22846
+13028,Hidalgo,Huejutla de Reyes,65460,61321,126781
+13029,Hidalgo,Huichapan,24645,22780,47425
+13030,Hidalgo,Ixmiquilpan,52214,46440,98654
+13031,Hidalgo,Jacala de Ledezma,6430,5860,12290
+13032,Hidalgo,Jaltocán,5385,5138,10523
+13033,Hidalgo,Juárez Hidalgo,1525,1370,2895
+13034,Hidalgo,Lolotla,4897,4577,9474
+13035,Hidalgo,Metepec,6893,6185,13078
+13036,Hidalgo,San Agustín Metzquititlán,4867,4582,9449
+13037,Hidalgo,Metztitlán,10888,10074,20962
+13038,Hidalgo,Mineral del Chico,4577,4301,8878
+13039,Hidalgo,Mineral del Monte,7507,6817,14324
+13040,Hidalgo,La Misión,5062,4757,9819
+13041,Hidalgo,Mixquiahuala de Juárez,24597,22625,47222
+13042,Hidalgo,Molango de Escamilla,5893,5685,11578
+13043,Hidalgo,Nicolás Flores,3229,3036,6265
+13044,Hidalgo,Nopala de Villagrán,8711,8237,16948
+13045,Hidalgo,Omitlán de Juárez,4873,4422,9295
+13046,Hidalgo,San Felipe Orizatlán,19764,18728,38492
+13047,Hidalgo,Pacula,2518,2230,4748
+13048,Hidalgo,Pachuca de Soto,164772,149559,314331
+13049,Hidalgo,Pisaflores,9614,9109,18723
+13050,Hidalgo,Progreso de Obregón,12476,11165,23641
+13051,Hidalgo,Mineral de la Reforma,106490,96259,202749
+13052,Hidalgo,San Agustín Tlaxiaca,19941,18950,38891
+13053,Hidalgo,San Bartolo Tutotepec,8962,8737,17699
+13054,Hidalgo,San Salvador,18927,17869,36796
+13055,Hidalgo,Santiago de Anaya,9383,8946,18329
+13056,Hidalgo,Santiago Tulantepec de Lugo Guerrero,20915,18646,39561
+13057,Hidalgo,Singuilucan,7763,7379,15142
+13058,Hidalgo,Tasquillo,9295,8146,17441
+13059,Hidalgo,Tecozautla,19873,18137,38010
+13060,Hidalgo,Tenango de Doria,9108,8395,17503
+13061,Hidalgo,Tepeapulco,29305,26940,56245
+13062,Hidalgo,Tepehuacán de Guerrero,15667,15568,31235
+13063,Hidalgo,Tepeji del Río de Ocampo,46484,44062,90546
+13064,Hidalgo,Tepetitlán,5575,5255,10830
+13065,Hidalgo,Tetepango,6028,5740,11768
+13066,Hidalgo,Villa de Tezontepec,6706,6326,13032
+13067,Hidalgo,Tezontepec de Aldama,28045,27089,55134
+13068,Hidalgo,Tianguistengo,7322,7018,14340
+13069,Hidalgo,Tizayuca,86255,82047,168302
+13070,Hidalgo,Tlahuelilpan,9763,9304,19067
+13071,Hidalgo,Tlahuiltepa,4675,4411,9086
+13072,Hidalgo,Tlanalapa,5747,5366,11113
+13073,Hidalgo,Tlanchinol,19245,18477,37722
+13074,Hidalgo,Tlaxcoapan,14720,13906,28626
+13075,Hidalgo,Tolcayuca,11058,10304,21362
+13076,Hidalgo,Tula de Allende,59519,55588,115107
+13077,Hidalgo,Tulancingo de Bravo,88602,79767,168369
+13078,Hidalgo,Xochiatipan,9417,8843,18260
+13079,Hidalgo,Xochicoatlán,3561,3454,7015
+13080,Hidalgo,Yahualica,12614,12060,24674
+13081,Hidalgo,Zacualtipán de Ángeles,20018,18137,38155
+13082,Hidalgo,Zapotlán de Juárez,11101,10342,21443
+13083,Hidalgo,Zempoala,30000,27906,57906
+13084,Hidalgo,Zimapán,21028,18899,39927
+14001,Jalisco,Acatic,11792,11383,23175
+14002,Jalisco,Acatlán de Juárez,12006,13244,25250
+14003,Jalisco,Ahualulco de Mercado,11846,11784,23630
+14004,Jalisco,Amacueca,2967,2776,5743
+14005,Jalisco,Amatitán,8306,8184,16490
+14006,Jalisco,Ameca,30822,29564,60386
+14007,Jalisco,San Juanito de Escobedo,4713,4720,9433
+14008,Jalisco,Arandas,41117,39492,80609
+14009,Jalisco,El Arenal,10770,10345,21115
+14010,Jalisco,Atemajac de Brizuela,3911,3847,7758
+14011,Jalisco,Atengo,2766,2833,5599
+14012,Jalisco,Atenguillo,2121,2055,4176
+14013,Jalisco,Atotonilco el Alto,32438,31571,64009
+14014,Jalisco,Atoyac,4475,4214,8689
+14015,Jalisco,Autlán de Navarro,33045,31886,64931
+14016,Jalisco,Ayotlán,21188,20364,41552
+14017,Jalisco,Ayutla,6466,6414,12880
+14018,Jalisco,La Barca,35086,32851,67937
+14019,Jalisco,Bolaños,3541,3502,7043
+14020,Jalisco,Cabo Corrientes,5296,5644,10940
+14021,Jalisco,Casimiro Castillo,10354,10194,20548
+14022,Jalisco,Cihuatlán,20160,19979,40139
+14023,Jalisco,Zapotlán el Grande,58953,56188,115141
+14024,Jalisco,Cocula,14872,14395,29267
+14025,Jalisco,Colotlán,10207,9482,19689
+14026,Jalisco,Concepción de Buenos Aires,3136,3198,6334
+14027,Jalisco,Cuautitlán de García Barragán,9023,9347,18370
+14028,Jalisco,Cuautla,1109,1057,2166
+14029,Jalisco,Cuquío,9165,8655,17820
+14030,Jalisco,Chapala,28381,26815,55196
+14031,Jalisco,Chimaltitán,1646,1624,3270
+14032,Jalisco,Chiquilistlán,3008,2975,5983
+14033,Jalisco,Degollado,10963,10263,21226
+14034,Jalisco,Ejutla,974,1007,1981
+14035,Jalisco,Encarnación de Díaz,27472,25567,53039
+14036,Jalisco,Etzatlán,10227,9784,20011
+14037,Jalisco,El Grullo,13294,12626,25920
+14038,Jalisco,Guachinango,2045,2154,4199
+14039,Jalisco,Guadalajara,718632,666997,1385629
+14040,Jalisco,Hostotipaquillo,4364,4368,8732
+14041,Jalisco,Huejúcar,3013,2907,5920
+14042,Jalisco,Huejuquilla el Alto,5177,4838,10015
+14043,Jalisco,La Huerta,11632,11626,23258
+14044,Jalisco,Ixtlahuacán de los Membrillos,34547,33422,67969
+14045,Jalisco,Ixtlahuacán del Río,10489,9976,20465
+14046,Jalisco,Jalostotitlán,16666,16012,32678
+14047,Jalisco,Jamay,12430,12464,24894
+14048,Jalisco,Jesús María,10108,8874,18982
+14049,Jalisco,Jilotlán de los Dolores,4372,5053,9425
+14050,Jalisco,Jocotepec,23876,23229,47105
+14051,Jalisco,Juanacatlán,15596,15259,30855
+14052,Jalisco,Juchitlán,2865,2669,5534
+14053,Jalisco,Lagos de Moreno,88426,83977,172403
+14054,Jalisco,El Limón,2698,2670,5368
+14055,Jalisco,Magdalena,11192,10589,21781
+14056,Jalisco,Santa María del Oro,901,914,1815
+14057,Jalisco,La Manzanilla de la Paz,2097,2002,4099
+14058,Jalisco,Mascota,7412,7039,14451
+14059,Jalisco,Mazamitla,7283,6760,14043
+14060,Jalisco,Mexticacán,2860,2447,5307
+14061,Jalisco,Mezquitic,11468,10615,22083
+14062,Jalisco,Mixtlán,1821,1817,3638
+14063,Jalisco,Ocotlán,54275,51775,106050
+14064,Jalisco,Ojuelos de Jalisco,17330,16258,33588
+14065,Jalisco,Pihuamo,5712,5674,11386
+14066,Jalisco,Poncitlán,27279,26380,53659
+14067,Jalisco,Puerto Vallarta,145652,146187,291839
+14068,Jalisco,Villa Purificación,5608,5695,11303
+14069,Jalisco,Quitupan,4057,3677,7734
+14070,Jalisco,El Salto,111162,121690,232852
+14071,Jalisco,San Cristóbal de la Barranca,1459,1465,2924
+14072,Jalisco,San Diego de Alejandría,3870,3739,7609
+14073,Jalisco,San Juan de los Lagos,36502,35728,72230
+14074,Jalisco,San Julián,8741,8051,16792
+14075,Jalisco,San Marcos,1898,1893,3791
+14076,Jalisco,San Martín de Bolaños,1585,1510,3095
+14077,Jalisco,San Martín Hidalgo,14301,13801,28102
+14078,Jalisco,San Miguel el Alto,16416,15549,31965
+14079,Jalisco,Gómez Farías,8353,8078,16431
+14080,Jalisco,San Sebastián del Oeste,2451,2635,5086
+14081,Jalisco,Santa María de los Ángeles,1799,1716,3515
+14082,Jalisco,Sayula,19202,17984,37186
+14083,Jalisco,Tala,44173,43517,87690
+14084,Jalisco,Talpa de Allende,7503,7494,14997
+14085,Jalisco,Tamazula de Gordiano,19835,19120,38955
+14086,Jalisco,Tapalpa,10684,10561,21245
+14087,Jalisco,Tecalitlán,8449,8256,16705
+14088,Jalisco,Tecolotlán,8372,8231,16603
+14089,Jalisco,Techaluta de Montenegro,2061,2011,4072
+14090,Jalisco,Tenamaxtlán,3728,3574,7302
+14091,Jalisco,Teocaltiche,20680,19159,39839
+14092,Jalisco,Teocuitatlán de Corona,5544,5495,11039
+14093,Jalisco,Tepatitlán de Morelos,76480,73710,150190
+14094,Jalisco,Tequila,22462,21891,44353
+14095,Jalisco,Teuchitlán,4938,4709,9647
+14096,Jalisco,Tizapán el Alto,11579,11179,22758
+14097,Jalisco,Tlajomulco de Zúñiga,367408,360342,727750
+14098,Jalisco,San Pedro Tlaquepaque,348283,338844,687127
+14099,Jalisco,Tolimán,5654,5565,11219
+14100,Jalisco,Tomatlán,17872,18444,36316
+14101,Jalisco,Tonalá,288218,281695,569913
+14102,Jalisco,Tonaya,3063,2898,5961
+14103,Jalisco,Tonila,3796,3769,7565
+14104,Jalisco,Totatiche,2065,2115,4180
+14105,Jalisco,Tototlán,12011,11562,23573
+14106,Jalisco,Tuxcacuesco,2698,2784,5482
+14107,Jalisco,Tuxcueca,3455,3247,6702
+14108,Jalisco,Tuxpan,19166,18352,37518
+14109,Jalisco,Unión de San Antonio,9746,9323,19069
+14110,Jalisco,Unión de Tula,7115,6684,13799
+14111,Jalisco,Valle de Guadalupe,3358,3269,6627
+14112,Jalisco,Valle de Juárez,3161,2990,6151
+14113,Jalisco,San Gabriel,8351,8197,16548
+14114,Jalisco,Villa Corona,9573,9490,19063
+14115,Jalisco,Villa Guerrero,2763,2762,5525
+14116,Jalisco,Villa Hidalgo,10418,9670,20088
+14117,Jalisco,Cañadas de Obregón,2197,2191,4388
+14118,Jalisco,Yahualica de González Gallo,11681,10713,22394
+14119,Jalisco,Zacoalco de Torres,15110,15362,30472
+14120,Jalisco,Zapopan,755899,720592,1476491
+14121,Jalisco,Zapotiltic,17086,16627,33713
+14122,Jalisco,Zapotitlán de Vadillo,3692,3774,7466
+14123,Jalisco,Zapotlán del Rey,9780,9499,19279
+14124,Jalisco,Zapotlanejo,32924,31882,64806
+14125,Jalisco,San Ignacio Cerro Gordo,9427,8914,18341
+15001,México,Acambay de Ruíz Castañeda,35255,32617,67872
+15002,México,Acolman,85279,86228,171507
+15003,México,Aculco,25177,24089,49266
+15004,México,Almoloya de Alquisiras,8052,7281,15333
+15005,México,Almoloya de Juárez,87457,87130,174587
+15006,México,Almoloya del Río,6544,6150,12694
+15007,México,Amanalco,12141,11534,23675
+15008,México,Amatepec,12997,12247,25244
+15009,México,Amecameca,28001,25440,53441
+15010,México,Apaxco,16265,15633,31898
+15011,México,Atenco,38437,37052,75489
+15012,México,Atizapán,6697,6287,12984
+15013,México,Atizapán de Zaragoza,270245,253429,523674
+15014,México,Atlacomulco,57166,52218,109384
+15015,México,Atlautla,16315,15585,31900
+15016,México,Axapusco,14841,14287,29128
+15017,México,Ayapango,5243,4810,10053
+15018,México,Calimaya,35101,33388,68489
+15019,México,Capulhuac,19143,17778,36921
+15020,México,Coacalco de Berriozábal,152337,141107,293444
+15021,México,Coatepec Harinas,20083,18560,38643
+15022,México,Cocotitlán,7757,7350,15107
+15023,México,Coyotepec,20893,19992,40885
+15024,México,Cuautitlán,91181,87666,178847
+15025,México,Chalco,206928,193129,400057
+15026,México,Chapa de Mota,16213,15524,31737
+15027,México,Chapultepec,6607,6165,12772
+15028,México,Chiautla,15377,14668,30045
+15029,México,Chicoloapan,103555,97195,200750
+15030,México,Chiconcuac,14144,13548,27692
+15031,México,Chimalhuacán,360622,344571,705193
+15032,México,Donato Guerra,19045,18391,37436
+15033,México,Ecatepec de Morelos,846803,798549,1645352
+15034,México,Ecatzingo,5506,5321,10827
+15035,México,Huehuetoca,83228,80016,163244
+15036,México,Hueypoxtla,23649,23108,46757
+15037,México,Huixquilucan,148499,136466,284965
+15038,México,Isidro Fabela,6112,5817,11929
+15039,México,Ixtapaluca,279128,263083,542211
+15040,México,Ixtapan de la Sal,19235,17676,36911
+15041,México,Ixtapan del Oro,3260,3215,6475
+15042,México,Ixtlahuaca,83364,76775,160139
+15043,México,Xalatlaco,15735,14952,30687
+15044,México,Jaltenco,14572,13645,28217
+15045,México,Jilotepec,44861,42810,87671
+15046,México,Jilotzingo,10158,9719,19877
+15047,México,Jiquipilco,40362,36464,76826
+15048,México,Jocotitlán,36019,33245,69264
+15049,México,Joquicingo,7885,7543,15428
+15050,México,Juchitepec,13973,13143,27116
+15051,México,Lerma,86359,83968,170327
+15052,México,Malinalco,14322,13833,28155
+15053,México,Melchor Ocampo,31313,29907,61220
+15054,México,Metepec,126310,115997,242307
+15055,México,Mexicaltzingo,7054,6753,13807
+15056,México,Morelos,17194,15970,33164
+15057,México,Naucalpan de Juárez,431939,402495,834434
+15058,México,Nezahualcóyotl,557286,519922,1077208
+15059,México,Nextlalpan,29094,27988,57082
+15060,México,Nicolás Romero,220827,209774,430601
+15061,México,Nopaltepec,5261,5090,10351
+15062,México,Ocoyoacac,36882,35221,72103
+15063,México,Ocuilan,18578,17645,36223
+15064,México,El Oro,19019,17918,36937
+15065,México,Otumba,18134,18197,36331
+15066,México,Otzoloapan,2494,2397,4891
+15067,México,Otzolotepec,45336,43447,88783
+15068,México,Ozumba,16033,14752,30785
+15069,México,Papalotla,2524,2338,4862
+15070,México,La Paz,155886,148202,304088
+15071,México,Polotitlán,7656,7329,14985
+15072,México,Rayón,8223,7749,15972
+15073,México,San Antonio la Isla,16541,15421,31962
+15074,México,San Felipe del Progreso,75596,69328,144924
+15075,México,San Martín de las Pirámides,14914,14268,29182
+15076,México,San Mateo Atenco,49937,47481,97418
+15077,México,San Simón de Guerrero,3439,3253,6692
+15078,México,Santo Tomás,4893,4836,9729
+15079,México,Soyaniquilpan de Juárez,7220,7103,14323
+15080,México,Sultepec,12707,11438,24145
+15081,México,Tecámac,281983,265520,547503
+15082,México,Tejupilco,41274,38008,79282
+15083,México,Temamatla,7202,6928,14130
+15084,México,Temascalapa,22219,21374,43593
+15085,México,Temascalcingo,34517,31897,66414
+15086,México,Temascaltepec,17825,17189,35014
+15087,México,Temoaya,54234,51532,105766
+15088,México,Tenancingo,53450,51227,104677
+15089,México,Tenango del Aire,5807,5552,11359
+15090,México,Tenango del Valle,46028,44490,90518
+15091,México,Teoloyucan,33520,31939,65459
+15092,México,Teotihuacán,30312,28195,58507
+15093,México,Tepetlaoxtoc,16658,15906,32564
+15094,México,Tepetlixpa,10554,9946,20500
+15095,México,Tepotzotlán,52988,50708,103696
+15096,México,Tequixquiac,20160,19329,39489
+15097,México,Texcaltitlán,9537,8945,18482
+15098,México,Texcalyacac,2915,2821,5736
+15099,México,Texcoco,142622,134940,277562
+15100,México,Tezoyuca,23807,23237,47044
+15101,México,Tianguistenco,43412,40847,84259
+15102,México,Timilpan,8553,7861,16414
+15103,México,Tlalmanalco,25622,23574,49196
+15104,México,Tlalnepantla de Baz,345185,327017,672202
+15105,México,Tlatlaya,16136,15626,31762
+15106,México,Toluca,471435,439173,910608
+15107,México,Tonatico,6677,6235,12912
+15108,México,Tultepec,80513,77132,157645
+15109,México,Tultitlán,264703,251638,516341
+15110,México,Valle de Bravo,31514,30076,61590
+15111,México,Villa de Allende,27381,25894,53275
+15112,México,Villa del Carbón,25931,25567,51498
+15113,México,Villa Guerrero,35227,33859,69086
+15114,México,Villa Victoria,55057,53139,108196
+15115,México,Xonacatlán,27875,26758,54633
+15116,México,Zacazonapan,2533,2576,5109
+15117,México,Zacualpan,7066,6456,13522
+15118,México,Zinacantepec,104366,99506,203872
+15119,México,Zumpahuacán,9745,9088,18833
+15120,México,Zumpango,143484,136971,280455
+15121,México,Cuautitlán Izcalli,286207,268956,555163
+15122,México,Valle de Chalco Solidaridad,201057,190674,391731
+15123,México,Luvianos,14735,14087,28822
+15124,México,San José del Rincón,51049,49033,100082
+15125,México,Tonanitla,7630,7253,14883
+16001,Michoacán de Ocampo,Acuitzio,5808,5493,11301
+16002,Michoacán de Ocampo,Aguililla,7419,7335,14754
+16003,Michoacán de Ocampo,Álvaro Obregón,11776,11224,23000
+16004,Michoacán de Ocampo,Angamacutiro,7748,7195,14943
+16005,Michoacán de Ocampo,Angangueo,5618,5274,10892
+16006,Michoacán de Ocampo,Apatzingán,64038,62153,126191
+16007,Michoacán de Ocampo,Aporo,1862,1667,3529
+16008,Michoacán de Ocampo,Aquila,12247,12429,24676
+16009,Michoacán de Ocampo,Ario,18436,17832,36268
+16010,Michoacán de Ocampo,Arteaga,10274,10058,20332
+16011,Michoacán de Ocampo,Briseñas,6011,5670,11681
+16012,Michoacán de Ocampo,Buenavista,22531,23007,45538
+16013,Michoacán de Ocampo,Carácuaro,4565,4611,9176
+16014,Michoacán de Ocampo,Coahuayana,8298,8724,17022
+16015,Michoacán de Ocampo,Coalcomán de Vázquez Pallares,9843,9790,19633
+16016,Michoacán de Ocampo,Coeneo,11042,9923,20965
+16017,Michoacán de Ocampo,Contepec,18126,16944,35070
+16018,Michoacán de Ocampo,Copándaro,4891,4593,9484
+16019,Michoacán de Ocampo,Cotija,10418,9780,20198
+16020,Michoacán de Ocampo,Cuitzeo,15606,14304,29910
+16021,Michoacán de Ocampo,Charapan,7103,6436,13539
+16022,Michoacán de Ocampo,Charo,11516,13622,25138
+16023,Michoacán de Ocampo,Chavinda,5349,5068,10417
+16024,Michoacán de Ocampo,Cherán,10633,9953,20586
+16025,Michoacán de Ocampo,Chilchota,20897,19663,40560
+16026,Michoacán de Ocampo,Chinicuila,2289,2484,4773
+16027,Michoacán de Ocampo,Chucándiro,2557,2387,4944
+16028,Michoacán de Ocampo,Churintzio,2706,2527,5233
+16029,Michoacán de Ocampo,Churumuco,6328,6014,12342
+16030,Michoacán de Ocampo,Ecuandureo,6299,5551,11850
+16031,Michoacán de Ocampo,Epitacio Huerta,8343,7769,16112
+16032,Michoacán de Ocampo,Erongarícuaro,8085,7630,15715
+16033,Michoacán de Ocampo,Gabriel Zamora,10875,10591,21466
+16034,Michoacán de Ocampo,Hidalgo,65098,60614,125712
+16035,Michoacán de Ocampo,La Huacana,15454,15173,30627
+16036,Michoacán de Ocampo,Huandacareo,6070,5574,11644
+16037,Michoacán de Ocampo,Huaniqueo,4207,3738,7945
+16038,Michoacán de Ocampo,Huetamo,21309,20664,41973
+16039,Michoacán de Ocampo,Huiramba,4671,4344,9015
+16040,Michoacán de Ocampo,Indaparapeo,9387,8998,18385
+16041,Michoacán de Ocampo,Irimbo,8372,7671,16043
+16042,Michoacán de Ocampo,Ixtlán,7285,7017,14302
+16043,Michoacán de Ocampo,Jacona,35442,33339,68781
+16044,Michoacán de Ocampo,Jiménez,6665,6281,12946
+16045,Michoacán de Ocampo,Jiquilpan,18922,17236,36158
+16046,Michoacán de Ocampo,Juárez,7620,7316,14936
+16047,Michoacán de Ocampo,Jungapeo,10002,9832,19834
+16048,Michoacán de Ocampo,Lagunillas,2932,2813,5745
+16049,Michoacán de Ocampo,Madero,9457,9629,19086
+16050,Michoacán de Ocampo,Maravatío,46120,43191,89311
+16051,Michoacán de Ocampo,Marcos Castellanos,7241,6742,13983
+16052,Michoacán de Ocampo,Lázaro Cárdenas,98519,97484,196003
+16053,Michoacán de Ocampo,Morelia,441924,407129,849053
+16054,Michoacán de Ocampo,Morelos,4196,3787,7983
+16055,Michoacán de Ocampo,Múgica,23329,22403,45732
+16056,Michoacán de Ocampo,Nahuatzen,16636,15962,32598
+16057,Michoacán de Ocampo,Nocupétaro,4165,4031,8196
+16058,Michoacán de Ocampo,Nuevo Parangaricutiro,10668,10313,20981
+16059,Michoacán de Ocampo,Nuevo Urecho,4471,4556,9027
+16060,Michoacán de Ocampo,Numarán,4841,4596,9437
+16061,Michoacán de Ocampo,Ocampo,12572,12202,24774
+16062,Michoacán de Ocampo,Pajacuarán,10818,10210,21028
+16063,Michoacán de Ocampo,Panindícuaro,7713,7176,14889
+16064,Michoacán de Ocampo,Parácuaro,13360,13472,26832
+16065,Michoacán de Ocampo,Paracho,20402,19255,39657
+16066,Michoacán de Ocampo,Pátzcuaro,51162,47220,98382
+16067,Michoacán de Ocampo,Penjamillo,8761,7860,16621
+16068,Michoacán de Ocampo,Peribán,14616,14773,29389
+16069,Michoacán de Ocampo,La Piedad,55009,51481,106490
+16070,Michoacán de Ocampo,Purépero,7910,7593,15503
+16071,Michoacán de Ocampo,Puruándiro,35949,33311,69260
+16072,Michoacán de Ocampo,Queréndaro,7151,6810,13961
+16073,Michoacán de Ocampo,Quiroga,14253,12923,27176
+16074,Michoacán de Ocampo,Cojumatlán de Régules,5232,5321,10553
+16075,Michoacán de Ocampo,Los Reyes,40177,38758,78935
+16076,Michoacán de Ocampo,Sahuayo,40580,37897,78477
+16077,Michoacán de Ocampo,San Lucas,8927,8750,17677
+16078,Michoacán de Ocampo,Santa Ana Maya,6695,6117,12812
+16079,Michoacán de Ocampo,Salvador Escalante,25494,24402,49896
+16080,Michoacán de Ocampo,Senguio,10408,9425,19833
+16081,Michoacán de Ocampo,Susupuato,4617,4459,9076
+16082,Michoacán de Ocampo,Tacámbaro,40574,38966,79540
+16083,Michoacán de Ocampo,Tancítaro,16717,16736,33453
+16084,Michoacán de Ocampo,Tangamandapio,16230,15486,31716
+16085,Michoacán de Ocampo,Tangancícuaro,18074,17182,35256
+16086,Michoacán de Ocampo,Tanhuato,8031,7503,15534
+16087,Michoacán de Ocampo,Taretan,7913,7676,15589
+16088,Michoacán de Ocampo,Tarímbaro,58764,55749,114513
+16089,Michoacán de Ocampo,Tepalcatepec,12064,12010,24074
+16090,Michoacán de Ocampo,Tingambato,8389,7936,16325
+16091,Michoacán de Ocampo,Tingüindín,7759,7175,14934
+16092,Michoacán de Ocampo,Tiquicheo de Nicolás Romero,6544,6292,12836
+16093,Michoacán de Ocampo,Tlalpujahua,15143,13413,28556
+16094,Michoacán de Ocampo,Tlazazalca,3308,3112,6420
+16095,Michoacán de Ocampo,Tocumbo,6250,6075,12325
+16096,Michoacán de Ocampo,Tumbiscatío,2958,3013,5971
+16097,Michoacán de Ocampo,Turicato,14913,14143,29056
+16098,Michoacán de Ocampo,Tuxpan,13264,12493,25757
+16099,Michoacán de Ocampo,Tuzantla,7285,7044,14329
+16100,Michoacán de Ocampo,Tzintzuntzan,7778,7133,14911
+16101,Michoacán de Ocampo,Tzitzio,4428,4427,8855
+16102,Michoacán de Ocampo,Uruapan,184476,172310,356786
+16103,Michoacán de Ocampo,Venustiano Carranza,12228,11241,23469
+16104,Michoacán de Ocampo,Villamar,8233,7631,15864
+16105,Michoacán de Ocampo,Vista Hermosa,10623,10359,20982
+16106,Michoacán de Ocampo,Yurécuaro,16632,15671,32303
+16107,Michoacán de Ocampo,Zacapu,39943,36886,76829
+16108,Michoacán de Ocampo,Zamora,106041,98819,204860
+16109,Michoacán de Ocampo,Zináparo,1679,1553,3232
+16110,Michoacán de Ocampo,Zinapécuaro,25345,23660,49005
+16111,Michoacán de Ocampo,Ziracuaretiro,9341,9061,18402
+16112,Michoacán de Ocampo,Zitácuaro,81603,75453,157056
+16113,Michoacán de Ocampo,José Sixto Verduzco,13629,12584,26213
+17001,Morelos,Amacuzac,9149,8449,17598
+17002,Morelos,Atlatlahucan,12966,12266,25232
+17003,Morelos,Axochiapan,19886,19288,39174
+17004,Morelos,Ayala,46292,43542,89834
+17005,Morelos,Coatlán del Río,5782,4738,10520
+17006,Morelos,Cuautla,97335,89783,187118
+17007,Morelos,Cuernavaca,199747,178729,378476
+17008,Morelos,Emiliano Zapata,55045,52008,107053
+17009,Morelos,Huitzilac,12539,11976,24515
+17010,Morelos,Jantetelco,9404,8998,18402
+17011,Morelos,Jiutepec,112238,103119,215357
+17012,Morelos,Jojutla,29862,27820,57682
+17013,Morelos,Jonacatepec de Leandro Valle,8618,8076,16694
+17014,Morelos,Mazatepec,5050,4603,9653
+17015,Morelos,Miacatlán,8041,7761,15802
+17016,Morelos,Ocuituco,9794,9425,19219
+17017,Morelos,Puente de Ixtla,20948,19070,40018
+17018,Morelos,Temixco,63277,58986,122263
+17019,Morelos,Tepalcingo,14281,13841,28122
+17020,Morelos,Tepoztlán,28145,26842,54987
+17021,Morelos,Tetecala,3924,3693,7617
+17022,Morelos,Tetela del Volcán,7549,7304,14853
+17023,Morelos,Tlalnepantla,3962,3981,7943
+17024,Morelos,Tlaltizapán de Zapata,26874,25525,52399
+17025,Morelos,Tlaquiltenango,17329,16460,33789
+17026,Morelos,Tlayacapan,9779,9629,19408
+17027,Morelos,Totolapan,6548,6202,12750
+17028,Morelos,Xochitepec,36629,36910,73539
+17029,Morelos,Yautepec,54681,51099,105780
+17030,Morelos,Yecapixtla,28433,27650,56083
+17031,Morelos,Zacatepec,18862,17232,36094
+17032,Morelos,Zacualpan de Amilpas,5108,4857,9965
+17033,Morelos,Temoac,8664,7910,16574
+17034,Morelos,Coatetelco,5877,5470,11347
+17035,Morelos,Xoxocotla,13924,13881,27805
+17036,Morelos,Hueyapan,4131,3724,7855
+18001,Nayarit,Acaponeta,18617,18615,37232
+18002,Nayarit,Ahuacatlán,7754,7639,15393
+18003,Nayarit,Amatlán de Cañas,5668,5868,11536
+18004,Nayarit,Compostela,38866,38570,77436
+18005,Nayarit,Huajicori,5998,6232,12230
+18006,Nayarit,Ixtlán del Río,15155,14144,29299
+18007,Nayarit,Jala,9768,9553,19321
+18008,Nayarit,Xalisco,33507,31722,65229
+18009,Nayarit,Del Nayar,24089,23461,47550
+18010,Nayarit,Rosamorada,16484,17083,33567
+18011,Nayarit,Ruíz,11977,12119,24096
+18012,Nayarit,San Blas,20241,21277,41518
+18013,Nayarit,San Pedro Lagunillas,3761,3922,7683
+18014,Nayarit,Santa María del Oro,12362,12549,24911
+18015,Nayarit,Santiago Ixcuintla,46515,47466,93981
+18016,Nayarit,Tecuala,18293,18842,37135
+18017,Nayarit,Tepic,218832,207092,425924
+18018,Nayarit,Tuxpan,15092,14972,30064
+18019,Nayarit,La Yesca,6861,6858,13719
+18020,Nayarit,Bahía de Banderas,93338,94294,187632
+19001,Nuevo León,Abasolo,1532,1442,2974
+19002,Nuevo León,Agualeguas,1692,1690,3382
+19003,Nuevo León,Los Aldamas,708,699,1407
+19004,Nuevo León,Allende,17460,17829,35289
+19005,Nuevo León,Anáhuac,9178,8852,18030
+19006,Nuevo León,Apodaca,324951,331513,656464
+19007,Nuevo León,Aramberri,7325,7667,14992
+19008,Nuevo León,Bustamante,1837,1824,3661
+19009,Nuevo León,Cadereyta Jiménez,59960,62377,122337
+19010,Nuevo León,El Carmen,51595,52883,104478
+19011,Nuevo León,Cerralvo,3633,3707,7340
+19012,Nuevo León,Ciénega de Flores,33541,35206,68747
+19013,Nuevo León,China,4969,4961,9930
+19014,Nuevo León,Doctor Arroyo,18028,18060,36088
+19015,Nuevo León,Doctor Coss,703,657,1360
+19016,Nuevo León,Doctor González,1584,1672,3256
+19017,Nuevo León,Galeana,20459,20444,40903
+19018,Nuevo León,García,196497,200708,397205
+19019,Nuevo León,San Pedro Garza García,69583,62586,132169
+19020,Nuevo León,General Bravo,2710,2796,5506
+19021,Nuevo León,General Escobedo,239052,242161,481213
+19022,Nuevo León,General Terán,6994,7115,14109
+19023,Nuevo León,General Treviño,918,890,1808
+19024,Nuevo León,General Zaragoza,3058,3224,6282
+19025,Nuevo León,General Zuazua,50305,51844,102149
+19026,Nuevo León,Guadalupe,324150,318993,643143
+19027,Nuevo León,Los Herreras,970,989,1959
+19028,Nuevo León,Higueras,662,724,1386
+19029,Nuevo León,Hualahuises,3546,3480,7026
+19030,Nuevo León,Iturbide,1582,1716,3298
+19031,Nuevo León,Juárez,233806,237717,471523
+19032,Nuevo León,Lampazos de Naranjo,2694,2657,5351
+19033,Nuevo León,Linares,42788,41878,84666
+19034,Nuevo León,Marín,2480,2639,5119
+19035,Nuevo León,Melchor Ocampo,719,764,1483
+19036,Nuevo León,Mier y Noriega,3857,3795,7652
+19037,Nuevo León,Mina,2992,3056,6048
+19038,Nuevo León,Montemorelos,33859,33569,67428
+19039,Nuevo León,Monterrey,578189,564805,1142994
+19040,Nuevo León,Parás,449,457,906
+19041,Nuevo León,Pesquería,71620,76004,147624
+19042,Nuevo León,Los Ramones,2613,2776,5389
+19043,Nuevo León,Rayones,1147,1230,2377
+19044,Nuevo León,Sabinas Hidalgo,17674,17035,34709
+19045,Nuevo León,Salinas Victoria,42631,44135,86766
+19046,Nuevo León,San Nicolás de los Garza,209241,202958,412199
+19047,Nuevo León,Hidalgo,8004,8082,16086
+19048,Nuevo León,Santa Catarina,153705,152617,306322
+19049,Nuevo León,Santiago,23324,23460,46784
+19050,Nuevo León,Vallecillo,732,820,1552
+19051,Nuevo León,Villaldama,1786,1787,3573
+20001,Oaxaca,Abejones,481,360,841
+20002,Oaxaca,Acatlán de Pérez Figueroa,23187,21980,45167
+20003,Oaxaca,Asunción Cacalotepec,1318,1229,2547
+20004,Oaxaca,Asunción Cuyotepeji,584,523,1107
+20005,Oaxaca,Asunción Ixtaltepec,7711,7550,15261
+20006,Oaxaca,Asunción Nochixtlán,10887,9577,20464
+20007,Oaxaca,Asunción Ocotlán,1304,1091,2395
+20008,Oaxaca,Asunción Tlacolulita,379,355,734
+20009,Oaxaca,Ayotzintepec,3574,3283,6857
+20010,Oaxaca,El Barrio de la Soledad,6972,6502,13474
+20011,Oaxaca,Calihualá,712,690,1402
+20012,Oaxaca,Candelaria Loxicha,5716,5450,11166
+20013,Oaxaca,Ciénega de Zimatlán,1579,1464,3043
+20014,Oaxaca,Ciudad Ixtepec,14783,13299,28082
+20015,Oaxaca,Coatecas Altas,2829,2527,5356
+20016,Oaxaca,Coicoyán de las Flores,5103,4460,9563
+20017,Oaxaca,La Compañía,1906,1701,3607
+20018,Oaxaca,Concepción Buenavista,377,375,752
+20019,Oaxaca,Concepción Pápalo,1378,1376,2754
+20020,Oaxaca,Constancia del Rosario,2672,2175,4847
+20021,Oaxaca,Cosolapa,7642,6846,14488
+20022,Oaxaca,Cosoltepec,418,385,803
+20023,Oaxaca,Cuilápam de Guerrero,14019,12863,26882
+20024,Oaxaca,Cuyamecalco Villa de Zaragoza,1797,1847,3644
+20025,Oaxaca,Chahuites,5787,5569,11356
+20026,Oaxaca,Chalcatongo de Hidalgo,4798,4237,9035
+20027,Oaxaca,Chiquihuitlán de Benito Juárez,1185,994,2179
+20028,Oaxaca,Heroica Ciudad de Ejutla de Crespo,12069,11079,23148
+20029,Oaxaca,Eloxochitlán de Flores Magón,2220,1995,4215
+20030,Oaxaca,El Espinal,4491,4239,8730
+20031,Oaxaca,Tamazulápam del Espíritu Santo,3981,3204,7185
+20032,Oaxaca,Fresnillo de Trujano,539,538,1077
+20033,Oaxaca,Guadalupe Etla,1532,1397,2929
+20034,Oaxaca,Guadalupe de Ramírez,674,614,1288
+20035,Oaxaca,Guelatao de Juárez,332,325,657
+20036,Oaxaca,Guevea de Humboldt,2771,2485,5256
+20037,Oaxaca,Mesones Hidalgo,2373,2051,4424
+20038,Oaxaca,Villa Hidalgo,985,900,1885
+20039,Oaxaca,Heroica Ciudad de Huajuapan de León,41151,37162,78313
+20040,Oaxaca,Huautepec,3408,2977,6385
+20041,Oaxaca,Huautla de Jiménez,17082,14628,31710
+20042,Oaxaca,Ixtlán de Juárez,4349,4036,8385
+20043,Oaxaca,Juchitán de Zaragoza,58954,54616,113570
+20044,Oaxaca,Loma Bonita,21441,19493,40934
+20045,Oaxaca,Magdalena Apasco,4148,3740,7888
+20046,Oaxaca,Magdalena Jaltepec,1604,1339,2943
+20047,Oaxaca,Santa Magdalena Jicotlán,40,41,81
+20048,Oaxaca,Magdalena Mixtepec,741,692,1433
+20049,Oaxaca,Magdalena Ocotlán,599,585,1184
+20050,Oaxaca,Magdalena Peñasco,1980,1770,3750
+20051,Oaxaca,Magdalena Teitipac,2543,2221,4764
+20052,Oaxaca,Magdalena Tequisistlán,3057,2939,5996
+20053,Oaxaca,Magdalena Tlacotepec,675,622,1297
+20054,Oaxaca,Magdalena Zahuatlán,215,189,404
+20055,Oaxaca,Mariscala de Juárez,1952,1787,3739
+20056,Oaxaca,Mártires de Tacubaya,736,710,1446
+20057,Oaxaca,Matías Romero Avendaño,20007,18176,38183
+20058,Oaxaca,Mazatlán Villa de Flores,6489,6233,12722
+20059,Oaxaca,Miahuatlán de Porfirio Díaz,25772,24603,50375
+20060,Oaxaca,Mixistlán de la Reforma,1345,1142,2487
+20061,Oaxaca,Monjas,1562,1331,2893
+20062,Oaxaca,Natividad,276,222,498
+20063,Oaxaca,Nazareno Etla,2237,2056,4293
+20064,Oaxaca,Nejapa de Madero,4327,4167,8494
+20065,Oaxaca,Ixpantepec Nieves,592,487,1079
+20066,Oaxaca,Santiago Niltepec,2727,2615,5342
+20067,Oaxaca,Oaxaca de Juárez,145103,125852,270955
+20068,Oaxaca,Ocotlán de Morelos,12414,11337,23751
+20069,Oaxaca,La Pe,1537,1515,3052
+20070,Oaxaca,Pinotepa de Don Luis,3254,3162,6416
+20071,Oaxaca,Pluma Hidalgo,1675,1580,3255
+20072,Oaxaca,San José del Progreso,4206,3853,8059
+20073,Oaxaca,Putla Villa de Guerrero,18463,16189,34652
+20074,Oaxaca,Santa Catarina Quioquitani,225,231,456
+20075,Oaxaca,Reforma de Pineda,1378,1282,2660
+20076,Oaxaca,La Reforma,1736,1675,3411
+20077,Oaxaca,Reyes Etla,2265,2105,4370
+20078,Oaxaca,Rojas de Cuauhtémoc,668,633,1301
+20079,Oaxaca,Salina Cruz,43995,40443,84438
+20080,Oaxaca,San Agustín Amatengo,810,783,1593
+20081,Oaxaca,San Agustín Atenango,963,908,1871
+20082,Oaxaca,San Agustín Chayuco,2140,2023,4163
+20083,Oaxaca,San Agustín de las Juntas,5884,5507,11391
+20084,Oaxaca,San Agustín Etla,2184,1984,4168
+20085,Oaxaca,San Agustín Loxicha,13416,12778,26194
+20086,Oaxaca,San Agustín Tlacotepec,576,456,1032
+20087,Oaxaca,San Agustín Yatareni,2931,2590,5521
+20088,Oaxaca,San Andrés Cabecera Nueva,1486,1395,2881
+20089,Oaxaca,San Andrés Dinicuiti,1185,1123,2308
+20090,Oaxaca,San Andrés Huaxpaltepec,3240,2994,6234
+20091,Oaxaca,San Andrés Huayápam,3279,3000,6279
+20092,Oaxaca,San Andrés Ixtlahuaca,931,845,1776
+20093,Oaxaca,San Andrés Lagunas,271,247,518
+20094,Oaxaca,San Andrés Nuxiño,968,882,1850
+20095,Oaxaca,San Andrés Paxtlán,2267,2295,4562
+20096,Oaxaca,San Andrés Sinaxtla,402,354,756
+20097,Oaxaca,San Andrés Solaga,914,857,1771
+20098,Oaxaca,San Andrés Teotilálpam,2239,1994,4233
+20099,Oaxaca,San Andrés Tepetlapa,198,183,381
+20100,Oaxaca,San Andrés Yaá,209,184,393
+20101,Oaxaca,San Andrés Zabache,411,337,748
+20102,Oaxaca,San Andrés Zautla,2771,2555,5326
+20103,Oaxaca,San Antonino Castillo Velasco,3182,2882,6064
+20104,Oaxaca,San Antonino el Alto,1359,1346,2705
+20105,Oaxaca,San Antonino Monte Verde,4146,3532,7678
+20106,Oaxaca,San Antonio Acutla,123,126,249
+20107,Oaxaca,San Antonio de la Cal,13890,12392,26282
+20108,Oaxaca,San Antonio Huitepec,1582,1354,2936
+20109,Oaxaca,San Antonio Nanahuatípam,627,605,1232
+20110,Oaxaca,San Antonio Sinicahua,928,740,1668
+20111,Oaxaca,San Antonio Tepetlapa,2557,2316,4873
+20112,Oaxaca,San Baltazar Chichicápam,1351,1225,2576
+20113,Oaxaca,San Baltazar Loxicha,1644,1525,3169
+20114,Oaxaca,San Baltazar Yatzachi el Bajo,349,325,674
+20115,Oaxaca,San Bartolo Coyotepec,5393,4998,10391
+20116,Oaxaca,San Bartolomé Ayautla,2180,1951,4131
+20117,Oaxaca,San Bartolomé Loxicha,1143,1070,2213
+20118,Oaxaca,San Bartolomé Quialana,1395,994,2389
+20119,Oaxaca,San Bartolomé Yucuañe,410,325,735
+20120,Oaxaca,San Bartolomé Zoogocho,207,242,449
+20121,Oaxaca,San Bartolo Soyaltepec,307,289,596
+20122,Oaxaca,San Bartolo Yautepec,332,321,653
+20123,Oaxaca,San Bernardo Mixtepec,1474,1355,2829
+20124,Oaxaca,San Blas Atempa,9925,9771,19696
+20125,Oaxaca,San Carlos Yautepec,5796,5866,11662
+20126,Oaxaca,San Cristóbal Amatlán,2818,2578,5396
+20127,Oaxaca,San Cristóbal Amoltepec,676,576,1252
+20128,Oaxaca,San Cristóbal Lachirioag,706,636,1342
+20129,Oaxaca,San Cristóbal Suchixtlahuaca,181,175,356
+20130,Oaxaca,San Dionisio del Mar,2593,2587,5180
+20131,Oaxaca,San Dionisio Ocotepec,5998,5413,11411
+20132,Oaxaca,San Dionisio Ocotlán,714,666,1380
+20133,Oaxaca,San Esteban Atatlahuca,2056,1878,3934
+20134,Oaxaca,San Felipe Jalapa de Díaz,15095,13405,28500
+20135,Oaxaca,San Felipe Tejalápam,4291,3940,8231
+20136,Oaxaca,San Felipe Usila,6343,5848,12191
+20137,Oaxaca,San Francisco Cahuacuá,1753,1697,3450
+20138,Oaxaca,San Francisco Cajonos,239,212,451
+20139,Oaxaca,San Francisco Chapulapa,1134,1061,2195
+20140,Oaxaca,San Francisco Chindúa,415,397,812
+20141,Oaxaca,San Francisco del Mar,4336,4374,8710
+20142,Oaxaca,San Francisco Huehuetlán,464,378,842
+20143,Oaxaca,San Francisco Ixhuatán,4695,4766,9461
+20144,Oaxaca,San Francisco Jaltepetongo,561,514,1075
+20145,Oaxaca,San Francisco Lachigoló,2713,2502,5215
+20146,Oaxaca,San Francisco Logueche,1479,1324,2803
+20147,Oaxaca,San Francisco Nuxaño,183,193,376
+20148,Oaxaca,San Francisco Ozolotepec,1142,1040,2182
+20149,Oaxaca,San Francisco Sola,1072,947,2019
+20150,Oaxaca,San Francisco Telixtlahuaca,7182,6674,13856
+20151,Oaxaca,San Francisco Teopan,151,161,312
+20152,Oaxaca,San Francisco Tlapancingo,1328,1144,2472
+20153,Oaxaca,San Gabriel Mixtepec,2515,2395,4910
+20154,Oaxaca,San Ildefonso Amatlán,1250,1079,2329
+20155,Oaxaca,San Ildefonso Sola,547,513,1060
+20156,Oaxaca,San Ildefonso Villa Alta,1898,1779,3677
+20157,Oaxaca,San Jacinto Amilpas,8838,7989,16827
+20158,Oaxaca,San Jacinto Tlacotepec,1158,1075,2233
+20159,Oaxaca,San Jerónimo Coatlán,2836,2701,5537
+20160,Oaxaca,San Jerónimo Silacayoapilla,730,699,1429
+20161,Oaxaca,San Jerónimo Sosola,1425,1305,2730
+20162,Oaxaca,San Jerónimo Taviche,1059,987,2046
+20163,Oaxaca,San Jerónimo Tecóatl,845,732,1577
+20164,Oaxaca,San Jorge Nuchita,1540,1341,2881
+20165,Oaxaca,San José Ayuquila,864,765,1629
+20166,Oaxaca,San José Chiltepec,5849,5461,11310
+20167,Oaxaca,San José del Peñasco,1127,1022,2149
+20168,Oaxaca,San José Estancia Grande,481,457,938
+20169,Oaxaca,San José Independencia,2198,2053,4251
+20170,Oaxaca,San José Lachiguiri,1948,1752,3700
+20171,Oaxaca,San José Tenango,9536,8566,18102
+20172,Oaxaca,San Juan Achiutla,205,203,408
+20173,Oaxaca,San Juan Atepec,752,705,1457
+20174,Oaxaca,Ánimas Trujano,2394,2170,4564
+20175,Oaxaca,San Juan Bautista Atatlahuca,744,680,1424
+20176,Oaxaca,San Juan Bautista Coixtlahuaca,1411,1314,2725
+20177,Oaxaca,San Juan Bautista Cuicatlán,5224,5141,10365
+20178,Oaxaca,San Juan Bautista Guelache,3525,3167,6692
+20179,Oaxaca,San Juan Bautista Jayacatlán,744,703,1447
+20180,Oaxaca,San Juan Bautista Lo de Soto,1167,1177,2344
+20181,Oaxaca,San Juan Bautista Suchitepec,231,222,453
+20182,Oaxaca,San Juan Bautista Tlacoatzintepec,1175,1006,2181
+20183,Oaxaca,San Juan Bautista Tlachichilco,786,689,1475
+20184,Oaxaca,San Juan Bautista Tuxtepec,83485,75967,159452
+20185,Oaxaca,San Juan Cacahuatepec,4642,4297,8939
+20186,Oaxaca,San Juan Cieneguilla,253,271,524
+20187,Oaxaca,San Juan Coatzóspam,934,874,1808
+20188,Oaxaca,San Juan Colorado,4941,4668,9609
+20189,Oaxaca,San Juan Comaltepec,1593,1523,3116
+20190,Oaxaca,San Juan Cotzocón,11601,10843,22444
+20191,Oaxaca,San Juan Chicomezúchil,163,133,296
+20192,Oaxaca,San Juan Chilateca,825,697,1522
+20193,Oaxaca,San Juan del Estado,1465,1342,2807
+20194,Oaxaca,San Juan del Río,721,651,1372
+20195,Oaxaca,San Juan Diuxi,559,497,1056
+20196,Oaxaca,San Juan Evangelista Analco,215,192,407
+20197,Oaxaca,San Juan Guelavía,1671,1617,3288
+20198,Oaxaca,San Juan Guichicovi,15841,13961,29802
+20199,Oaxaca,San Juan Ihualtepec,268,226,494
+20200,Oaxaca,San Juan Juquila Mixes,1939,1764,3703
+20201,Oaxaca,San Juan Juquila Vijanos,996,884,1880
+20202,Oaxaca,San Juan Lachao,2382,2195,4577
+20203,Oaxaca,San Juan Lachigalla,1798,1740,3538
+20204,Oaxaca,San Juan Lajarcia,342,292,634
+20205,Oaxaca,San Juan Lalana,8745,8244,16989
+20206,Oaxaca,San Juan de los Cués,1237,1184,2421
+20207,Oaxaca,San Juan Mazatlán,9665,9367,19032
+20208,Oaxaca,San Juan Mixtepec,3632,3309,6941
+20209,Oaxaca,San Juan Mixtepec,362,245,607
+20210,Oaxaca,San Juan Ñumí,3155,2618,5773
+20211,Oaxaca,San Juan Ozolotepec,1703,1708,3411
+20212,Oaxaca,San Juan Petlapa,1633,1484,3117
+20213,Oaxaca,San Juan Quiahije,2291,1912,4203
+20214,Oaxaca,San Juan Quiotepec,1026,1007,2033
+20215,Oaxaca,San Juan Sayultepec,475,404,879
+20216,Oaxaca,San Juan Tabaá,646,595,1241
+20217,Oaxaca,San Juan Tamazola,1709,1616,3325
+20218,Oaxaca,San Juan Teita,284,260,544
+20219,Oaxaca,San Juan Teitipac,1392,1276,2668
+20220,Oaxaca,San Juan Tepeuxila,1304,1388,2692
+20221,Oaxaca,San Juan Teposcolula,771,723,1494
+20222,Oaxaca,San Juan Yaeé,739,687,1426
+20223,Oaxaca,San Juan Yatzona,243,197,440
+20224,Oaxaca,San Juan Yucuita,338,305,643
+20225,Oaxaca,San Lorenzo,3101,2802,5903
+20226,Oaxaca,San Lorenzo Albarradas,1466,1505,2971
+20227,Oaxaca,San Lorenzo Cacaotepec,9480,8859,18339
+20228,Oaxaca,San Lorenzo Cuaunecuiltitla,402,431,833
+20229,Oaxaca,San Lorenzo Texmelúcan,5031,4117,9148
+20230,Oaxaca,San Lorenzo Victoria,454,478,932
+20231,Oaxaca,San Lucas Camotlán,1648,1539,3187
+20232,Oaxaca,San Lucas Ojitlán,11569,10616,22185
+20233,Oaxaca,San Lucas Quiaviní,992,728,1720
+20234,Oaxaca,San Lucas Zoquiápam,3720,3443,7163
+20235,Oaxaca,San Luis Amatlán,2036,1793,3829
+20236,Oaxaca,San Marcial Ozolotepec,742,630,1372
+20237,Oaxaca,San Marcos Arteaga,834,734,1568
+20238,Oaxaca,San Martín de los Cansecos,522,472,994
+20239,Oaxaca,San Martín Huamelúlpam,532,468,1000
+20240,Oaxaca,San Martín Itunyoso,1498,1251,2749
+20241,Oaxaca,San Martín Lachilá,569,465,1034
+20242,Oaxaca,San Martín Peras,6582,5854,12436
+20243,Oaxaca,San Martín Tilcajete,1053,922,1975
+20244,Oaxaca,San Martín Toxpalan,2043,1891,3934
+20245,Oaxaca,San Martín Zacatepec,660,664,1324
+20246,Oaxaca,San Mateo Cajonos,314,297,611
+20247,Oaxaca,Capulálpam de Méndez,896,723,1619
+20248,Oaxaca,San Mateo del Mar,7780,7791,15571
+20249,Oaxaca,San Mateo Yoloxochitlán,2026,1805,3831
+20250,Oaxaca,San Mateo Etlatongo,633,606,1239
+20251,Oaxaca,San Mateo Nejápam,653,564,1217
+20252,Oaxaca,San Mateo Peñasco,1264,1120,2384
+20253,Oaxaca,San Mateo Piñas,995,1026,2021
+20254,Oaxaca,San Mateo Río Hondo,1636,1571,3207
+20255,Oaxaca,San Mateo Sindihui,1045,932,1977
+20256,Oaxaca,San Mateo Tlapiltepec,118,111,229
+20257,Oaxaca,San Melchor Betaza,548,504,1052
+20258,Oaxaca,San Miguel Achiutla,348,350,698
+20259,Oaxaca,San Miguel Ahuehuetitlán,1109,1033,2142
+20260,Oaxaca,San Miguel Aloápam,1193,998,2191
+20261,Oaxaca,San Miguel Amatitlán,3589,3343,6932
+20262,Oaxaca,San Miguel Amatlán,518,473,991
+20263,Oaxaca,San Miguel Coatlán,1725,1459,3184
+20264,Oaxaca,San Miguel Chicahua,1198,971,2169
+20265,Oaxaca,San Miguel Chimalapa,3296,3415,6711
+20266,Oaxaca,San Miguel del Puerto,4283,4268,8551
+20267,Oaxaca,San Miguel del Río,123,122,245
+20268,Oaxaca,San Miguel Ejutla,613,536,1149
+20269,Oaxaca,San Miguel el Grande,2305,2008,4313
+20270,Oaxaca,San Miguel Huautla,696,615,1311
+20271,Oaxaca,San Miguel Mixtepec,1612,1582,3194
+20272,Oaxaca,San Miguel Panixtlahuaca,3494,2758,6252
+20273,Oaxaca,San Miguel Peras,1996,1822,3818
+20274,Oaxaca,San Miguel Piedras,692,636,1328
+20275,Oaxaca,San Miguel Quetzaltepec,3756,3530,7286
+20276,Oaxaca,San Miguel Santa Flor,330,361,691
+20277,Oaxaca,Villa Sola de Vega,6395,5955,12350
+20278,Oaxaca,San Miguel Soyaltepec,20070,18612,38682
+20279,Oaxaca,San Miguel Suchixtepec,1531,1401,2932
+20280,Oaxaca,Villa Talea de Castro,1066,945,2011
+20281,Oaxaca,San Miguel Tecomatlán,153,152,305
+20282,Oaxaca,San Miguel Tenango,319,334,653
+20283,Oaxaca,San Miguel Tequixtepec,548,496,1044
+20284,Oaxaca,San Miguel Tilquiápam,1726,1415,3141
+20285,Oaxaca,San Miguel Tlacamama,1882,1786,3668
+20286,Oaxaca,San Miguel Tlacotepec,1668,1432,3100
+20287,Oaxaca,San Miguel Tulancingo,173,134,307
+20288,Oaxaca,San Miguel Yotao,313,272,585
+20289,Oaxaca,San Nicolás,634,580,1214
+20290,Oaxaca,San Nicolás Hidalgo,544,499,1043
+20291,Oaxaca,San Pablo Coatlán,2201,2107,4308
+20292,Oaxaca,San Pablo Cuatro Venados,792,718,1510
+20293,Oaxaca,San Pablo Etla,9083,8033,17116
+20294,Oaxaca,San Pablo Huitzo,3717,3318,7035
+20295,Oaxaca,San Pablo Huixtepec,5299,4721,10020
+20296,Oaxaca,San Pablo Macuiltianguis,477,478,955
+20297,Oaxaca,San Pablo Tijaltepec,1474,1277,2751
+20298,Oaxaca,San Pablo Villa de Mitla,7061,6526,13587
+20299,Oaxaca,San Pablo Yaganiza,582,543,1125
+20300,Oaxaca,San Pedro Amuzgos,3552,3080,6632
+20301,Oaxaca,San Pedro Apóstol,847,747,1594
+20302,Oaxaca,San Pedro Atoyac,2446,2113,4559
+20303,Oaxaca,San Pedro Cajonos,586,495,1081
+20304,Oaxaca,San Pedro Coxcaltepec Cántaros,382,334,716
+20305,Oaxaca,San Pedro Comitancillo,2268,2065,4333
+20306,Oaxaca,San Pedro el Alto,2398,2256,4654
+20307,Oaxaca,San Pedro Huamelula,4933,4802,9735
+20308,Oaxaca,San Pedro Huilotepec,1684,1623,3307
+20309,Oaxaca,San Pedro Ixcatlán,5392,4976,10368
+20310,Oaxaca,San Pedro Ixtlahuaca,7434,7118,14552
+20311,Oaxaca,San Pedro Jaltepetongo,252,231,483
+20312,Oaxaca,San Pedro Jicayán,6007,5272,11279
+20313,Oaxaca,San Pedro Jocotipac,389,341,730
+20314,Oaxaca,San Pedro Juchatengo,913,842,1755
+20315,Oaxaca,San Pedro Mártir,1032,867,1899
+20316,Oaxaca,San Pedro Mártir Quiechapa,392,346,738
+20317,Oaxaca,San Pedro Mártir Yucuxaco,658,599,1257
+20318,Oaxaca,San Pedro Mixtepec,25772,24008,49780
+20319,Oaxaca,San Pedro Mixtepec,504,468,972
+20320,Oaxaca,San Pedro Molinos,367,339,706
+20321,Oaxaca,San Pedro Nopala,393,358,751
+20322,Oaxaca,San Pedro Ocopetatillo,438,348,786
+20323,Oaxaca,San Pedro Ocotepec,1208,1196,2404
+20324,Oaxaca,San Pedro Pochutla,24685,23519,48204
+20325,Oaxaca,San Pedro Quiatoni,6149,5781,11930
+20326,Oaxaca,San Pedro Sochiápam,2614,2438,5052
+20327,Oaxaca,San Pedro Tapanatepec,7865,7614,15479
+20328,Oaxaca,San Pedro Taviche,750,691,1441
+20329,Oaxaca,San Pedro Teozacoalco,578,575,1153
+20330,Oaxaca,San Pedro Teutila,2196,2100,4296
+20331,Oaxaca,San Pedro Tidaá,531,451,982
+20332,Oaxaca,San Pedro Topiltepec,190,183,373
+20333,Oaxaca,San Pedro Totolápam,1657,1637,3294
+20334,Oaxaca,Villa de Tututepec,26008,24533,50541
+20335,Oaxaca,San Pedro Yaneri,449,418,867
+20336,Oaxaca,San Pedro Yólox,878,819,1697
+20337,Oaxaca,San Pedro y San Pablo Ayutla,3083,2533,5616
+20338,Oaxaca,Villa de Etla,5369,4992,10361
+20339,Oaxaca,San Pedro y San Pablo Teposcolula,2299,2054,4353
+20340,Oaxaca,San Pedro y San Pablo Tequixtepec,947,800,1747
+20341,Oaxaca,San Pedro Yucunama,132,109,241
+20342,Oaxaca,San Raymundo Jalpan,2186,1919,4105
+20343,Oaxaca,San Sebastián Abasolo,1051,948,1999
+20344,Oaxaca,San Sebastián Coatlán,1450,1359,2809
+20345,Oaxaca,San Sebastián Ixcapa,2154,2034,4188
+20346,Oaxaca,San Sebastián Nicananduta,838,704,1542
+20347,Oaxaca,San Sebastián Río Hondo,2102,2100,4202
+20348,Oaxaca,San Sebastián Tecomaxtlahuaca,4283,3909,8192
+20349,Oaxaca,San Sebastián Teitipac,1182,1007,2189
+20350,Oaxaca,San Sebastián Tutla,9172,7706,16878
+20351,Oaxaca,San Simón Almolongas,1469,1333,2802
+20352,Oaxaca,San Simón Zahuatlán,2471,2469,4940
+20353,Oaxaca,Santa Ana,1218,1188,2406
+20354,Oaxaca,Santa Ana Ateixtlahuaca,239,238,477
+20355,Oaxaca,Santa Ana Cuauhtémoc,339,342,681
+20356,Oaxaca,Santa Ana del Valle,1103,1076,2179
+20357,Oaxaca,Santa Ana Tavela,439,409,848
+20358,Oaxaca,Santa Ana Tlapacoyan,1033,925,1958
+20359,Oaxaca,Santa Ana Yareni,356,281,637
+20360,Oaxaca,Santa Ana Zegache,2118,1863,3981
+20361,Oaxaca,Santa Catalina Quierí,459,366,825
+20362,Oaxaca,Santa Catarina Cuixtla,820,675,1495
+20363,Oaxaca,Santa Catarina Ixtepeji,1413,1262,2675
+20364,Oaxaca,Santa Catarina Juquila,9673,8981,18654
+20365,Oaxaca,Santa Catarina Lachatao,574,485,1059
+20366,Oaxaca,Santa Catarina Loxicha,1947,1729,3676
+20367,Oaxaca,Santa Catarina Mechoacán,2344,2238,4582
+20368,Oaxaca,Santa Catarina Minas,1039,1028,2067
+20369,Oaxaca,Santa Catarina Quiané,1124,1069,2193
+20370,Oaxaca,Santa Catarina Tayata,346,316,662
+20371,Oaxaca,Santa Catarina Ticuá,558,428,986
+20372,Oaxaca,Santa Catarina Yosonotú,725,591,1316
+20373,Oaxaca,Santa Catarina Zapoquila,202,201,403
+20374,Oaxaca,Santa Cruz Acatepec,872,773,1645
+20375,Oaxaca,Santa Cruz Amilpas,7010,6190,13200
+20376,Oaxaca,Santa Cruz de Bravo,195,170,365
+20377,Oaxaca,Santa Cruz Itundujia,5680,5180,10860
+20378,Oaxaca,Santa Cruz Mixtepec,1928,1792,3720
+20379,Oaxaca,Santa Cruz Nundaco,1624,1327,2951
+20380,Oaxaca,Santa Cruz Papalutla,1148,1094,2242
+20381,Oaxaca,Santa Cruz Tacache de Mina,1552,1388,2940
+20382,Oaxaca,Santa Cruz Tacahua,621,561,1182
+20383,Oaxaca,Santa Cruz Tayata,302,293,595
+20384,Oaxaca,Santa Cruz Xitla,2513,2281,4794
+20385,Oaxaca,Santa Cruz Xoxocotlán,53386,47016,100402
+20386,Oaxaca,Santa Cruz Zenzontepec,9836,9243,19079
+20387,Oaxaca,Santa Gertrudis,1505,1386,2891
+20388,Oaxaca,Santa Inés del Monte,1419,1390,2809
+20389,Oaxaca,Santa Inés Yatzeche,486,422,908
+20390,Oaxaca,Santa Lucía del Camino,26191,24171,50362
+20391,Oaxaca,Santa Lucía Miahuatlán,1728,1647,3375
+20392,Oaxaca,Santa Lucía Monteverde,3494,3232,6726
+20393,Oaxaca,Santa Lucía Ocotlán,2202,1971,4173
+20394,Oaxaca,Santa María Alotepec,1443,1353,2796
+20395,Oaxaca,Santa María Apazco,889,740,1629
+20396,Oaxaca,Santa María la Asunción,1827,1432,3259
+20397,Oaxaca,Heroica Ciudad de Tlaxiaco,21521,18602,40123
+20398,Oaxaca,Ayoquezco de Aldama,2514,2360,4874
+20399,Oaxaca,Santa María Atzompa,21973,19948,41921
+20400,Oaxaca,Santa María Camotlán,892,821,1713
+20401,Oaxaca,Santa María Colotepec,13805,13241,27046
+20402,Oaxaca,Santa María Cortijo,549,518,1067
+20403,Oaxaca,Santa María Coyotepec,1983,1768,3751
+20404,Oaxaca,Santa María Chachoápam,394,367,761
+20405,Oaxaca,Villa de Chilapa de Díaz,986,829,1815
+20406,Oaxaca,Santa María Chilchotla,11096,10373,21469
+20407,Oaxaca,Santa María Chimalapa,4788,4790,9578
+20408,Oaxaca,Santa María del Rosario,253,246,499
+20409,Oaxaca,Santa María del Tule,4800,4139,8939
+20410,Oaxaca,Santa María Ecatepec,1684,1734,3418
+20411,Oaxaca,Santa María Guelacé,479,429,908
+20412,Oaxaca,Santa María Guienagati,1624,1554,3178
+20413,Oaxaca,Santa María Huatulco,26008,24854,50862
+20414,Oaxaca,Santa María Huazolotitlán,6105,5890,11995
+20415,Oaxaca,Santa María Ipalapa,2576,2302,4878
+20416,Oaxaca,Santa María Ixcatlán,237,224,461
+20417,Oaxaca,Santa María Jacatepec,5094,4588,9682
+20418,Oaxaca,Santa María Jalapa del Marqués,6075,5660,11735
+20419,Oaxaca,Santa María Jaltianguis,314,278,592
+20420,Oaxaca,Santa María Lachixío,919,760,1679
+20421,Oaxaca,Santa María Mixtequilla,2412,2278,4690
+20422,Oaxaca,Santa María Nativitas,327,276,603
+20423,Oaxaca,Santa María Nduayaco,234,219,453
+20424,Oaxaca,Santa María Ozolotepec,1958,1835,3793
+20425,Oaxaca,Santa María Pápalo,1030,1028,2058
+20426,Oaxaca,Santa María Peñoles,4644,4323,8967
+20427,Oaxaca,Santa María Petapa,8626,8080,16706
+20428,Oaxaca,Santa María Quiegolani,1090,1134,2224
+20429,Oaxaca,Santa María Sola,780,736,1516
+20430,Oaxaca,Santa María Tataltepec,163,154,317
+20431,Oaxaca,Santa María Tecomavaca,939,891,1830
+20432,Oaxaca,Santa María Temaxcalapa,460,443,903
+20433,Oaxaca,Santa María Temaxcaltepec,1472,1222,2694
+20434,Oaxaca,Santa María Teopoxco,2195,1790,3985
+20435,Oaxaca,Santa María Tepantlali,1839,1737,3576
+20436,Oaxaca,Santa María Texcatitlán,464,432,896
+20437,Oaxaca,Santa María Tlahuitoltepec,5078,4575,9653
+20438,Oaxaca,Santa María Tlalixtac,915,924,1839
+20439,Oaxaca,Santa María Tonameca,12983,12364,25347
+20440,Oaxaca,Santa María Totolapilla,416,396,812
+20441,Oaxaca,Santa María Xadani,4674,4560,9234
+20442,Oaxaca,Santa María Yalina,138,112,250
+20443,Oaxaca,Santa María Yavesía,235,199,434
+20444,Oaxaca,Santa María Yolotepec,255,226,481
+20445,Oaxaca,Santa María Yosoyúa,886,813,1699
+20446,Oaxaca,Santa María Yucuhiti,3158,2850,6008
+20447,Oaxaca,Santa María Zacatepec,8954,8146,17100
+20448,Oaxaca,Santa María Zaniza,1279,1190,2469
+20449,Oaxaca,Santa María Zoquitlán,1664,1630,3294
+20450,Oaxaca,Santiago Amoltepec,7070,6785,13855
+20451,Oaxaca,Santiago Apoala,550,469,1019
+20452,Oaxaca,Santiago Apóstol,2415,2006,4421
+20453,Oaxaca,Santiago Astata,1970,1948,3918
+20454,Oaxaca,Santiago Atitlán,1773,1783,3556
+20455,Oaxaca,Santiago Ayuquililla,1497,1407,2904
+20456,Oaxaca,Santiago Cacaloxtepec,865,802,1667
+20457,Oaxaca,Santiago Camotlán,1715,1631,3346
+20458,Oaxaca,Santiago Comaltepec,617,540,1157
+20459,Oaxaca,Villa de Santiago Chazumba,2581,2296,4877
+20460,Oaxaca,Santiago Choápam,2751,2491,5242
+20461,Oaxaca,Santiago del Río,276,251,527
+20462,Oaxaca,Santiago Huajolotitlán,2387,2213,4600
+20463,Oaxaca,Santiago Huauclilla,280,245,525
+20464,Oaxaca,Santiago Ihuitlán Plumas,186,155,341
+20465,Oaxaca,Santiago Ixcuintepec,861,775,1636
+20466,Oaxaca,Santiago Ixtayutla,7329,6551,13880
+20467,Oaxaca,Santiago Jamiltepec,9953,9159,19112
+20468,Oaxaca,Santiago Jocotepec,7335,6863,14198
+20469,Oaxaca,Santiago Juxtlahuaca,18208,16527,34735
+20470,Oaxaca,Santiago Lachiguiri,2259,2135,4394
+20471,Oaxaca,Santiago Lalopa,228,203,431
+20472,Oaxaca,Santiago Laollaga,1732,1629,3361
+20473,Oaxaca,Santiago Laxopa,696,595,1291
+20474,Oaxaca,Santiago Llano Grande,1724,1716,3440
+20475,Oaxaca,Santiago Matatlán,5461,4714,10175
+20476,Oaxaca,Santiago Miltepec,211,210,421
+20477,Oaxaca,Santiago Minas,675,652,1327
+20478,Oaxaca,Santiago Nacaltepec,864,735,1599
+20479,Oaxaca,Santiago Nejapilla,90,84,174
+20480,Oaxaca,Santiago Nundiche,707,644,1351
+20481,Oaxaca,Santiago Nuyoó,988,910,1898
+20482,Oaxaca,Santiago Pinotepa Nacional,28626,27214,55840
+20483,Oaxaca,Santiago Suchilquitongo,5642,5244,10886
+20484,Oaxaca,Santiago Tamazola,2356,2102,4458
+20485,Oaxaca,Santiago Tapextla,1552,1582,3134
+20486,Oaxaca,Villa Tejúpam de la Unión,1259,1160,2419
+20487,Oaxaca,Santiago Tenango,997,969,1966
+20488,Oaxaca,Santiago Tepetlapa,78,52,130
+20489,Oaxaca,Santiago Tetepec,2531,2378,4909
+20490,Oaxaca,Santiago Texcalcingo,1569,1405,2974
+20491,Oaxaca,Santiago Textitlán,2510,2420,4930
+20492,Oaxaca,Santiago Tilantongo,1490,1274,2764
+20493,Oaxaca,Santiago Tillo,286,259,545
+20494,Oaxaca,Santiago Tlazoyaltepec,3394,2906,6300
+20495,Oaxaca,Santiago Xanica,1491,1538,3029
+20496,Oaxaca,Santiago Xiacuí,987,906,1893
+20497,Oaxaca,Santiago Yaitepec,2327,1906,4233
+20498,Oaxaca,Santiago Yaveo,3806,3787,7593
+20499,Oaxaca,Santiago Yolomécatl,1038,884,1922
+20500,Oaxaca,Santiago Yosondúa,4238,3753,7991
+20501,Oaxaca,Santiago Yucuyachi,505,493,998
+20502,Oaxaca,Santiago Zacatepec,2610,2479,5089
+20503,Oaxaca,Santiago Zoochila,219,206,425
+20504,Oaxaca,Nuevo Zoquiápam,828,762,1590
+20505,Oaxaca,Santo Domingo Ingenio,3916,3765,7681
+20506,Oaxaca,Santo Domingo Albarradas,421,377,798
+20507,Oaxaca,Santo Domingo Armenta,1573,1582,3155
+20508,Oaxaca,Santo Domingo Chihuitán,825,793,1618
+20509,Oaxaca,Santo Domingo de Morelos,5914,5470,11384
+20510,Oaxaca,Santo Domingo Ixcatlán,415,345,760
+20511,Oaxaca,Santo Domingo Nuxaá,1709,1626,3335
+20512,Oaxaca,Santo Domingo Ozolotepec,576,525,1101
+20513,Oaxaca,Santo Domingo Petapa,4525,4502,9027
+20514,Oaxaca,Santo Domingo Roayaga,491,450,941
+20515,Oaxaca,Santo Domingo Tehuantepec,34914,32825,67739
+20516,Oaxaca,Santo Domingo Teojomulco,2684,2576,5260
+20517,Oaxaca,Santo Domingo Tepuxtepec,3233,2796,6029
+20518,Oaxaca,Santo Domingo Tlatayápam,61,52,113
+20519,Oaxaca,Santo Domingo Tomaltepec,1735,1651,3386
+20520,Oaxaca,Santo Domingo Tonalá,3826,3567,7393
+20521,Oaxaca,Santo Domingo Tonaltepec,133,117,250
+20522,Oaxaca,Santo Domingo Xagacía,651,554,1205
+20523,Oaxaca,Santo Domingo Yanhuitlán,874,759,1633
+20524,Oaxaca,Santo Domingo Yodohino,156,171,327
+20525,Oaxaca,Santo Domingo Zanatepec,6333,6150,12483
+20526,Oaxaca,Santos Reyes Nopala,8791,7897,16688
+20527,Oaxaca,Santos Reyes Pápalo,1272,1218,2490
+20528,Oaxaca,Santos Reyes Tepejillo,490,414,904
+20529,Oaxaca,Santos Reyes Yucuná,743,731,1474
+20530,Oaxaca,Santo Tomás Jalieza,2065,1858,3923
+20531,Oaxaca,Santo Tomás Mazaltepec,1349,1263,2612
+20532,Oaxaca,Santo Tomás Ocotepec,2209,1857,4066
+20533,Oaxaca,Santo Tomás Tamazulapan,1418,1308,2726
+20534,Oaxaca,San Vicente Coatlán,1895,1617,3512
+20535,Oaxaca,San Vicente Lachixío,1767,1460,3227
+20536,Oaxaca,San Vicente Nuñú,238,211,449
+20537,Oaxaca,Silacayoápam,3483,3227,6710
+20538,Oaxaca,Sitio de Xitlapehua,364,349,713
+20539,Oaxaca,Soledad Etla,3271,3077,6348
+20540,Oaxaca,Villa de Tamazulápam del Progreso,4570,3756,8326
+20541,Oaxaca,Tanetze de Zaragoza,812,746,1558
+20542,Oaxaca,Taniche,474,413,887
+20543,Oaxaca,Tataltepec de Valdés,3274,3112,6386
+20544,Oaxaca,Teococuilco de Marcos Pérez,533,499,1032
+20545,Oaxaca,Teotitlán de Flores Magón,5313,4786,10099
+20546,Oaxaca,Teotitlán del Valle,3355,3037,6392
+20547,Oaxaca,Teotongo,548,457,1005
+20548,Oaxaca,Tepelmeme Villa de Morelos,1044,916,1960
+20549,Oaxaca,"Heroica Villa Tezoatlán de Segura y Luna, Cuna de la Independencia de Oaxaca",6069,5396,11465
+20550,Oaxaca,San Jerónimo Tlacochahuaya,3052,2712,5764
+20551,Oaxaca,Tlacolula de Matamoros,15869,14385,30254
+20552,Oaxaca,Tlacotepec Plumas,212,198,410
+20553,Oaxaca,Tlalixtac de Cabrera,6295,5772,12067
+20554,Oaxaca,Totontepec Villa de Morelos,3063,2841,5904
+20555,Oaxaca,Trinidad Zaachila,1812,1607,3419
+20556,Oaxaca,La Trinidad Vista Hermosa,155,151,306
+20557,Oaxaca,Unión Hidalgo,7465,7077,14542
+20558,Oaxaca,Valerio Trujano,736,640,1376
+20559,Oaxaca,San Juan Bautista Valle Nacional,12081,10986,23067
+20560,Oaxaca,Villa Díaz Ordaz,3503,2964,6467
+20561,Oaxaca,Yaxe,1524,1430,2954
+20562,Oaxaca,Magdalena Yodocono de Porfirio Díaz,869,813,1682
+20563,Oaxaca,Yogana,649,596,1245
+20564,Oaxaca,Yutanduchi de Guerrero,618,577,1195
+20565,Oaxaca,Villa de Zaachila,24301,22163,46464
+20566,Oaxaca,San Mateo Yucutindoo,1558,1586,3144
+20567,Oaxaca,Zapotitlán Lagunas,1745,1637,3382
+20568,Oaxaca,Zapotitlán Palmas,930,765,1695
+20569,Oaxaca,Santa Inés de Zaragoza,760,694,1454
+20570,Oaxaca,Zimatlán de Álvarez,11663,10430,22093
+21001,Puebla,Acajete,37755,35139,72894
+21002,Puebla,Acateno,4584,4586,9170
+21003,Puebla,Acatlán,20119,17836,37955
+21004,Puebla,Acatzingo,32820,30923,63743
+21005,Puebla,Acteopan,1624,1446,3070
+21006,Puebla,Ahuacatlán,7690,6852,14542
+21007,Puebla,Ahuatlán,1605,1557,3162
+21008,Puebla,Ahuazotepec,5890,5549,11439
+21009,Puebla,Ahuehuetitla,1154,1053,2207
+21010,Puebla,Ajalpan,38577,36191,74768
+21011,Puebla,Albino Zertuche,999,886,1885
+21012,Puebla,Aljojuca,3491,3100,6591
+21013,Puebla,Altepexi,11740,10889,22629
+21014,Puebla,Amixtlán,2542,2270,4812
+21015,Puebla,Amozoc,64397,61479,125876
+21016,Puebla,Aquixtla,4513,4508,9021
+21017,Puebla,Atempan,15463,14279,29742
+21018,Puebla,Atexcal,2018,1841,3859
+21019,Puebla,Atlixco,74931,66862,141793
+21020,Puebla,Atoyatempan,3944,3760,7704
+21021,Puebla,Atzala,783,729,1512
+21022,Puebla,Atzitzihuacán,6832,6025,12857
+21023,Puebla,Atzitzintla,4630,4421,9051
+21024,Puebla,Axutla,510,466,976
+21025,Puebla,Ayotoxco de Guerrero,4240,3968,8208
+21026,Puebla,Calpan,7934,7337,15271
+21027,Puebla,Caltepec,2205,1923,4128
+21028,Puebla,Camocuautla,1391,1367,2758
+21029,Puebla,Caxhuacan,1995,1816,3811
+21030,Puebla,Coatepec,400,372,772
+21031,Puebla,Coatzingo,1457,1363,2820
+21032,Puebla,Cohetzala,663,719,1382
+21033,Puebla,Cohuecan,2854,2549,5403
+21034,Puebla,Coronango,23852,22984,46836
+21035,Puebla,Coxcatlán,10878,9775,20653
+21036,Puebla,Coyomeapan,7863,6943,14806
+21037,Puebla,Coyotepec,1235,1099,2334
+21038,Puebla,Cuapiaxtla de Madero,5346,5196,10542
+21039,Puebla,Cuautempan,5178,4659,9837
+21040,Puebla,Cuautinchán,6236,6104,12340
+21041,Puebla,Cuautlancingo,70485,66950,137435
+21042,Puebla,Cuayuca de Andrade,1686,1629,3315
+21043,Puebla,Cuetzalan del Progreso,25715,24149,49864
+21044,Puebla,Cuyoaco,8913,8226,17139
+21045,Puebla,Chalchicomula de Sesma,24622,22788,47410
+21046,Puebla,Chapulco,4256,3937,8193
+21047,Puebla,Chiautla,11027,10672,21699
+21048,Puebla,Chiautzingo,11543,10496,22039
+21049,Puebla,Chiconcuautla,8918,8464,17382
+21050,Puebla,Chichiquila,13625,13303,26928
+21051,Puebla,Chietla,19041,17989,37030
+21052,Puebla,Chigmecatitlán,679,536,1215
+21053,Puebla,Chignahuapan,34302,32162,66464
+21054,Puebla,Chignautla,18291,16932,35223
+21055,Puebla,Chila,2664,2418,5082
+21056,Puebla,Chila de la Sal,682,635,1317
+21057,Puebla,Honey,3482,3205,6687
+21058,Puebla,Chilchotla,10595,10407,21002
+21059,Puebla,Chinantla,1464,1382,2846
+21060,Puebla,Domingo Arenas,4150,3832,7982
+21061,Puebla,Eloxochitlán,7391,7070,14461
+21062,Puebla,Epatlán,2522,2421,4943
+21063,Puebla,Esperanza,7675,7091,14766
+21064,Puebla,Francisco Z. Mena,8957,8867,17824
+21065,Puebla,General Felipe Ángeles,11712,10982,22694
+21066,Puebla,Guadalupe,3438,3013,6451
+21067,Puebla,Guadalupe Victoria,9575,9209,18784
+21068,Puebla,Hermenegildo Galeana,3633,3378,7011
+21069,Puebla,Huaquechula,15433,13800,29233
+21070,Puebla,Huatlatlauca,3327,2784,6111
+21071,Puebla,Huauchinango,55128,48818,103946
+21072,Puebla,Huehuetla,8709,8373,17082
+21073,Puebla,Huehuetlán el Chico,4968,4792,9760
+21074,Puebla,Huejotzingo,46719,44075,90794
+21075,Puebla,Hueyapan,6821,6259,13080
+21076,Puebla,Hueytamalco,14003,13597,27600
+21077,Puebla,Hueytlalpan,3027,2924,5951
+21078,Puebla,Huitzilan de Serdán,7836,8092,15928
+21079,Puebla,Huitziltepec,2985,2797,5782
+21080,Puebla,Atlequizayan,1405,1228,2633
+21081,Puebla,Ixcamilpa de Guerrero,2117,1948,4065
+21082,Puebla,Ixcaquixtla,4611,4193,8804
+21083,Puebla,Ixtacamaxtitlán,12831,12488,25319
+21084,Puebla,Ixtepec,3580,3370,6950
+21085,Puebla,Izúcar de Matamoros,43258,39551,82809
+21086,Puebla,Jalpan,6333,5717,12050
+21087,Puebla,Jolalpan,6890,6418,13308
+21088,Puebla,Jonotla,2285,2172,4457
+21089,Puebla,Jopala,6314,5817,12131
+21090,Puebla,Juan C. Bonilla,12308,11475,23783
+21091,Puebla,Juan Galindo,5269,4559,9828
+21092,Puebla,Juan N. Méndez,2738,2555,5293
+21093,Puebla,Lafragua,3941,3709,7650
+21094,Puebla,Libres,19160,18097,37257
+21095,Puebla,La Magdalena Tlatlauquitepec,326,324,650
+21096,Puebla,Mazapiltepec de Juárez,1619,1557,3176
+21097,Puebla,Mixtla,1398,1270,2668
+21098,Puebla,Molcaxac,3495,3173,6668
+21099,Puebla,Cañada Morelos,10748,9911,20659
+21100,Puebla,Naupan,4990,4320,9310
+21101,Puebla,Nauzontla,1774,1543,3317
+21102,Puebla,Nealtican,7260,6815,14075
+21103,Puebla,Nicolás Bravo,3414,3230,6644
+21104,Puebla,Nopalucan,16881,15891,32772
+21105,Puebla,Ocotepec,2644,2433,5077
+21106,Puebla,Ocoyucan,22249,20420,42669
+21107,Puebla,Olintla,6158,5835,11993
+21108,Puebla,Oriental,10225,9678,19903
+21109,Puebla,Pahuatlán,10600,9674,20274
+21110,Puebla,Palmar de Bravo,25631,24595,50226
+21111,Puebla,Pantepec,9624,8904,18528
+21112,Puebla,Petlalcingo,4861,4489,9350
+21113,Puebla,Piaxtla,2365,2262,4627
+21114,Puebla,Puebla,882696,809485,1692181
+21115,Puebla,Quecholac,29625,28367,57992
+21116,Puebla,Quimixtlán,11753,11102,22855
+21117,Puebla,Rafael Lara Grajales,8327,7625,15952
+21118,Puebla,Los Reyes de Juárez,15415,14606,30021
+21119,Puebla,San Andrés Cholula,80176,74272,154448
+21120,Puebla,San Antonio Cañada,3147,2791,5938
+21121,Puebla,San Diego la Mesa Tochimiltzingo,644,626,1270
+21122,Puebla,San Felipe Teotlalcingo,5714,5349,11063
+21123,Puebla,San Felipe Tepatlán,1964,1829,3793
+21124,Puebla,San Gabriel Chilac,8385,7569,15954
+21125,Puebla,San Gregorio Atzompa,4989,4682,9671
+21126,Puebla,San Jerónimo Tecuanipan,3479,3118,6597
+21127,Puebla,San Jerónimo Xayacatlán,1872,1734,3606
+21128,Puebla,San José Chiapa,5336,5107,10443
+21129,Puebla,San José Miahuatlán,7298,6720,14018
+21130,Puebla,San Juan Atenco,1944,1660,3604
+21131,Puebla,San Juan Atzompa,467,508,975
+21132,Puebla,San Martín Texmelucan,80816,74922,155738
+21133,Puebla,San Martín Totoltepec,334,358,692
+21134,Puebla,San Matías Tlalancaleca,10756,10218,20974
+21135,Puebla,San Miguel Ixitlán,272,254,526
+21136,Puebla,San Miguel Xoxtla,6372,6089,12461
+21137,Puebla,San Nicolás Buenos Aires,5344,5120,10464
+21138,Puebla,San Nicolás de los Ranchos,6043,5737,11780
+21139,Puebla,San Pablo Anicano,1968,1791,3759
+21140,Puebla,San Pedro Cholula,71979,66454,138433
+21141,Puebla,San Pedro Yeloixtlahuaca,1803,1685,3488
+21142,Puebla,San Salvador el Seco,15649,14990,30639
+21143,Puebla,San Salvador el Verde,17925,16955,34880
+21144,Puebla,San Salvador Huixcolotla,8614,8176,16790
+21145,Puebla,San Sebastián Tlacotepec,6703,6486,13189
+21146,Puebla,Santa Catarina Tlaltempan,377,372,749
+21147,Puebla,Santa Inés Ahuatempan,3303,3038,6341
+21148,Puebla,Santa Isabel Cholula,5885,5613,11498
+21149,Puebla,Santiago Miahuatlán,15636,14673,30309
+21150,Puebla,Huehuetlán el Grande,3159,2946,6105
+21151,Puebla,Santo Tomás Hueyotlipan,4791,4524,9315
+21152,Puebla,Soltepec,6528,6103,12631
+21153,Puebla,Tecali de Herrera,12131,11494,23625
+21154,Puebla,Tecamachalco,41990,38781,80771
+21155,Puebla,Tecomatlán,3414,3416,6830
+21156,Puebla,Tehuacán,172905,154407,327312
+21157,Puebla,Tehuitzingo,6579,6093,12672
+21158,Puebla,Tenampulco,3439,3304,6743
+21159,Puebla,Teopantlán,2124,1712,3836
+21160,Puebla,Teotlalco,1849,1840,3689
+21161,Puebla,Tepanco de López,11817,10401,22218
+21162,Puebla,Tepango de Rodríguez,2236,1919,4155
+21163,Puebla,Tepatlaxco de Hidalgo,9734,9120,18854
+21164,Puebla,Tepeaca,43761,40509,84270
+21165,Puebla,Tepemaxalco,602,614,1216
+21166,Puebla,Tepeojuma,4779,4139,8918
+21167,Puebla,Tepetzintla,5458,4915,10373
+21168,Puebla,Tepexco,3819,3704,7523
+21169,Puebla,Tepexi de Rodríguez,11137,11194,22331
+21170,Puebla,Tepeyahualco,9834,9366,19200
+21171,Puebla,Tepeyahualco de Cuauhtémoc,2035,1816,3851
+21172,Puebla,Tetela de Ocampo,14116,13100,27216
+21173,Puebla,Teteles de Avila Castillo,3766,2887,6653
+21174,Puebla,Teziutlán,54934,48649,103583
+21175,Puebla,Tianguismanalco,7442,6990,14432
+21176,Puebla,Tilapa,5029,4635,9664
+21177,Puebla,Tlacotepec de Benito Juárez,29003,25754,54757
+21178,Puebla,Tlacuilotepec,8101,7876,15977
+21179,Puebla,Tlachichuca,16141,15498,31639
+21180,Puebla,Tlahuapan,21086,20461,41547
+21181,Puebla,Tlaltenango,3791,3634,7425
+21182,Puebla,Tlanepantla,2808,2582,5390
+21183,Puebla,Tlaola,10583,9850,20433
+21184,Puebla,Tlapacoya,3347,3075,6422
+21185,Puebla,Tlapanalá,5294,5050,10344
+21186,Puebla,Tlatlauquitepec,28959,26617,55576
+21187,Puebla,Tlaxco,2506,2428,4934
+21188,Puebla,Tochimilco,10119,9196,19315
+21189,Puebla,Tochtepec,11626,10828,22454
+21190,Puebla,Totoltepec de Guerrero,634,553,1187
+21191,Puebla,Tulcingo,5230,4641,9871
+21192,Puebla,Tuzamapan de Galeana,3015,2909,5924
+21193,Puebla,Tzicatlacoyan,3286,3190,6476
+21194,Puebla,Venustiano Carranza,14982,13413,28395
+21195,Puebla,Vicente Guerrero,14125,12434,26559
+21196,Puebla,Xayacatlán de Bravo,844,726,1570
+21197,Puebla,Xicotepec,42143,38448,80591
+21198,Puebla,Xicotlán,684,628,1312
+21199,Puebla,Xiutetelco,22264,20679,42943
+21200,Puebla,Xochiapulco,1818,1625,3443
+21201,Puebla,Xochiltepec,1807,1568,3375
+21202,Puebla,Xochitlán de Vicente Suárez,6763,6262,13025
+21203,Puebla,Xochitlán Todos Santos,3771,3407,7178
+21204,Puebla,Yaonáhuac,4243,3683,7926
+21205,Puebla,Yehualtepec,13683,12709,26392
+21206,Puebla,Zacapala,2442,2205,4647
+21207,Puebla,Zacapoaxtla,30736,27151,57887
+21208,Puebla,Zacatlán,45856,41505,87361
+21209,Puebla,Zapotitlán,4610,3985,8595
+21210,Puebla,Zapotitlán de Méndez,2882,2793,5675
+21211,Puebla,Zaragoza,8998,7754,16752
+21212,Puebla,Zautla,10889,9828,20717
+21213,Puebla,Zihuateutla,6193,5774,11967
+21214,Puebla,Zinacatepec,9578,8781,18359
+21215,Puebla,Zongozotla,2322,2217,4539
+21216,Puebla,Zoquiapan,1314,1138,2452
+21217,Puebla,Zoquitlán,10630,9705,20335
+22001,Querétaro,Amealco de Bonfil,34606,32235,66841
+22002,Querétaro,Pinal de Amoles,14072,13293,27365
+22003,Querétaro,Arroyo Seco,6872,6270,13142
+22004,Querétaro,Cadereyta de Montes,36082,32993,69075
+22005,Querétaro,Colón,33910,33211,67121
+22006,Querétaro,Corregidora,109535,103032,212567
+22007,Querétaro,Ezequiel Montes,23449,21692,45141
+22008,Querétaro,Huimilpan,19463,17345,36808
+22009,Querétaro,Jalpan de Serra,14307,13036,27343
+22010,Querétaro,Landa de Matamoros,9806,8988,18794
+22011,Querétaro,El Marqués,116185,115483,231668
+22012,Querétaro,Pedro Escobedo,39479,37925,77404
+22013,Querétaro,Peñamiller,9789,9352,19141
+22014,Querétaro,Querétaro,535188,514589,1049777
+22015,Querétaro,San Joaquín,4484,3875,8359
+22016,Querétaro,San Juan del Río,152454,145350,297804
+22017,Querétaro,Tequisquiapan,37178,35023,72201
+22018,Querétaro,Tolimán,14788,13128,27916
+23001,Quintana Roo,Cozumel,44211,44415,88626
+23002,Quintana Roo,Felipe Carrillo Puerto,42036,41954,83990
+23003,Quintana Roo,Isla Mujeres,11144,11542,22686
+23004,Quintana Roo,Othón P. Blanco,118552,115096,233648
+23005,Quintana Roo,Benito Juárez,452178,459325,911503
+23006,Quintana Roo,José María Morelos,19310,19855,39165
+23007,Quintana Roo,Lázaro Cárdenas,14327,14844,29171
+23008,Quintana Roo,Solidaridad,163324,170476,333800
+23009,Quintana Roo,Tulum,22331,24390,46721
+23010,Quintana Roo,Bacalar,20703,21051,41754
+23011,Quintana Roo,Puerto Morelos,13090,13831,26921
+24001,San Luis Potosí,Ahualulco,10029,8945,18974
+24002,San Luis Potosí,Alaquines,3998,3787,7785
+24003,San Luis Potosí,Aquismón,24346,24013,48359
+24004,San Luis Potosí,Armadillo de los Infante,2016,1997,4013
+24005,San Luis Potosí,Cárdenas,9582,8735,18317
+24006,San Luis Potosí,Catorce,4689,4890,9579
+24007,San Luis Potosí,Cedral,10164,9676,19840
+24008,San Luis Potosí,Cerritos,11293,10782,22075
+24009,San Luis Potosí,Cerro de San Pedro,2497,2553,5050
+24010,San Luis Potosí,Ciudad del Maíz,15325,14995,30320
+24011,San Luis Potosí,Ciudad Fernández,24663,23443,48106
+24012,San Luis Potosí,Tancanhuitz,10299,10001,20300
+24013,San Luis Potosí,Ciudad Valles,93009,86362,179371
+24014,San Luis Potosí,Coxcatlán,7897,7763,15660
+24015,San Luis Potosí,Charcas,11158,10656,21814
+24016,San Luis Potosí,Ebano,20968,19931,40899
+24017,San Luis Potosí,Guadalcázar,12608,12511,25119
+24018,San Luis Potosí,Huehuetlán,7852,7482,15334
+24019,San Luis Potosí,Lagunillas,2723,2730,5453
+24020,San Luis Potosí,Matehuala,52548,49651,102199
+24021,San Luis Potosí,Mexquitic de Carmona,30598,27871,58469
+24022,San Luis Potosí,Moctezuma,9955,9081,19036
+24023,San Luis Potosí,Rayón,7843,7458,15301
+24024,San Luis Potosí,Rioverde,50900,47043,97943
+24025,San Luis Potosí,Salinas,16233,14874,31107
+24026,San Luis Potosí,San Antonio,4678,4704,9382
+24027,San Luis Potosí,San Ciro de Acosta,5274,4941,10215
+24028,San Luis Potosí,San Luis Potosí,471011,440897,911908
+24029,San Luis Potosí,San Martín Chalchicuautla,9361,9107,18468
+24030,San Luis Potosí,San Nicolás Tolentino,2408,2371,4779
+24031,San Luis Potosí,Santa Catarina,6246,5917,12163
+24032,San Luis Potosí,Santa María del Río,20722,19158,39880
+24033,San Luis Potosí,Santo Domingo,5506,5279,10785
+24034,San Luis Potosí,San Vicente Tancuayalab,7534,7411,14945
+24035,San Luis Potosí,Soledad de Graciano Sánchez,170195,161877,332072
+24036,San Luis Potosí,Tamasopo,14438,14746,29184
+24037,San Luis Potosí,Tamazunchale,48828,46209,95037
+24038,San Luis Potosí,Tampacán,7067,7281,14348
+24039,San Luis Potosí,Tampamolón Corona,6848,6755,13603
+24040,San Luis Potosí,Tamuín,18859,18109,36968
+24041,San Luis Potosí,Tanlajás,9097,9111,18208
+24042,San Luis Potosí,Tanquián de Escobedo,6875,6573,13448
+24043,San Luis Potosí,Tierra Nueva,4246,3720,7966
+24044,San Luis Potosí,Vanegas,3751,3806,7557
+24045,San Luis Potosí,Venado,7172,7016,14188
+24046,San Luis Potosí,Villa de Arriaga,9213,8993,18206
+24047,San Luis Potosí,Villa de Guadalupe,4646,4631,9277
+24048,San Luis Potosí,Villa de la Paz,2664,2634,5298
+24049,San Luis Potosí,Villa de Ramos,20122,18267,38389
+24050,San Luis Potosí,Villa de Reyes,26749,26163,52912
+24051,San Luis Potosí,Villa Hidalgo,7803,7655,15458
+24052,San Luis Potosí,Villa Juárez,5169,5135,10304
+24053,San Luis Potosí,Axtla de Terrazas,16627,15917,32544
+24054,San Luis Potosí,Xilitla,25311,24430,49741
+24055,San Luis Potosí,Zaragoza,13904,13482,27386
+24056,San Luis Potosí,Villa de Arista,8888,8370,17258
+24057,San Luis Potosí,Matlapa,14885,14111,28996
+24058,San Luis Potosí,El Naranjo,10514,10445,20959
+25001,Sinaloa,Ahome,233994,225316,459310
+25002,Sinaloa,Angostura,21964,22129,44093
+25003,Sinaloa,Badiraguato,12873,13669,26542
+25004,Sinaloa,Concordia,12360,12539,24899
+25005,Sinaloa,Cosalá,8336,8676,17012
+25006,Sinaloa,Culiacán,512484,491046,1003530
+25007,Sinaloa,Choix,14445,14889,29334
+25008,Sinaloa,Elota,26793,28546,55339
+25009,Sinaloa,Escuinapa,29887,30101,59988
+25010,Sinaloa,El Fuerte,48137,48456,96593
+25011,Sinaloa,Guasave,146352,143018,289370
+25012,Sinaloa,Mazatlán,256060,245381,501441
+25013,Sinaloa,Mocorito,19783,20575,40358
+25014,Sinaloa,Rosario,25896,26449,52345
+25015,Sinaloa,Salvador Alvarado,41068,38424,79492
+25016,Sinaloa,San Ignacio,9223,10282,19505
+25017,Sinaloa,Sinaloa,38820,39850,78670
+25018,Sinaloa,Navolato,73653,75469,149122
+26001,Sonora,Aconchi,1227,1336,2563
+26002,Sonora,Agua Prieta,46118,45811,91929
+26003,Sonora,Alamos,12067,12909,24976
+26004,Sonora,Altar,4780,4712,9492
+26005,Sonora,Arivechi,583,594,1177
+26006,Sonora,Arizpe,1342,1446,2788
+26007,Sonora,Atil,316,310,626
+26008,Sonora,Bacadéhuachi,457,522,979
+26009,Sonora,Bacanora,369,390,759
+26010,Sonora,Bacerac,618,603,1221
+26011,Sonora,Bacoachi,725,750,1475
+26012,Sonora,Bácum,11367,11784,23151
+26013,Sonora,Banámichi,901,924,1825
+26014,Sonora,Baviácora,1529,1662,3191
+26015,Sonora,Bavispe,551,618,1169
+26016,Sonora,Benjamín Hill,2505,2483,4988
+26017,Sonora,Caborca,44386,44736,89122
+26018,Sonora,Cajeme,221883,214601,436484
+26019,Sonora,Cananea,19841,19610,39451
+26020,Sonora,Carbó,2378,2568,4946
+26021,Sonora,La Colorada,828,1020,1848
+26022,Sonora,Cucurpe,393,470,863
+26023,Sonora,Cumpas,2864,2965,5829
+26024,Sonora,Divisaderos,359,394,753
+26025,Sonora,Empalme,25463,25968,51431
+26026,Sonora,Etchojoa,30001,31308,61309
+26027,Sonora,Fronteras,4461,4580,9041
+26028,Sonora,Granados,485,524,1009
+26029,Sonora,Guaymas,78876,77987,156863
+26030,Sonora,Hermosillo,468773,467490,936263
+26031,Sonora,Huachinera,579,607,1186
+26032,Sonora,Huásabas,421,467,888
+26033,Sonora,Huatabampo,38265,39417,77682
+26034,Sonora,Huépac,449,494,943
+26035,Sonora,Imuris,6135,6401,12536
+26036,Sonora,Magdalena,16819,16230,33049
+26037,Sonora,Mazatán,507,594,1101
+26038,Sonora,Moctezuma,2630,2543,5173
+26039,Sonora,Naco,2877,2897,5774
+26040,Sonora,Nácori Chico,723,808,1531
+26041,Sonora,Nacozari de García,7095,7274,14369
+26042,Sonora,Navojoa,83123,81264,164387
+26043,Sonora,Nogales,132522,132260,264782
+26044,Sonora,Onavas,181,184,365
+26045,Sonora,Opodepe,1113,1325,2438
+26046,Sonora,Oquitoa,265,231,496
+26047,Sonora,Pitiquito,4428,4694,9122
+26048,Sonora,Puerto Peñasco,31053,31636,62689
+26049,Sonora,Quiriego,1472,1618,3090
+26050,Sonora,Rayón,687,809,1496
+26051,Sonora,Rosario,2346,2484,4830
+26052,Sonora,Sahuaripa,2538,2719,5257
+26053,Sonora,San Felipe de Jesús,168,201,369
+26054,Sonora,San Javier,243,294,537
+26055,Sonora,San Luis Río Colorado,98469,100552,199021
+26056,Sonora,San Miguel de Horcasitas,5122,5607,10729
+26057,Sonora,San Pedro de la Cueva,665,793,1458
+26058,Sonora,Santa Ana,8214,7989,16203
+26059,Sonora,Santa Cruz,873,962,1835
+26060,Sonora,Sáric,979,1079,2058
+26061,Sonora,Soyopa,599,769,1368
+26062,Sonora,Suaqui Grande,513,601,1114
+26063,Sonora,Tepache,557,621,1178
+26064,Sonora,Trincheras,642,739,1381
+26065,Sonora,Tubutama,690,783,1473
+26066,Sonora,Ures,4097,4451,8548
+26067,Sonora,Villa Hidalgo,681,748,1429
+26068,Sonora,Villa Pesqueira,451,592,1043
+26069,Sonora,Yécora,2378,2415,4793
+26070,Sonora,General Plutarco Elías Calles,6900,6727,13627
+26071,Sonora,Benito Juárez,10791,10901,21692
+26072,Sonora,San Ignacio Río Muerto,6937,7342,14279
+27001,Tabasco,Balancán,29282,29242,58524
+27002,Tabasco,Cárdenas,124434,118795,243229
+27003,Tabasco,Centla,54617,53114,107731
+27004,Tabasco,Centro,353527,330080,683607
+27005,Tabasco,Comalcalco,109594,105283,214877
+27006,Tabasco,Cunduacán,69985,67272,137257
+27007,Tabasco,Emiliano Zapata,16728,15453,32181
+27008,Tabasco,Huimanguillo,96975,93910,190885
+27009,Tabasco,Jalapa,18870,18879,37749
+27010,Tabasco,Jalpa de Méndez,46272,44913,91185
+27011,Tabasco,Jonuta,15344,15454,30798
+27012,Tabasco,Macuspana,81070,77531,158601
+27013,Tabasco,Nacajuca,77406,72894,150300
+27014,Tabasco,Paraíso,49069,47672,96741
+27015,Tabasco,Tacotalpa,24151,23754,47905
+27016,Tabasco,Teapa,29954,28764,58718
+27017,Tabasco,Tenosique,31649,30661,62310
+28001,Tamaulipas,Abasolo,4924,4898,9822
+28002,Tamaulipas,Aldama,14378,14347,28725
+28003,Tamaulipas,Altamira,136484,133306,269790
+28004,Tamaulipas,Antiguo Morelos,4463,4387,8850
+28005,Tamaulipas,Burgos,2055,2201,4256
+28006,Tamaulipas,Bustamante,3689,3853,7542
+28007,Tamaulipas,Camargo,7926,8620,16546
+28008,Tamaulipas,Casas,1965,2178,4143
+28009,Tamaulipas,Ciudad Madero,107685,98248,205933
+28010,Tamaulipas,Cruillas,845,826,1671
+28011,Tamaulipas,Gómez Farías,4058,4230,8288
+28012,Tamaulipas,González,21102,20368,41470
+28013,Tamaulipas,Güémez,7270,7762,15032
+28014,Tamaulipas,Guerrero,1688,2115,3803
+28015,Tamaulipas,Gustavo Díaz Ordaz,7811,7866,15677
+28016,Tamaulipas,Hidalgo,8323,8689,17012
+28017,Tamaulipas,Jaumave,8002,7992,15994
+28018,Tamaulipas,Jiménez,3204,3171,6375
+28019,Tamaulipas,Llera,7177,7468,14645
+28020,Tamaulipas,Mainero,1027,1021,2048
+28021,Tamaulipas,El Mante,55225,50919,106144
+28022,Tamaulipas,Matamoros,274081,267898,541979
+28023,Tamaulipas,Méndez,2138,2142,4280
+28024,Tamaulipas,Mier,3002,3383,6385
+28025,Tamaulipas,Miguel Alemán,12612,13625,26237
+28026,Tamaulipas,Miquihuana,1792,1912,3704
+28027,Tamaulipas,Nuevo Laredo,215616,209442,425058
+28028,Tamaulipas,Nuevo Morelos,1833,1977,3810
+28029,Tamaulipas,Ocampo,6460,6730,13190
+28030,Tamaulipas,Padilla,6767,6851,13618
+28031,Tamaulipas,Palmillas,956,961,1917
+28032,Tamaulipas,Reynosa,354406,350361,704767
+28033,Tamaulipas,Río Bravo,66363,66121,132484
+28034,Tamaulipas,San Carlos,3556,3855,7411
+28035,Tamaulipas,San Fernando,25693,25712,51405
+28036,Tamaulipas,San Nicolás,432,494,926
+28037,Tamaulipas,Soto la Marina,11570,12103,23673
+28038,Tamaulipas,Tampico,155805,141757,297562
+28039,Tamaulipas,Tula,14220,14010,28230
+28040,Tamaulipas,Valle Hermoso,30613,29442,60055
+28041,Tamaulipas,Victoria,180459,169229,349688
+28042,Tamaulipas,Villagrán,2626,2735,5361
+28043,Tamaulipas,Xicoténcatl,11294,10935,22229
+29001,Tlaxcala,Amaxac de Guerrero,5849,5554,11403
+29002,Tlaxcala,Apetatitlán de Antonio Carvajal,8258,7745,16003
+29003,Tlaxcala,Atlangatepec,3629,3458,7087
+29004,Tlaxcala,Atltzayanca,9168,8943,18111
+29005,Tlaxcala,Apizaco,42258,38467,80725
+29006,Tlaxcala,Calpulalpan,26556,24616,51172
+29007,Tlaxcala,El Carmen Tequexquitla,8927,8405,17332
+29008,Tlaxcala,Cuapiaxtla,8250,7972,16222
+29009,Tlaxcala,Cuaxomulco,3026,2902,5928
+29010,Tlaxcala,Chiautempan,37964,35251,73215
+29011,Tlaxcala,Muñoz de Domingo Arenas,2464,2291,4755
+29012,Tlaxcala,Españita,4830,4586,9416
+29013,Tlaxcala,Huamantla,51003,47761,98764
+29014,Tlaxcala,Hueyotlipan,7764,7426,15190
+29015,Tlaxcala,Ixtacuixtla de Mariano Matamoros,20054,18916,38970
+29016,Tlaxcala,Ixtenco,3882,3622,7504
+29017,Tlaxcala,Mazatecochco de José María Morelos,5773,5819,11592
+29018,Tlaxcala,Contla de Juan Cuamatzi,19787,18792,38579
+29019,Tlaxcala,Tepetitla de Lardizábal,11575,10699,22274
+29020,Tlaxcala,Sanctórum de Lázaro Cárdenas,4849,4583,9432
+29021,Tlaxcala,Nanacamilpa de Mariano Arista,9624,9062,18686
+29022,Tlaxcala,Acuamanala de Miguel Hidalgo,3248,3184,6432
+29023,Tlaxcala,Natívitas,13584,12725,26309
+29024,Tlaxcala,Panotla,14938,13419,28357
+29025,Tlaxcala,San Pablo del Monte,41886,40802,82688
+29026,Tlaxcala,Santa Cruz Tlaxcala,12514,11602,24116
+29027,Tlaxcala,Tenancingo,6664,6310,12974
+29028,Tlaxcala,Teolocholco,12881,12376,25257
+29029,Tlaxcala,Tepeyanco,6970,6358,13328
+29030,Tlaxcala,Terrenate,7791,7684,15475
+29031,Tlaxcala,Tetla de la Solidaridad,18031,17253,35284
+29032,Tlaxcala,Tetlatlahuca,7040,6521,13561
+29033,Tlaxcala,Tlaxcala,52644,47252,99896
+29034,Tlaxcala,Tlaxco,23361,22077,45438
+29035,Tlaxcala,Tocatlán,3175,3119,6294
+29036,Tlaxcala,Totolac,11801,10728,22529
+29037,Tlaxcala,Ziltlaltépec de Trinidad Sánchez Santos,4768,4439,9207
+29038,Tlaxcala,Tzompantepec,9270,8736,18006
+29039,Tlaxcala,Xaloztoc,12861,12746,25607
+29040,Tlaxcala,Xaltocan,5588,5013,10601
+29041,Tlaxcala,Papalotla de Xicohténcatl,17317,16182,33499
+29042,Tlaxcala,Xicohtzinco,7435,6762,14197
+29043,Tlaxcala,Yauhquemehcan,21854,20388,42242
+29044,Tlaxcala,Zacatelco,23777,21940,45717
+29045,Tlaxcala,Benito Juárez,3248,2963,6211
+29046,Tlaxcala,Emiliano Zapata,2524,2427,4951
+29047,Tlaxcala,Lázaro Cárdenas,1799,1735,3534
+29048,Tlaxcala,La Magdalena Tlaltelulco,9596,9440,19036
+29049,Tlaxcala,San Damián Texóloc,2962,2922,5884
+29050,Tlaxcala,San Francisco Tetlanohcan,6119,5642,11761
+29051,Tlaxcala,San Jerónimo Zacualpan,2152,1940,4092
+29052,Tlaxcala,San José Teacalco,3279,3157,6436
+29053,Tlaxcala,San Juan Huactzinco,4011,3677,7688
+29054,Tlaxcala,San Lorenzo Axocomanitla,2922,2767,5689
+29055,Tlaxcala,San Lucas Tecopilco,1536,1541,3077
+29056,Tlaxcala,Santa Ana Nopalucan,4052,3900,7952
+29057,Tlaxcala,Santa Apolonia Teacalco,2392,2244,4636
+29058,Tlaxcala,Santa Catarina Ayometla,4896,4567,9463
+29059,Tlaxcala,Santa Cruz Quilehtla,3921,3829,7750
+29060,Tlaxcala,Santa Isabel Xiloxoxtla,2786,2657,5443
+30001,Veracruz de Ignacio de la Llave,Acajete,4781,4920,9701
+30002,Veracruz de Ignacio de la Llave,Acatlán,1775,1666,3441
+30003,Veracruz de Ignacio de la Llave,Acayucan,42298,38517,80815
+30004,Veracruz de Ignacio de la Llave,Actopan,21132,20610,41742
+30005,Veracruz de Ignacio de la Llave,Acula,2583,2670,5253
+30006,Veracruz de Ignacio de la Llave,Acultzingo,11922,11178,23100
+30007,Veracruz de Ignacio de la Llave,Camarón de Tejeda,3343,3195,6538
+30008,Veracruz de Ignacio de la Llave,Alpatláhuac,5304,5034,10338
+30009,Veracruz de Ignacio de la Llave,Alto Lucero de Gutiérrez Barrios,14178,14006,28184
+30010,Veracruz de Ignacio de la Llave,Altotonga,33707,30527,64234
+30011,Veracruz de Ignacio de la Llave,Alvarado,29097,27938,57035
+30012,Veracruz de Ignacio de la Llave,Amatitlán,4018,3848,7866
+30013,Veracruz de Ignacio de la Llave,Naranjos Amatlán,14174,12669,26843
+30014,Veracruz de Ignacio de la Llave,Amatlán de los Reyes,24181,22774,46955
+30015,Veracruz de Ignacio de la Llave,Angel R. Cabada,17325,16514,33839
+30016,Veracruz de Ignacio de la Llave,La Antigua,14945,13737,28682
+30017,Veracruz de Ignacio de la Llave,Apazapan,2346,2363,4709
+30018,Veracruz de Ignacio de la Llave,Aquila,1049,929,1978
+30019,Veracruz de Ignacio de la Llave,Astacinga,3708,3201,6909
+30020,Veracruz de Ignacio de la Llave,Atlahuilco,5983,5594,11577
+30021,Veracruz de Ignacio de la Llave,Atoyac,12110,11351,23461
+30022,Veracruz de Ignacio de la Llave,Atzacan,11526,11125,22651
+30023,Veracruz de Ignacio de la Llave,Atzalan,24801,24379,49180
+30024,Veracruz de Ignacio de la Llave,Tlaltetela,8167,8318,16485
+30025,Veracruz de Ignacio de la Llave,Ayahualulco,13979,13238,27217
+30026,Veracruz de Ignacio de la Llave,Banderilla,13772,12221,25993
+30027,Veracruz de Ignacio de la Llave,Benito Juárez,8332,7788,16120
+30028,Veracruz de Ignacio de la Llave,Boca del Río,76565,67985,144550
+30029,Veracruz de Ignacio de la Llave,Calcahualco,6939,6762,13701
+30030,Veracruz de Ignacio de la Llave,Camerino Z. Mendoza,22148,19687,41835
+30031,Veracruz de Ignacio de la Llave,Carrillo Puerto,9551,9337,18888
+30032,Veracruz de Ignacio de la Llave,Catemaco,25852,23599,49451
+30033,Veracruz de Ignacio de la Llave,Cazones de Herrera,12575,11846,24421
+30034,Veracruz de Ignacio de la Llave,Cerro Azul,13413,11598,25011
+30035,Veracruz de Ignacio de la Llave,Citlaltépetl,5687,5478,11165
+30036,Veracruz de Ignacio de la Llave,Coacoatzintla,5689,5329,11018
+30037,Veracruz de Ignacio de la Llave,Coahuitlán,4186,3990,8176
+30038,Veracruz de Ignacio de la Llave,Coatepec,48815,45096,93911
+30039,Veracruz de Ignacio de la Llave,Coatzacoalcos,161559,149139,310698
+30040,Veracruz de Ignacio de la Llave,Coatzintla,28724,26292,55016
+30041,Veracruz de Ignacio de la Llave,Coetzala,1199,1156,2355
+30042,Veracruz de Ignacio de la Llave,Colipa,2899,2844,5743
+30043,Veracruz de Ignacio de la Llave,Comapa,9901,9975,19876
+30044,Veracruz de Ignacio de la Llave,Córdoba,108761,95960,204721
+30045,Veracruz de Ignacio de la Llave,Cosamaloapan de Carpio,28858,25879,54737
+30046,Veracruz de Ignacio de la Llave,Cosautlán de Carvajal,8187,7980,16167
+30047,Veracruz de Ignacio de la Llave,Coscomatepec,30756,28715,59471
+30048,Veracruz de Ignacio de la Llave,Cosoleacaque,68746,62157,130903
+30049,Veracruz de Ignacio de la Llave,Cotaxtla,11182,10868,22050
+30050,Veracruz de Ignacio de la Llave,Coxquihui,8431,7902,16333
+30051,Veracruz de Ignacio de la Llave,Coyutla,11955,11141,23096
+30052,Veracruz de Ignacio de la Llave,Cuichapa,6224,5645,11869
+30053,Veracruz de Ignacio de la Llave,Cuitláhuac,14565,13510,28075
+30054,Veracruz de Ignacio de la Llave,Chacaltianguis,5887,5574,11461
+30055,Veracruz de Ignacio de la Llave,Chalma,7006,6521,13527
+30056,Veracruz de Ignacio de la Llave,Chiconamel,3467,3143,6610
+30057,Veracruz de Ignacio de la Llave,Chiconquiaco,6951,6930,13881
+30058,Veracruz de Ignacio de la Llave,Chicontepec,27644,26214,53858
+30059,Veracruz de Ignacio de la Llave,Chinameca,11708,10930,22638
+30060,Veracruz de Ignacio de la Llave,Chinampa de Gorostiza,8356,7927,16283
+30061,Veracruz de Ignacio de la Llave,Las Choapas,41731,39349,81080
+30062,Veracruz de Ignacio de la Llave,Chocamán,10561,10278,20839
+30063,Veracruz de Ignacio de la Llave,Chontla,6833,6526,13359
+30064,Veracruz de Ignacio de la Llave,Chumatlán,2114,1894,4008
+30065,Veracruz de Ignacio de la Llave,Emiliano Zapata,44327,41162,85489
+30066,Veracruz de Ignacio de la Llave,Espinal,13809,13021,26830
+30067,Veracruz de Ignacio de la Llave,Filomeno Mata,9885,9294,19179
+30068,Veracruz de Ignacio de la Llave,Fortín,35130,31242,66372
+30069,Veracruz de Ignacio de la Llave,Gutiérrez Zamora,12897,11188,24085
+30070,Veracruz de Ignacio de la Llave,Hidalgotitlán,9127,9148,18275
+30071,Veracruz de Ignacio de la Llave,Huatusco,31310,28610,59920
+30072,Veracruz de Ignacio de la Llave,Huayacocotla,11329,10467,21796
+30073,Veracruz de Ignacio de la Llave,Hueyapan de Ocampo,21469,20201,41670
+30074,Veracruz de Ignacio de la Llave,Huiloapan de Cuauhtémoc,3836,3457,7293
+30075,Veracruz de Ignacio de la Llave,Ignacio de la Llave,8566,7959,16525
+30076,Veracruz de Ignacio de la Llave,Ilamatlán,7027,6350,13377
+30077,Veracruz de Ignacio de la Llave,Isla,22092,20715,42807
+30078,Veracruz de Ignacio de la Llave,Ixcatepec,6299,6080,12379
+30079,Veracruz de Ignacio de la Llave,Ixhuacán de los Reyes,5770,5617,11387
+30080,Veracruz de Ignacio de la Llave,Ixhuatlán del Café,11672,11460,23132
+30081,Veracruz de Ignacio de la Llave,Ixhuatlancillo,14386,12909,27295
+30082,Veracruz de Ignacio de la Llave,Ixhuatlán del Sureste,8063,7768,15831
+30083,Veracruz de Ignacio de la Llave,Ixhuatlán de Madero,26113,24723,50836
+30084,Veracruz de Ignacio de la Llave,Ixmatlahuacan,2862,2712,5574
+30085,Veracruz de Ignacio de la Llave,Ixtaczoquitlán,38641,35363,74004
+30086,Veracruz de Ignacio de la Llave,Jalacingo,24150,22644,46794
+30087,Veracruz de Ignacio de la Llave,Xalapa,261710,226821,488531
+30088,Veracruz de Ignacio de la Llave,Jalcomulco,2517,2537,5054
+30089,Veracruz de Ignacio de la Llave,Jáltipan,20477,18192,38669
+30090,Veracruz de Ignacio de la Llave,Jamapa,5712,5420,11132
+30091,Veracruz de Ignacio de la Llave,Jesús Carranza,14445,14079,28524
+30092,Veracruz de Ignacio de la Llave,Xico,20370,19253,39623
+30093,Veracruz de Ignacio de la Llave,Jilotepec,8570,8015,16585
+30094,Veracruz de Ignacio de la Llave,Juan Rodríguez Clara,19677,18690,38367
+30095,Veracruz de Ignacio de la Llave,Juchique de Ferrer,7581,7478,15059
+30096,Veracruz de Ignacio de la Llave,Landero y Coss,787,756,1543
+30097,Veracruz de Ignacio de la Llave,Lerdo de Tejada,10139,8984,19123
+30098,Veracruz de Ignacio de la Llave,Magdalena,1708,1591,3299
+30099,Veracruz de Ignacio de la Llave,Maltrata,9549,8778,18327
+30100,Veracruz de Ignacio de la Llave,Manlio Fabio Altamirano,12181,11737,23918
+30101,Veracruz de Ignacio de la Llave,Mariano Escobedo,20150,18520,38670
+30102,Veracruz de Ignacio de la Llave,Martínez de la Torre,56666,52176,108842
+30103,Veracruz de Ignacio de la Llave,Mecatlán,6503,6296,12799
+30104,Veracruz de Ignacio de la Llave,Mecayapan,8906,8228,17134
+30105,Veracruz de Ignacio de la Llave,Medellín de Bravo,49517,45685,95202
+30106,Veracruz de Ignacio de la Llave,Miahuatlán,2435,2406,4841
+30107,Veracruz de Ignacio de la Llave,Las Minas,1481,1453,2934
+30108,Veracruz de Ignacio de la Llave,Minatitlán,75987,68789,144776
+30109,Veracruz de Ignacio de la Llave,Misantla,33731,32030,65761
+30110,Veracruz de Ignacio de la Llave,Mixtla de Altamirano,6143,5982,12125
+30111,Veracruz de Ignacio de la Llave,Moloacán,8540,7953,16493
+30112,Veracruz de Ignacio de la Llave,Naolinco,11709,11126,22835
+30113,Veracruz de Ignacio de la Llave,Naranjal,2382,2232,4614
+30114,Veracruz de Ignacio de la Llave,Nautla,5080,5050,10130
+30115,Veracruz de Ignacio de la Llave,Nogales,19539,17775,37314
+30116,Veracruz de Ignacio de la Llave,Oluta,8849,8178,17027
+30117,Veracruz de Ignacio de la Llave,Omealca,12353,11420,23773
+30118,Veracruz de Ignacio de la Llave,Orizaba,66442,56740,123182
+30119,Veracruz de Ignacio de la Llave,Otatitlán,2912,2739,5651
+30120,Veracruz de Ignacio de la Llave,Oteapan,5430,4913,10343
+30121,Veracruz de Ignacio de la Llave,Ozuluama de Mascareñas,11144,11612,22756
+30122,Veracruz de Ignacio de la Llave,Pajapan,9171,8880,18051
+30123,Veracruz de Ignacio de la Llave,Pánuco,48966,47219,96185
+30124,Veracruz de Ignacio de la Llave,Papantla,82732,77178,159910
+30125,Veracruz de Ignacio de la Llave,Paso del Macho,16277,15617,31894
+30126,Veracruz de Ignacio de la Llave,Paso de Ovejas,16911,16531,33442
+30127,Veracruz de Ignacio de la Llave,La Perla,14541,13717,28258
+30128,Veracruz de Ignacio de la Llave,Perote,39137,38295,77432
+30129,Veracruz de Ignacio de la Llave,Platón Sánchez,9366,8687,18053
+30130,Veracruz de Ignacio de la Llave,Playa Vicente,20483,18844,39327
+30131,Veracruz de Ignacio de la Llave,Poza Rica de Hidalgo,101253,88204,189457
+30132,Veracruz de Ignacio de la Llave,Las Vigas de Ramírez,10338,9962,20300
+30133,Veracruz de Ignacio de la Llave,Pueblo Viejo,29153,28756,57909
+30134,Veracruz de Ignacio de la Llave,Puente Nacional,12051,11493,23544
+30135,Veracruz de Ignacio de la Llave,Rafael Delgado,12323,11804,24127
+30136,Veracruz de Ignacio de la Llave,Rafael Lucio,4319,4024,8343
+30137,Veracruz de Ignacio de la Llave,Los Reyes,3211,3097,6308
+30138,Veracruz de Ignacio de la Llave,Río Blanco,22483,19312,41795
+30139,Veracruz de Ignacio de la Llave,Saltabarranca,3174,2952,6126
+30140,Veracruz de Ignacio de la Llave,San Andrés Tenejapan,1614,1520,3134
+30141,Veracruz de Ignacio de la Llave,San Andrés Tuxtla,85442,76986,162428
+30142,Veracruz de Ignacio de la Llave,San Juan Evangelista,16633,15998,32631
+30143,Veracruz de Ignacio de la Llave,Santiago Tuxtla,29981,27104,57085
+30144,Veracruz de Ignacio de la Llave,Sayula de Alemán,16771,15629,32400
+30145,Veracruz de Ignacio de la Llave,Soconusco,8648,7926,16574
+30146,Veracruz de Ignacio de la Llave,Sochiapa,1969,1956,3925
+30147,Veracruz de Ignacio de la Llave,Soledad Atzompa,12577,12001,24578
+30148,Veracruz de Ignacio de la Llave,Soledad de Doblado,14258,13872,28130
+30149,Veracruz de Ignacio de la Llave,Soteapan,17854,16531,34385
+30150,Veracruz de Ignacio de la Llave,Tamalín,5810,5821,11631
+30151,Veracruz de Ignacio de la Llave,Tamiahua,10910,10992,21902
+30152,Veracruz de Ignacio de la Llave,Tampico Alto,5634,5927,11561
+30153,Veracruz de Ignacio de la Llave,Tancoco,3010,2785,5795
+30154,Veracruz de Ignacio de la Llave,Tantima,5916,6075,11991
+30155,Veracruz de Ignacio de la Llave,Tantoyuca,51826,48133,99959
+30156,Veracruz de Ignacio de la Llave,Tatatila,2950,3091,6041
+30157,Veracruz de Ignacio de la Llave,Castillo de Teayo,10209,9936,20145
+30158,Veracruz de Ignacio de la Llave,Tecolutla,12449,12102,24551
+30159,Veracruz de Ignacio de la Llave,Tehuipango,15461,14225,29686
+30160,Veracruz de Ignacio de la Llave,Álamo Temapache,54522,52748,107270
+30161,Veracruz de Ignacio de la Llave,Tempoal,17542,16866,34408
+30162,Veracruz de Ignacio de la Llave,Tenampa,3223,3225,6448
+30163,Veracruz de Ignacio de la Llave,Tenochtitlán,2558,2482,5040
+30164,Veracruz de Ignacio de la Llave,Teocelo,8740,8217,16957
+30165,Veracruz de Ignacio de la Llave,Tepatlaxco,4395,4530,8925
+30166,Veracruz de Ignacio de la Llave,Tepetlán,4598,4807,9405
+30167,Veracruz de Ignacio de la Llave,Tepetzintla,7423,7196,14619
+30168,Veracruz de Ignacio de la Llave,Tequila,8277,8066,16343
+30169,Veracruz de Ignacio de la Llave,José Azueta,11573,11136,22709
+30170,Veracruz de Ignacio de la Llave,Texcatepec,5550,5274,10824
+30171,Veracruz de Ignacio de la Llave,Texhuacán,2931,2644,5575
+30172,Veracruz de Ignacio de la Llave,Texistepec,10124,9801,19925
+30173,Veracruz de Ignacio de la Llave,Tezonapa,27726,26811,54537
+30174,Veracruz de Ignacio de la Llave,Tierra Blanca,49843,45759,95602
+30175,Veracruz de Ignacio de la Llave,Tihuatlán,48069,44657,92726
+30176,Veracruz de Ignacio de la Llave,Tlacojalpan,2270,2219,4489
+30177,Veracruz de Ignacio de la Llave,Tlacolulan,5934,5751,11685
+30178,Veracruz de Ignacio de la Llave,Tlacotalpan,6675,6223,12898
+30179,Veracruz de Ignacio de la Llave,Tlacotepec de Mejía,2154,2130,4284
+30180,Veracruz de Ignacio de la Llave,Tlachichilco,5593,5307,10900
+30181,Veracruz de Ignacio de la Llave,Tlalixcoyan,19415,18380,37795
+30182,Veracruz de Ignacio de la Llave,Tlalnelhuayocan,10079,9585,19664
+30183,Veracruz de Ignacio de la Llave,Tlapacoyan,31779,29598,61377
+30184,Veracruz de Ignacio de la Llave,Tlaquilpa,4222,3711,7933
+30185,Veracruz de Ignacio de la Llave,Tlilapan,2855,2693,5548
+30186,Veracruz de Ignacio de la Llave,Tomatlán,3659,3538,7197
+30187,Veracruz de Ignacio de la Llave,Tonayán,3149,2956,6105
+30188,Veracruz de Ignacio de la Llave,Totutla,8692,8525,17217
+30189,Veracruz de Ignacio de la Llave,Tuxpan,80405,74195,154600
+30190,Veracruz de Ignacio de la Llave,Tuxtilla,1144,1114,2258
+30191,Veracruz de Ignacio de la Llave,Ursulo Galván,15629,14468,30097
+30192,Veracruz de Ignacio de la Llave,Vega de Alatorre,10432,9772,20204
+30193,Veracruz de Ignacio de la Llave,Veracruz,319545,287664,607209
+30194,Veracruz de Ignacio de la Llave,Villa Aldama,6379,6113,12492
+30195,Veracruz de Ignacio de la Llave,Xoxocotla,2939,2961,5900
+30196,Veracruz de Ignacio de la Llave,Yanga,9477,8425,17902
+30197,Veracruz de Ignacio de la Llave,Yecuatla,5662,5543,11205
+30198,Veracruz de Ignacio de la Llave,Zacualpan,3550,3238,6788
+30199,Veracruz de Ignacio de la Llave,Zaragoza,6262,5637,11899
+30200,Veracruz de Ignacio de la Llave,Zentla,6293,6288,12581
+30201,Veracruz de Ignacio de la Llave,Zongolica,23263,21765,45028
+30202,Veracruz de Ignacio de la Llave,Zontecomatlán de López y Fuentes,7490,7154,14644
+30203,Veracruz de Ignacio de la Llave,Zozocolco de Hidalgo,7504,7020,14524
+30204,Veracruz de Ignacio de la Llave,Agua Dulce,23040,21064,44104
+30205,Veracruz de Ignacio de la Llave,El Higo,9767,9635,19402
+30206,Veracruz de Ignacio de la Llave,Nanchital de Lázaro Cárdenas del Río,15322,13887,29209
+30207,Veracruz de Ignacio de la Llave,Tres Valles,23279,21699,44978
+30208,Veracruz de Ignacio de la Llave,Carlos A. Carrillo,12286,11090,23376
+30209,Veracruz de Ignacio de la Llave,Tatahuicapan de Juárez,7861,7183,15044
+30210,Veracruz de Ignacio de la Llave,Uxpanapa,15451,15440,30891
+30211,Veracruz de Ignacio de la Llave,San Rafael,15454,14897,30351
+30212,Veracruz de Ignacio de la Llave,Santiago Sochiapan,6747,6315,13062
+31001,Yucatán,Abalá,3247,3303,6550
+31002,Yucatán,Acanceh,8393,8379,16772
+31003,Yucatán,Akil,6185,6100,12285
+31004,Yucatán,Baca,3152,3043,6195
+31005,Yucatán,Bokobá,1078,1089,2167
+31006,Yucatán,Buctzotz,4525,4634,9159
+31007,Yucatán,Cacalchén,3721,3769,7490
+31008,Yucatán,Calotmul,1962,1987,3949
+31009,Yucatán,Cansahcab,2278,2188,4466
+31010,Yucatán,Cantamayec,1332,1423,2755
+31011,Yucatán,Celestún,4154,4235,8389
+31012,Yucatán,Cenotillo,1880,1856,3736
+31013,Yucatán,Conkal,8501,8170,16671
+31014,Yucatán,Cuncunul,829,885,1714
+31015,Yucatán,Cuzamá,2739,2821,5560
+31016,Yucatán,Chacsinkín,1516,1588,3104
+31017,Yucatán,Chankom,2327,2359,4686
+31018,Yucatán,Chapab,1687,1698,3385
+31019,Yucatán,Chemax,19359,19575,38934
+31020,Yucatán,Chicxulub Pueblo,2218,2279,4497
+31021,Yucatán,Chichimilá,4631,4775,9406
+31022,Yucatán,Chikindzonot,2171,2192,4363
+31023,Yucatán,Chocholá,2373,2490,4863
+31024,Yucatán,Chumayel,1647,1597,3244
+31025,Yucatán,Dzán,3064,2939,6003
+31026,Yucatán,Dzemul,1825,1797,3622
+31027,Yucatán,Dzidzantún,4134,4211,8345
+31028,Yucatán,Dzilam de Bravo,1462,1474,2936
+31029,Yucatán,Dzilam González,3067,3173,6240
+31030,Yucatán,Dzitás,1959,2056,4015
+31031,Yucatán,Dzoncauich,1396,1422,2818
+31032,Yucatán,Espita,8267,8512,16779
+31033,Yucatán,Halachó,10582,10673,21255
+31034,Yucatán,Hocabá,3265,3249,6514
+31035,Yucatán,Hoctún,3210,3174,6384
+31036,Yucatán,Homún,4021,4069,8090
+31037,Yucatán,Huhí,2552,2698,5250
+31038,Yucatán,Hunucmá,17680,17457,35137
+31039,Yucatán,Ixil,2086,2100,4186
+31040,Yucatán,Izamal,14355,14200,28555
+31041,Yucatán,Kanasín,71527,70412,141939
+31042,Yucatán,Kantunil,2823,2730,5553
+31043,Yucatán,Kaua,1681,1724,3405
+31044,Yucatán,Kinchil,3738,3792,7530
+31045,Yucatán,Kopomá,1290,1387,2677
+31046,Yucatán,Mama,1681,1615,3296
+31047,Yucatán,Maní,3024,2944,5968
+31048,Yucatán,Maxcanú,11883,12108,23991
+31049,Yucatán,Mayapán,1896,2069,3965
+31050,Yucatán,Mérida,515760,479369,995129
+31051,Yucatán,Mocochá,1673,1757,3430
+31052,Yucatán,Motul,19127,18677,37804
+31053,Yucatán,Muna,6747,6747,13494
+31054,Yucatán,Muxupip,1531,1459,2990
+31055,Yucatán,Opichén,3503,3577,7080
+31056,Yucatán,Oxkutzcab,17544,16310,33854
+31057,Yucatán,Panabá,3930,3836,7766
+31058,Yucatán,Peto,13067,12887,25954
+31059,Yucatán,Progreso,33029,32979,66008
+31060,Yucatán,Quintana Roo,496,480,976
+31061,Yucatán,Río Lagartos,1941,2033,3974
+31062,Yucatán,Sacalum,2402,2560,4962
+31063,Yucatán,Samahil,2796,2835,5631
+31064,Yucatán,Sanahcat,843,858,1701
+31065,Yucatán,San Felipe,1029,1089,2118
+31066,Yucatán,Santa Elena,2118,2102,4220
+31067,Yucatán,Seyé,4924,5129,10053
+31068,Yucatán,Sinanché,1558,1648,3206
+31069,Yucatán,Sotuta,4385,4582,8967
+31070,Yucatán,Sucilá,1990,1981,3971
+31071,Yucatán,Sudzal,950,999,1949
+31072,Yucatán,Suma,894,963,1857
+31073,Yucatán,Tahdziú,2845,3009,5854
+31074,Yucatán,Tahmek,1865,1909,3774
+31075,Yucatán,Teabo,3475,3446,6921
+31076,Yucatán,Tecoh,8898,9041,17939
+31077,Yucatán,Tekal de Venegas,1312,1371,2683
+31078,Yucatán,Tekantó,1863,1884,3747
+31079,Yucatán,Tekax,22934,22128,45062
+31080,Yucatán,Tekit,5434,5586,11020
+31081,Yucatán,Tekom,1690,1665,3355
+31082,Yucatán,Telchac Pueblo,1801,1711,3512
+31083,Yucatán,Telchac Puerto,962,953,1915
+31084,Yucatán,Temax,3494,3543,7037
+31085,Yucatán,Temozón,8260,8420,16680
+31086,Yucatán,Tepakán,1065,1068,2133
+31087,Yucatán,Tetiz,2680,2784,5464
+31088,Yucatán,Teya,962,955,1917
+31089,Yucatán,Ticul,20558,19937,40495
+31090,Yucatán,Timucuy,3715,3788,7503
+31091,Yucatán,Tinum,6315,6385,12700
+31092,Yucatán,Tixcacalcupul,3949,3939,7888
+31093,Yucatán,Tixkokob,9383,9037,18420
+31094,Yucatán,Tixmehuac,2726,2718,5444
+31095,Yucatán,Tixpéhual,2874,2816,5690
+31096,Yucatán,Tizimín,40618,40054,80672
+31097,Yucatán,Tunkás,1795,1889,3684
+31098,Yucatán,Tzucacab,7677,7669,15346
+31099,Yucatán,Uayma,2100,2091,4191
+31100,Yucatán,Ucú,2034,2015,4049
+31101,Yucatán,Umán,34725,34422,69147
+31102,Yucatán,Valladolid,43535,41925,85460
+31103,Yucatán,Xocchel,1701,1750,3451
+31104,Yucatán,Yaxcabá,7994,8356,16350
+31105,Yucatán,Yaxkukul,1665,1628,3293
+31106,Yucatán,Yobaín,1105,1110,2215
+32001,Zacatecas,Apozol,3219,3041,6260
+32002,Zacatecas,Apulco,2603,2339,4942
+32003,Zacatecas,Atolinga,1146,1131,2277
+32004,Zacatecas,Benito Juárez,2251,2242,4493
+32005,Zacatecas,Calera,23180,22579,45759
+32006,Zacatecas,Cañitas de Felipe Pescador,4228,4027,8255
+32007,Zacatecas,Concepción del Oro,6050,6065,12115
+32008,Zacatecas,Cuauhtémoc,6918,6548,13466
+32009,Zacatecas,Chalchihuites,5194,4892,10086
+32010,Zacatecas,Fresnillo,122765,117767,240532
+32011,Zacatecas,Trinidad García de la Cadena,1706,1656,3362
+32012,Zacatecas,Genaro Codina,4225,3943,8168
+32013,Zacatecas,General Enrique Estrada,3363,3281,6644
+32014,Zacatecas,General Francisco R. Murguía,10417,9774,20191
+32015,Zacatecas,El Plateado de Joaquín Amaro,798,781,1579
+32016,Zacatecas,General Pánfilo Natera,12085,11441,23526
+32017,Zacatecas,Guadalupe,109285,102455,211740
+32018,Zacatecas,Huanusco,2290,2257,4547
+32019,Zacatecas,Jalpa,12868,12428,25296
+32020,Zacatecas,Jerez,30745,29165,59910
+32021,Zacatecas,Jiménez del Teul,2255,2210,4465
+32022,Zacatecas,Juan Aldama,10184,9565,19749
+32023,Zacatecas,Juchipila,6364,5887,12251
+32024,Zacatecas,Loreto,27442,26267,53709
+32025,Zacatecas,Luis Moya,6750,6434,13184
+32026,Zacatecas,Mazapil,8663,9111,17774
+32027,Zacatecas,Melchor Ocampo,1281,1455,2736
+32028,Zacatecas,Mezquital del Oro,1235,1216,2451
+32029,Zacatecas,Miguel Auza,12138,11575,23713
+32030,Zacatecas,Momax,1261,1185,2446
+32031,Zacatecas,Monte Escobedo,4399,4284,8683
+32032,Zacatecas,Morelos,6655,6552,13207
+32033,Zacatecas,Moyahua de Estrada,2312,2218,4530
+32034,Zacatecas,Nochistlán de Mejía,14463,13482,27945
+32035,Zacatecas,Noria de Ángeles,8384,7900,16284
+32036,Zacatecas,Ojocaliente,22882,21262,44144
+32037,Zacatecas,Pánuco,8797,8780,17577
+32038,Zacatecas,Pinos,37485,34756,72241
+32039,Zacatecas,Río Grande,33255,31280,64535
+32040,Zacatecas,Sain Alto,11201,10643,21844
+32041,Zacatecas,El Salvador,1235,1274,2509
+32042,Zacatecas,Sombrerete,32198,31467,63665
+32043,Zacatecas,Susticacán,701,664,1365
+32044,Zacatecas,Tabasco,8481,8107,16588
+32045,Zacatecas,Tepechitlán,4337,3984,8321
+32046,Zacatecas,Tepetongo,3284,3206,6490
+32047,Zacatecas,Teúl de González Ortega,2744,2612,5356
+32048,Zacatecas,Tlaltenango de Sánchez Román,14078,13224,27302
+32049,Zacatecas,Valparaíso,16432,16029,32461
+32050,Zacatecas,Vetagrande,5271,5005,10276
+32051,Zacatecas,Villa de Cos,17368,17255,34623
+32052,Zacatecas,Villa García,9898,9627,19525
+32053,Zacatecas,Villa González Ortega,6933,6275,13208
+32054,Zacatecas,Villa Hidalgo,9942,9504,19446
+32055,Zacatecas,Villanueva,15968,15590,31558
+32056,Zacatecas,Zacatecas,77635,71972,149607
+32057,Zacatecas,Trancoso,10416,10039,20455
+32058,Zacatecas,Santa María de la Paz,1417,1350,2767

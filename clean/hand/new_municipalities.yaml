@@ -1,0 +1,19 @@
+# Municipios creados después del Censo 2020: clave nueva -> clave del
+# municipio de 2020 del que se separaron, para usar los límites de 2020.
+# Fuente: Archivo Histórico de Localidades del INEGI (consultado el 13 nov
+# 2026), "Viene del municipio..." de cada localidad del municipio nuevo,
+# ponderado por la población de 2020 de cada localidad.
+
+# San Felipe, B.C.: 97% de la población de Mexicali, 3% de Ensenada
+"02007": "02002"
+# Dzitbalché, Camp.: 100% de Calkiní
+"04013": "04001"
+# Ñuu Savi, Gro.: 100% de Ayutla de los Libres
+"12083": "12012"
+# San Nicolás, Gro.: 100% de Cuajinicuilapa
+"12085": "12023"
+# Eldorado, Sin.: 100% de Culiacán
+"25019": "25006"
+# Juan José Ríos, Sin.: ~80% de Guasave (la cabecera estaba en Guasave, con
+# una parte en Ahome), ~17% de Ahome, y el resto de El Fuerte y Sinaloa
+"25020": "25011"

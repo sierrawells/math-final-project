@@ -1,0 +1,600 @@
+---
+title: "Concentración espacial de los homicidios de hombres y de mujeres en los municipios de México"
+author:
+  - "Sierra Wells"
+  - "Matemáticas"
+  - "MCIG (Geointeligencia Computacional)"
+  - "CentroGeo"
+date: "17 noviembre 2026"
+output: pdf_document
+knit: (function(input, ...) rmarkdown::render(input, output_dir = file.path(dirname(input), "../output"), intermediates_dir = tempdir()))
+geometry: margin=0.75in
+classoption: twocolumn
+linkcolor: blue
+header-includes:
+  - \renewcommand{\and}{\\}
+  - \raggedbottom
+  - \usepackage{titlesec}
+  - \usepackage{enumitem}
+  - \usepackage{booktabs}
+  - \usepackage{float}
+  - \setlist{nosep}
+  - \setlength{\arraycolsep}{1.5pt}
+  - \renewcommand{\tablename}{Tabla}
+  - \renewcommand{\figurename}{Figura}
+  - \titlespacing*{\section}{0pt}{4pt plus 1pt minus 2pt}{2pt plus 1pt minus 1pt}
+  - \titlespacing*{\subsection}{0pt}{3pt plus 1pt minus 1pt}{1pt plus 1pt minus 1pt}
+  - \titlespacing*{\subsubsection}{0pt}{4pt plus 1pt minus 1pt}{1pt}
+---
+
+```{r setup, include = F}
+#
+# Author: SW
+# Maintainer(s): SW
+# License: MIT License, Sierra Wells 2026
+# ---------------------------------------------
+
+# Packages
+if (!require(pacman)) install.packages("pacman")
+pacman::p_load(tidyverse, here, sf, spdep, knitr, janitor)
+
+# Files ====
+paths <- list(
+  homicides = here("write/input/1_clean_homicides.csv"),
+  population = here("write/input/2_clean_population.csv"),
+  # Capa municipal del Marco Geoestadístico 2020 integrado del INEGI
+  mun_borders = here("write/input/00mun.shp"))
+
+knitr::opts_chunk$set(echo = F, message = F, warning = F)
+# Salida de R al ancho de una columna
+options(width = 40)
+
+# Read data ====
+homicides <- read_csv(paths$homicides, col_types = cols(cve_mun = col_character()))
+population <- read_csv(paths$population,
+                       col_types = cols(cve_mun = col_character()))
+mun_borders <- st_read(paths$mun_borders, quiet = T) %>% 
+  clean_names() %>% 
+  mutate(cve_mun = as.character(cvegeo))
+
+stopifnot(
+  nrow(population) == 2469,
+  all(mun_borders$cve_mun %in% population$cve_mun))
+
+# Process data ====
+homicide_rates <- population %>% 
+  left_join(homicides, by = "cve_mun") %>%
+  replace_na(list(homicides_men = 0, homicides_women = 0)) %>%
+  mutate(
+    rate_men = (homicides_men / pop_men) * 100000,
+    rate_women = (homicides_women / pop_women) * 100000)
+
+stopifnot(all(homicide_rates$rate_men >= 0),
+          all(homicide_rates$rate_women >= 0))
+
+# Mismo orden de municipios que homicide_rates, para que el renglón i de W
+# corresponda al elemento i de y
+mun_borders <- mun_borders %>%
+  slice(match(homicide_rates$cve_mun, cve_mun))
+
+stopifnot(identical(mun_borders$cve_mun, homicide_rates$cve_mun))
+
+```
+
+# Resumen
+Este trabajo analiza si los homicidios de hombres y de mujeres se concentran espacialmente de la misma forma en los 2,469 municipios de México. Con las Estadísticas de Defunciones Registradas del INEGI de 2020 a 2024 y la población del Censo 2020, se calcularon las tasas de homicidio de cada sexo y, en forma matricial, sus índices global y local de Moran. Los homicidios de ambos sexos se concentran espacialmente de forma significativa, aunque el índice global de los hombres ($I = 0.388$) es casi el doble que el de las mujeres ($I = 0.198$). El 87.6% de los *hot spots* de homicidios de mujeres también lo son de homicidios de hombres, pero solo el 48.2% de los *hot spots* de hombres lo son de mujeres.
+
+# 1. Introducción
+Aunque los asesinatos de mujeres en México suelen analizarse por separado de la violencia homicida en general, un análisis cuantitativo de los homicidios en el país indica que no se puede hablar de uno sin hablar del otro. En su informe *Claves para entender y prevenir los asesinatos de mujeres en México*, Data Cívica y el CIDE (2019) demuestran que en el contexto de violencia generalizada en el país, los asesinatos de mujeres y de hombres siguen importantes patrones compartidos. Tanto para los hombres como para las mujeres, los homicidios se dispararon a partir de 2007 en el marco de la llamada "guerra contra el narcotráfico". Mientras que los asesinatos de las mujeres en el hogar se han mantenido en niveles más o menos constantes a lo largo de las últimas dos décadas, para ambos sexos el aumento en las tasas de homicidios se debe principalmente al incremento considerable en homicidios ocurridos en la vía pública y por medio de arma de fuego. Por lo tanto, los asesinatos de las mujeres deben entenderse no como un fenómeno aislado de los homicidios de los hombres, sino como una parte entrelazada del contexto más amplio de violencia en el país. Comparar la concentración espacial de ambos permite entender hasta qué punto la violencia contra las mujeres sigue a la violencia generalizada y hasta qué punto responde a dinámicas espaciales propias.
+
+La concentración espacial de los homicidios en México se ha medido antes con el índice de Moran. Osorio (2015) analizó la violencia entre organizaciones del narcotráfico en los 2,456 municipios del país entre 2000 y 2010. Con el índice global de Moran mostró que la violencia se agrupa espacialmente y que ese agrupamiento creció a lo largo del periodo, y con el índice local identificó los municipios que forman *clusters* de violencia. Sin embargo, su análisis no distingue a las víctimas por sexo. Por su parte, Data Cívica y el CIDE (2019) encuentran una correlación general entre los homicidios de hombres y de mujeres a nivel municipal: entre 2008 y 2017, los homicidios de hombres explicaban el 33% de los homicidios de mujeres. También mapean las tasas de ambos sexos por municipio y observan que sus patrones geográficos son muy parecidos, pero hacen la comparación de forma visual: no calculan una medida de agrupamiento espacial ni identifican *clusters* específicos.
+
+El problema que aborda este trabajo es si los homicidios de hombres y de mujeres se concentran espacialmente de la misma forma: ¿los homicidios de mujeres se agrupan en ciertos municipios vecinos, así como ocurre con la violencia homicida en general? ¿Estos *clusters* son los mismos para hombres y para mujeres? Para responder esta pregunta, este trabajo calcula los índices global (Moran, 1950) y local (Anselin, 1995) de Moran de las tasas de homicidios de mujeres y, por separado, de las tasas de homicidios de hombres, y compara los resultados de ambos sexos.
+
+# 2. Los índices de Moran
+## 2.1 Global
+El índice global de Moran $I$ mide la autocorrelación espacial de un fenómeno en toda el área de estudio con un solo valor que la resume (Moran, 1950). Toma valores aproximadamente entre $-1$ y $1$, que se interpretan como muestra la Figura 1.
+
+```{r, fig.width = 3.5, fig.height = 1, fig.cap = "Interpretación del índice global de Moran $I$."}
+# Recta numérica de I
+tibble(I = c(-1, 0, 1),
+       label = c("Dispersión", "Distribución\naleatoria",
+                 "Concentración")) %>%
+  ggplot(aes(x = I, y = 0)) +
+  annotate("segment", x = -1.2, xend = 1.2, y = 0, yend = 0,
+           color = "grey30", linewidth = 0.4,
+           arrow = arrow(ends = "both", length = unit(1.5, "mm"))) +
+  geom_point(color = "grey10", size = 1.5) +
+  geom_text(aes(label = I), vjust = 2, size = 3) +
+  geom_text(aes(label = label), vjust = -0.6,
+            lineheight = 0.9, size = 3) +
+  scale_x_continuous(limits = c(-1.5, 1.5)) +
+  scale_y_continuous(limits = c(-1, 1)) +
+  theme_void()
+```
+
+Para calcular $I$, sea $\vec{y}$ el vector de tasas de homicidio por cada 100 mil habitantes del mismo sexo de los municipios y $\vec{z}$ la versión estandarizada de $\vec{y}$. La vecindad entre municipios se representa con la matriz de pesos espaciales $W$, estandarizada por renglones: cada vecino del municipio $i$ recibe el mismo peso, igual a 1 entre el número de vecinos de $i$, por lo que cada renglón de $W$ suma 1 y $W\vec{z}$ es el promedio de los vecinos de cada municipio. Así, $I = \vec{z}^T W \vec{z} / n$ compara el valor de cada municipio con el promedio de sus vecinos y lo resume en un solo número. Este valor equivale a la pendiente de la recta de mínimos cuadrados de $W\vec{z}$ contra $\vec{z}$, $\beta = (\vec{z}^T \vec{z})^{-1} \vec{z}^T W \vec{z}$.
+
+## 2.2 Local
+A diferencia del índice global de Moran $I$, el índice local de Moran calcula un valor individual $I_i$ para cada unidad espacial $i$ en el área de estudio (en este caso, para cada municipio del país) (Anselin, 1995). De esta forma, permite identificar *clusters* específicos en el espacio con mayor o menor intensidad del fenómeno estudiado (Tabla 1).
+
+```{r}
+tibble(
+  z = c("$+$", "$-$", "$+$", "$-$"),
+  Wz = c("$+$", "$-$", "$-$", "$+$"),
+  I = c("$+$", "$+$", "$-$", "$-$"),
+  class = c("Alto-alto (\\textit{hot spot})",
+            "Bajo-bajo (\\textit{cold spot})",
+            "Alto-bajo (valor atípico)",
+            "Bajo-alto (valor atípico)")) %>%
+  kable(format = "latex", booktabs = T,
+        position = "H", escape = F, align = "cccl",
+        col.names = c("$z_i$", "$(W\\vec{z})_i$", "$I_i$",
+                      "Clasificación"),
+        caption = "Clasificación de los municipios según el índice local de Moran $I_i$")
+```
+
+El índice local de cada municipio $i$ se calcula como $I_i = z_i (W\vec{z})_i$. Un municipio es alto si su tasa está por encima de la media ($z_i > 0$) y bajo si está por debajo ($z_i < 0$); lo mismo aplica al promedio de sus vecinos, $(W\vec{z})_i$. Por lo tanto, $I_i$ es positivo cuando el municipio se parece a sus vecinos y negativo cuando es un valor atípico.
+
+# 3. Definición de vectores y matrices
+Primero, para cada sexo, definimos $\vec{y}$, nuestro vector de tasas de homicidio por cada 100 mil habitantes del mismo sexo de los municipios.
+```{r, echo = T, collapse = T}
+y_women <- homicide_rates$rate_women
+y_men <- homicide_rates$rate_men
+
+glimpse(y_women)
+```
+
+```{r, include = F}
+stopifnot(
+  length(y_women) == 2469,
+  length(y_men) == 2469,
+  all(y_women >= 0),
+  all(y_men >= 0))
+```
+
+$\vec{z}$ es el vector estandarizado, al que se le resta la media y se divide entre la desviación estándar poblacional, $\sigma$.
+```{r, echo = T, collapse = T}
+# Desviación estándar poblacional
+sd_women <- sqrt(
+  mean((y_women - mean(y_women))^2))
+sd_men <- sqrt(
+  mean((y_men - mean(y_men))^2))
+
+z_women <- (y_women - mean(y_women)) /
+  sd_women
+z_men <- (y_men - mean(y_men)) /
+  sd_men
+
+glimpse(z_women)
+```
+
+```{r, include = F}
+stopifnot(
+  length(z_women) == 2469,
+  length(z_men) == 2469,
+  mean(z_women) < 1e-10,
+  mean(z_men) < 1e-10,
+  # z^T z = n
+  isTRUE(all.equal(sum(z_women^2), 2469)),
+  isTRUE(all.equal(sum(z_men^2), 2469)))
+```
+
+Después definimos $B$, la matriz de adyacencia del grafo de municipios: $b_{ij} = 1$ si los municipios $i$ y $j$ comparten frontera o vértice (contigüidad tipo reina) y $b_{ij} = 0$ en otro caso. $D$ es la matriz diagonal con el grado de cada municipio, $d_{ii} = \sum_j b_{ij}$. En otras palabras, la diagonal de $D$ es el número total de vecinos que tiene el municipio $i$, y sus demás valores son cero. La matriz de vecindad es $W = D^{-1}B$, cuyos renglones suman 1.
+
+```{r, include = F}
+# Municipios vecinos según los polígonos del
+# Marco Geoestadístico
+mun_neighbors <- poly2nb(mun_borders, queen = T)
+
+# Matriz de adyacencia B: 1 si vecinos, 0 si no
+B <- nb2mat(mun_neighbors, style = "B")
+dimnames(B) <- list(mun_borders$cve_mun,
+                    mun_borders$cve_mun)
+
+# Matriz diagonal de grados D y matriz de
+# vecindad W
+D <- diag(rowSums(B))
+
+# Dividimos cada renglón de B entre el número
+# total de vecinos que tiene ese municipio
+W <- solve(D) %*% B
+```
+
+```{r, include = F}
+stopifnot(
+  dim(W) == c(2469, 2469),
+  # Ningún municipio sin vecinos (D sería singular)
+  all(diag(D) > 0),
+  isSymmetric(unname(B)),
+  isTRUE(all.equal(rowSums(W), rep(1, 2469), check.attributes = F)))
+```
+
+$B$, $D$ y $W$ son matrices de $n \times n$, donde $n$ representa el número de municipios en México, 2,469.
+
+Las matrices de adyacencia como $B$ son esencialmente grafos, donde cada municipio es un nodo y cada arista une dos municipios vecinos. La Figura 2 representa el grafo de vecindad de los municipios de México.
+
+```{r, fig.width = 3.5, fig.height = 2.6, fig.cap = "Grafo de vecindad: cada municipio es un nodo y cada arista une dos municipios vecinos ($w_{ij} > 0$)."}
+# Un punto dentro de cada municipio como nodo
+mun_points <- mun_borders %>%
+  st_point_on_surface() %>%
+  st_coordinates()
+
+# Aristas: pares de municipios con w_ij > 0, cada par una sola vez
+W_edges <- which(W > 0, arr.ind = T) %>%
+  as_tibble() %>%
+  filter(row < col) %>%
+  mutate(x = mun_points[row, "X"],
+         y = mun_points[row, "Y"],
+         xend = mun_points[col, "X"],
+         yend = mun_points[col, "Y"])
+
+ggplot() +
+  geom_sf(data = mun_borders, fill = NA, color = "grey85", linewidth = 0.05) +
+  geom_segment(data = W_edges, aes(x = x, y = y, xend = xend, yend = yend),
+               color = "grey20", linewidth = 0.05) +
+  geom_point(data = as_tibble(mun_points), aes(x = X, y = Y),
+             color = "grey20", size = 0.01) +
+  theme_void()
+```
+
+La Figura 3 muestra el vector estandarizado $\vec{z}$ de cada sexo por municipio. Los municipios en rojo tienen tasas de homicidio por encima de la media de su sexo y los municipios en azul, por debajo.
+
+```{r, fig.env = "figure*", fig.width = 7, fig.height = 2.7, dev = "png", dpi = 300, out.width = "100%", fig.cap = "Tasas de homicidio estandarizadas ($z$) por municipio, 2020--2024."}
+# Clases de z, las mismas para ambos sexos
+z_breaks <- c(-Inf, -0.5, -0.25, 0, 1, 3, Inf)
+z_labels <- c("< -0.5", "-0.5 a -0.25", "-0.25 a 0",
+              "0 a 1", "1 a 3", "> 3")
+z_colors <- c("#1c5cab", "#6da7ec", "#cde2fb",
+              "#f6c9c8", "#e66767", "#a8201f")
+
+mun_borders %>%
+  mutate(Mujeres = z_women, Hombres = z_men) %>%
+  pivot_longer(c(Mujeres, Hombres), names_to = "sex",
+               values_to = "z") %>%
+  mutate(sex = factor(sex, levels = c("Mujeres", "Hombres")),
+         z_class = cut(z, z_breaks, z_labels)) %>%
+  ggplot() +
+  geom_sf(aes(fill = z_class), color = NA) +
+  facet_wrap(~ sex) +
+  scale_fill_manual(values = z_colors, name = "z") +
+  theme_void() +
+  theme(legend.position = "bottom",
+        strip.text = element_text(size = 10))
+```
+
+# 4. Cálculo del índice global de Moran
+
+## 4.1 Cálculo matemático
+Calculamos el índice global de Moran $I$ de dos formas: con la fórmula $I = \vec{z}^T W \vec{z} / n$ y como la pendiente $\beta$ de la recta de mínimos cuadrados de $W\vec{z}$ contra $\vec{z}$, que obtenemos con `lm()`. Las dos formas de calcular el índice deben coincidir.
+
+### 4.1.a) Homicidios de mujeres
+```{r, echo = T, collapse = T}
+n <- length(z_women)
+
+# Índice global de Moran
+I_women <- as.numeric(
+  t(z_women) %*% W %*% z_women / n)
+I_women
+
+# Pendiente de mínimos cuadrados de Wz
+# contra z
+Wz_women <- as.numeric(W %*% z_women)
+fit_women <- lm(Wz_women ~ z_women)
+beta_women <- unname(coef(fit_women)[2])
+beta_women
+```
+
+```{r, include = F}
+stopifnot(isTRUE(all.equal(beta_women, I_women)))
+```
+
+$I = \beta =$ `r round(I_women, 4)`
+
+### 4.1.b) Homicidios de hombres
+```{r, echo = T, collapse = T}
+# Índice global de Moran
+I_men <- as.numeric(
+  t(z_men) %*% W %*% z_men / n)
+I_men
+
+# Pendiente de mínimos cuadrados de Wz
+# contra z
+Wz_men <- as.numeric(W %*% z_men)
+fit_men <- lm(Wz_men ~ z_men)
+beta_men <- unname(coef(fit_men)[2])
+beta_men
+```
+
+```{r, include = F}
+stopifnot(isTRUE(all.equal(beta_men, I_men)))
+```
+
+$I = \beta =$ `r round(I_men, 4)`
+
+## 4.2 Cálculo con paquete
+Aquí usamos la función `moran.test()` del paquete `spdep` para calcular el índice global de Moran $I$. El resultado debe coincidir con nuestros cálculos de la sección 4.1. La función también devuelve un valor $p$, el cual se puede interpretar como la probabilidad de observar un valor de $I$ igual o mayor en caso de que *no* existiera autocorrelación espacial ($H_0$), tomando en cuenta las $n$ unidades espaciales analizadas. Aquí usamos $\alpha = 0.05$ para determinar si existe autocorrelación espacial estadísticamente significativa.
+
+### 4.2.a) Homicidios de mujeres
+```{r, echo = T, collapse = T}
+# W normalizada por renglones (style = "W")
+mun_listw <- nb2listw(mun_neighbors,
+                      style = "W")
+
+test_women <- moran.test(y_women, mun_listw)
+
+# Índice global de Moran y valor p
+moran_women <- unname(test_women$estimate[1])
+moran_women
+test_women$p.value
+```
+
+### 4.2.b) Homicidios de hombres
+```{r, echo = T, collapse = T}
+test_men <- moran.test(y_men, mun_listw)
+
+# Índice global de Moran y valor p
+moran_men <- unname(test_men$estimate[1])
+moran_men
+test_men$p.value
+```
+
+## 4.3 Interpretación de los resultados
+```{r}
+tibble(
+  Método = c("$I = \\vec{z}^T W \\vec{z} / n$",
+             "$\\beta$ de \\texttt{lm()}",
+             "\\texttt{moran.test()} de \\texttt{spdep}"),
+  Hombres = c(I_men, beta_men, moran_men),
+  Mujeres = c(I_women, beta_women, moran_women)) %>%
+  kable(format = "latex", booktabs = T,
+        position = "H", escape = F, digits = 4, align = "lrr",
+        caption = "Índice global de Moran $I$ según el método de cálculo")
+```
+
+Los tres métodos de cálculo dan el mismo valor para cada sexo.
+
+```{r}
+# Valor p en notación científica de LaTeX
+format_p <- function(p) {
+  exponent <- floor(log10(p))
+  sprintf("$%.1f \\times 10^{%d}$", p / 10^exponent, exponent)
+}
+
+tibble(
+  Sexo = c("Hombres", "Mujeres"),
+  I = c(moran_men, moran_women),
+  p = format_p(c(test_men$p.value, test_women$p.value))) %>%
+  kable(format = "latex", booktabs = T,
+        position = "H", escape = F, digits = 4, align = "lrr",
+        col.names = c("Sexo", "$I$", "Valor $p$"),
+        caption = "Índice global de Moran $I$ y valor $p$ de \\texttt{moran.test()}")
+```
+
+Para ambos sexos, $p$ es mucho menor que $\alpha = 0.05$, por lo cual rechazamos $H_0$ (que los homicidios están distribuidos aleatoriamente en el espacio). En otras palabras, los homicidios de hombres y de mujeres se concentran espacialmente en ciertos municipios vecinos de una forma estadísticamente significativa.
+
+El índice global de Moran de los hombres ($I =$ `r round(I_men, 4)`) es casi el doble que el de las mujeres ($I =$ `r round(I_women, 4)`), lo que sugiere que la violencia homicida contra los hombres está más concentrada en el espacio que aquella contra las mujeres.
+
+# 5. Cálculo del índice local de Moran
+
+## 5.1 Cálculo matemático
+Calculamos el índice local de Moran $I_i$ de todos los municipios a la vez, en forma matricial. Si $Z$ es la matriz diagonal con los valores de $\vec{z}$, el vector de índices locales es $Z (W\vec{z})$, cuyo elemento $i$ es $z_i (W\vec{z})_i$. El promedio de los índices locales debe ser igual al índice global: $\frac{1}{n} \sum_i I_i = \vec{z}^T W \vec{z} / n = I$.
+
+### 5.1.a) Homicidios de mujeres
+```{r, echo = T, collapse = T}
+# Matriz diagonal con los valores de z
+Z_women <- diag(z_women)
+
+# Índice local de Moran de cada municipio
+I_local_women <- as.numeric(
+  Z_women %*% Wz_women)
+summary(I_local_women)
+
+# Su promedio es el índice global de Moran
+mean(I_local_women)
+
+stopifnot(
+  isTRUE(all.equal(I_local_women, z_women * Wz_women)),
+  isTRUE(all.equal(mean(I_local_women), I_women)))
+```
+
+$\frac{1}{n} \sum_i I_i = I =$ `r round(mean(I_local_women), 4)`
+
+### 5.1.b) Homicidios de hombres
+```{r, echo = T, collapse = T}
+# Matriz diagonal con los valores de z
+Z_men <- diag(z_men)
+
+# Índice local de Moran de cada municipio
+I_local_men <- as.numeric(
+  Z_men %*% Wz_men)
+summary(I_local_men)
+
+# Su promedio es el índice global de Moran
+mean(I_local_men)
+
+stopifnot(
+  isTRUE(all.equal(I_local_men, z_men * Wz_men)),
+  isTRUE(all.equal(mean(I_local_men), I_men)))
+```
+
+$\frac{1}{n} \sum_i I_i = I =$ `r round(mean(I_local_men), 4)`
+
+## 5.2 Cálculo con paquete
+Aquí usamos la función `localmoran()` del paquete `spdep` para calcular el índice local de Moran $I_i$ de cada municipio. El resultado debe coincidir con nuestros cálculos de la sección 5.1. La función también da el valor $p$ de cada municipio, de la prueba de que $I_i$ es distinto de su valor esperado si no hubiera autocorrelación espacial ($H_0$).
+
+### 5.2.a) Homicidios de mujeres
+```{r, echo = T, collapse = T}
+lisa_women <- localmoran(y_women, mun_listw)
+
+# Índice local de Moran de cada municipio
+moran_local_women <- unname(lisa_women[, "Ii"])
+summary(moran_local_women)
+
+# Municipios con p < 0.05
+sum(lisa_women[, 5] < 0.05)
+```
+
+```{r, include = F}
+stopifnot(isTRUE(all.equal(moran_local_women,
+                           I_local_women)))
+```
+
+### 5.2.b) Homicidios de hombres
+```{r, echo = T, collapse = T}
+lisa_men <- localmoran(y_men, mun_listw)
+
+# Índice local de Moran de cada municipio
+moran_local_men <- unname(lisa_men[, "Ii"])
+summary(moran_local_men)
+
+# Municipios con p < 0.05
+sum(lisa_men[, 5] < 0.05)
+```
+
+```{r, include = F}
+stopifnot(isTRUE(all.equal(moran_local_men,
+                           I_local_men)))
+```
+
+## 5.3 Interpretación de los resultados
+Para ambos sexos, los índices locales $I_i$ que calculamos en forma matricial coinciden con los de `localmoran()` en los `r format(n, big.mark = ",")` municipios.
+
+Para clasificar los municipios seguimos la Tabla 1: un municipio es alto si su tasa de homicidio está por encima de la media nacional de su sexo ($z_i > 0$), y sus vecinos son altos si el promedio de sus tasas también lo está ($(W\vec{z})_i > 0$). Solo clasificamos los municipios cuyo $I_i$ es estadísticamente significativo ($p < 0.05$ en `localmoran()`); los demás quedan como no significativos.
+
+```{r}
+# Clasificación de la Tabla 1, solo para p < 0.05
+lisa_classes <- c("Alto-alto", "Bajo-bajo", "Alto-bajo",
+                  "Bajo-alto", "No significativo")
+
+classify_lisa <- function(z, Wz, p) {
+  case_when(
+    p >= 0.05 ~ "No significativo",
+    z > 0 & Wz > 0 ~ "Alto-alto",
+    z < 0 & Wz < 0 ~ "Bajo-bajo",
+    z > 0 & Wz < 0 ~ "Alto-bajo",
+    z < 0 & Wz > 0 ~ "Bajo-alto") %>%
+    factor(levels = lisa_classes)
+}
+
+lisa_map <- mun_borders %>%
+  mutate(Mujeres = classify_lisa(z_women, Wz_women,
+                                 lisa_women[, 5]),
+         Hombres = classify_lisa(z_men, Wz_men,
+                                 lisa_men[, 5])) %>%
+  pivot_longer(c(Mujeres, Hombres), names_to = "sex",
+               values_to = "lisa_class") %>%
+  mutate(sex = factor(sex, levels = c("Mujeres", "Hombres")))
+
+stopifnot(!anyNA(lisa_map$lisa_class))
+
+lisa_counts <- lisa_map %>%
+  st_drop_geometry() %>%
+  count(lisa_class, sex, .drop = F) %>%
+  pivot_wider(names_from = sex, values_from = n)
+
+lisa_counts %>%
+  kable(format = "latex", booktabs = T,
+        position = "H", align = "lrr",
+        col.names = c("Clasificación", "Mujeres", "Hombres"),
+        caption = "Número de municipios según la clasificación del índice local de Moran $I_i$")
+```
+
+```{r, include = F}
+# Municipios alto-alto por sexo y para ambos
+hot_women <- lisa_counts$Mujeres[lisa_counts$lisa_class == "Alto-alto"]
+hot_men <- lisa_counts$Hombres[lisa_counts$lisa_class == "Alto-alto"]
+hot_both <- sum(
+  classify_lisa(z_women, Wz_women, lisa_women[, 5]) == "Alto-alto" &
+    classify_lisa(z_men, Wz_men, lisa_men[, 5]) == "Alto-alto")
+```
+
+La Tabla 4 y la Figura 4 muestran que hay `r hot_men` municipios alto-alto (*hot spots*) de homicidios de hombres y `r hot_women` de homicidios de mujeres. Casi no hay *clusters* bajo-bajo significativos: muchos municipios no registraron homicidios, sobre todo de mujeres, por lo que los valores bajos son muy parecidos entre sí y sus $I_i$ son pequeños.
+
+```{r, fig.env = "figure*", fig.width = 7, fig.height = 2.7, dev = "png", dpi = 300, out.width = "100%", fig.cap = "Clasificación de los municipios según el índice local de Moran $I_i$ ($p < 0.05$), 2020--2024."}
+lisa_colors <- c("Alto-alto" = "#c8302f", "Bajo-bajo" = "#1c5cab",
+                 "Alto-bajo" = "#f0a19f", "Bajo-alto" = "#9ec5f4",
+                 "No significativo" = "#e9e8e4")
+
+ggplot(lisa_map) +
+  geom_sf(aes(fill = lisa_class), color = NA) +
+  facet_wrap(~ sex) +
+  scale_fill_manual(values = lisa_colors, name = NULL) +
+  theme_void() +
+  theme(legend.position = "bottom",
+        strip.text = element_text(size = 10))
+```
+
+```{r, include = F}
+# Hot spots (alto-alto) de cada sexo
+hot_spot_women <- classify_lisa(z_women, Wz_women,
+                                lisa_women[, 5]) == "Alto-alto"
+hot_spot_men <- classify_lisa(z_men, Wz_men,
+                              lisa_men[, 5]) == "Alto-alto"
+
+# Porcentaje de los hot spots de un sexo que también lo son del otro
+pct_women_also_men <- 100 * hot_both / hot_women
+pct_men_also_women <- 100 * hot_both / hot_men
+
+stopifnot(
+  sum(hot_spot_women) == hot_women,
+  sum(hot_spot_men) == hot_men,
+  sum(hot_spot_women & hot_spot_men) == hot_both)
+```
+
+```{r, fig.width = 3.5, fig.height = 2.6, dev = "png", dpi = 300, out.width = "100%", fig.cap = "Municipios alto-alto (\\textit{hot spots}) de homicidios según el sexo de las víctimas, 2020--2024."}
+hot_spot_classes <- c("Ambos sexos", "Solo mujeres",
+                      "Solo hombres", "Ninguno")
+# Rojo: ambos; morado: mujeres; verde: hombres
+hot_spot_colors <- c("#b2182b", "#9970ab", "#5aae61", "#e9e8e4")
+names(hot_spot_colors) <- hot_spot_classes
+
+mun_borders %>%
+  mutate(hot_spot = case_when(
+    hot_spot_women & hot_spot_men ~ "Ambos sexos",
+    hot_spot_women ~ "Solo mujeres",
+    hot_spot_men ~ "Solo hombres",
+    T ~ "Ninguno") %>%
+      factor(levels = hot_spot_classes)) %>%
+  ggplot() +
+  geom_sf(aes(fill = hot_spot), color = NA) +
+  scale_fill_manual(values = hot_spot_colors, name = NULL) +
+  theme_void() +
+  theme(legend.position = "bottom",
+        legend.text = element_text(size = 7),
+        legend.key.size = unit(3, "mm"))
+```
+La Figura 5 compara los *hot spots* de ambos sexos. De los `r hot_women` *hot spots* de homicidios de mujeres, `r hot_both` (`r round(pct_women_also_men, 1)`%) también son *hot spots* de homicidios de hombres. En cambio, de los `r hot_men` *hot spots* de homicidios de hombres, solo `r round(pct_men_also_women, 1)`% también lo son de homicidios de mujeres.
+
+Establecer qué tanto la violencia homicida contra las mujeres "responde" a la violencia homicida contra los hombres va más allá del alcance de este proyecto. No obstante, considerando lo anterior, sí podemos decir que la mayoría de los lugares donde se concentra la violencia letal contra las mujeres son lugares donde también se concentra la violencia letal contra los hombres. (Lo contrario no se cumple.)
+
+Este ejercicio reafirma el argumento de Data Cívica y del CIDE de que los asesinatos de las mujeres no se deben tratar como un fenómeno aislado del contexto de violencia generalizada en el país (es decir, violencia que tiene como víctimas a hombres en su mayoría). Por lo tanto, para que México sea un país más seguro para las mujeres, no basta con abordar condiciones específicas de ellas. Además de esto, será imprescindible que la política pública enfrente de manera más amplia el contexto actual de violencia ejercida contra sus residentes.
+
+# 6. Conclusión
+Más allá de los hallazgos más puntuales y temáticos discutidos en las secciones de "Interpretación de los resultados", este proyecto me ayudó a aterrizar mi comprensión de los índices global y local de Moran. Había encontrado estas medidas de concentración espacial repetidas veces en la literatura, pero nunca entendí por completo cómo se calculaban, más allá de solo aplicar una función predefinida.
+
+Al aplicar conceptos claves de nuestra clase comprendí cómo se calculan. Usé los dos conceptos obligatorios: la representación con vectores, matrices y grafos (los vectores $\vec{y}$ y $\vec{z}$, las matrices $B$, $D$ y $W$, y el grafo de vecindad) y la resta y los productos de vectores y matrices ($\vec{y} - \bar{y}$, $W\vec{z}$, $\vec{z}^T W \vec{z}$ y $Z(W\vec{z})$). También usé la transpuesta y la inversa ($\vec{z}^T$, $D^{-1}$ y $(\vec{z}^T \vec{z})^{-1}$), la transformación lineal definida por $W$, un modelo lineal y su solución por mínimos cuadrados (la recta de $W\vec{z}$ contra $\vec{z}$), y las vecindades y el grado de los municipios en el grafo (la matriz $D$). De esta forma pude entender que el índice local de Moran para cada municipio $i$ es el producto de su tasa estandarizada de homicidios (en este caso), $z_i$, y el promedio de las tasas estandarizadas de sus vecinos, $(W\vec{z})_i$. Más que indicar una tasa alta o baja en sí, el índice local de Moran es una medida de qué tanto este municipio se parece a sus vecinos.
+
+El índice global de Moran es el promedio del índice local de cada municipio, también igual a la pendiente de la recta de mínimos cuadrados de $W\vec{z}$ (promedio de vecinos de $i$) contra $\vec{z}$ (valor estandarizado en $i$). Además de confirmar que coinciden los cálculos, ahora entiendo por qué $I$ equivale a esta pendiente: si existe concentración espacial, debe haber una relación positiva entre $W\vec{z}$ y $\vec{z}$, es decir, cuanto mayor el promedio de los vecinos de un municipio, mayor su propio valor. Por esto, si un aumento de una unidad en $z$ corresponde a un aumento de una unidad en $W\vec{z}$, la pendiente de la recta de mínimos cuadrados ($I$) tendría un valor de aproximadamente 1.
+
+Este ejercicio se me hizo muy útil no solo para examinar de dónde vienen los índices de Moran, sino también para identificar patrones espaciales importantes en la violencia homicida contra las mujeres. Ahora que me siento cómoda interpretando y aplicando tanto $I$ como $I_i$, me gustaría aplicar estas medidas de concentración espacial a futuros análisis que realice.
+
+# Código y anexos
+El presente documento se generó con un archivo RMarkdown. El código utilizado para este análisis se encuentra en este <!--TODO: create repo & add link--> repositorio de GitHub.
+
+Se consultó a Claude Code, con el modelo Claude Opus 5.5 (Anthropic, 2026), para apoyo en la elaboración de este proyecto, sobre todo para formatear fórmulas, crear mapas y generar código (tanto para la limpieza de datos antes del análisis como para el análisis en sí en el `.Rmd` final). El contenido de mis conversaciones con Claude en el marco de este proyecto se puede encontrar en `context/ai_conversations.md` en el repo de GitHub.
+
+# Referencias
+\setlength{\parindent}{-1.5em}\setlength{\leftskip}{1.5em}\setlength{\parskip}{4pt}\hspace*{-1.5em}Anselin, L. (1995). Local indicators of spatial association—LISA. *Geographical Analysis, 27*(2), 93–115. <https://doi.org/10.1111/j.1538-4632.1995.tb00338.x>
+
+Anthropic. (2026). *Claude Code* (versión 2.1.311, modelo Claude Opus 5.5) [Modelo de lenguaje de gran escala]. <https://claude.com/claude-code>
+
+Data Cívica y Centro de Investigación y Docencia Económicas. (2019). *Claves para entender y prevenir los asesinatos de mujeres en México*. <https://media.datacivica.org/pdf/claves-para-entender-y-prevenir-los-asesinatos-de-mujeres-en-mexico.pdf>
+
+Instituto Nacional de Estadística y Geografía [INEGI]. (2025). *Estadísticas de Defunciones Registradas (EDR)* [Conjunto de datos]. <https://www.inegi.org.mx/programas/edr/>
+
+Moran, P. A. P. (1950). Notes on continuous stochastic phenomena. *Biometrika, 37*(1/2), 17–23.
+
+Osorio, J. (2015). The contagion of drug violence: Spatiotemporal dynamics of the Mexican war on drugs. *Journal of Conflict Resolution, 59*(8), 1403–1432. <https://doi.org/10.1177/0022002715587048>
+
+<!-- done. -->

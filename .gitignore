@@ -1,0 +1,16 @@
+# Sesión de R
+.Rhistory
+.RData
+.Rproj.user/
+
+# macOS
+.DS_Store
+
+# Datos crudos (se descargan del INEGI)
+clean/input/*
+write/input/00mun.*
+
+# Datos generados: los CSV limpios de clean/output/ sí se suben; de
+# write/output/ solo se sube el PDF
+write/output/*
+!write/output/*.pdf

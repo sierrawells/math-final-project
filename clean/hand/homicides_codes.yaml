@@ -1,0 +1,39 @@
+# Variables y códigos de la tabla DEFUN de las EDR (INEGI)
+# Basado en dataton-dc-2024 (import/ y clean/). Revisado con los descriptores
+# de archivos de 2020 a 2024: los nombres y códigos de abajo no cambiaron,
+# salvo el nombre del tipo de defunción (ver rename).
+
+# Nuevo nombre: nombre original (clean_names() ya aplicado)
+# Solo 2020-2021 usan presunto; desde 2022 la variable ya se llama tipo_defun
+rename:
+  tipo_defun: presunto
+
+# Variables que se conservan
+keep:
+  - ent_ocurr
+  - mun_ocurr
+  - sexo
+  - anio_ocur
+  - tipo_defun
+
+# tipo_defun (presunto) == 2 es homicidio
+homicide_code: 2
+
+# Códigos de ent_ocurr para defunciones ocurridas fuera de México (solo
+# aparecen en 2020-2021): 33 Estados Unidos, 34 otros países de
+# Latinoamérica, 35 otros países. Se eliminan.
+abroad_codes:
+  - 33
+  - 34
+  - 35
+
+# Códigos de "no especificado" que pasan a NA
+na_codes:
+  ent_ocurr: 99
+  mun_ocurr: 999
+  anio_ocur: 9999
+
+# Códigos de sexo (cualquier otro valor pasa a NA)
+sex:
+  1: Hombre
+  2: Mujer
