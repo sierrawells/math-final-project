@@ -4,7 +4,7 @@
 
 Proyecto final de Matemáticas (MCIG, CentroGeo). Pregunta si los homicidios de hombres y de mujeres se concentran espacialmente de la misma forma. Para responderla, calcula los índices de Moran global y local (LISA) en forma matricial para cada sexo y compara los resultados, con tasas municipales por sexo de 2020 a 2024. Usa las Estadísticas de Defunciones Registradas (EDR) del INEGI por municipio de ocurrencia, la población por municipio y sexo, y el Marco Geoestadístico del INEGI. El resultado es un reporte en PDF hecho con R Markdown.
 
-El proyecto está organizado en dos tareas, `clean` y `write`. El contexto del proyecto (requisitos, decisiones y literatura) está en `context/CLAUDE.md`.
+El proyecto está organizado en dos tareas, `clean` y `write`.
 
 ## Directorios principales
 
