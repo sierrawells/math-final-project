@@ -14,3 +14,6 @@ write/input/00mun.*
 # write/output/ solo se sube el PDF
 write/output/*
 !write/output/*.pdf
+
+# Notas de trabajo (solo locales)
+context/CLAUDE.md

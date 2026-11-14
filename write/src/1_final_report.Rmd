@@ -580,7 +580,7 @@ El índice global de Moran es el promedio del índice local de cada municipio, t
 Este ejercicio se me hizo muy útil no solo para examinar de dónde vienen los índices de Moran, sino también para identificar patrones espaciales importantes en la violencia homicida contra las mujeres. Ahora que me siento cómoda interpretando y aplicando tanto $I$ como $I_i$, me gustaría aplicar estas medidas de concentración espacial a futuros análisis que realice.
 
 # Código y anexos
-El presente documento se generó con un archivo RMarkdown. El código utilizado para este análisis se encuentra en este <!--TODO: create repo & add link--> repositorio de GitHub.
+El presente documento se generó con un archivo RMarkdown. El código utilizado para este análisis se encuentra en [este](https://github.com/sierrawells/math-final-project/tree/main) repositorio de GitHub.
 
 Se consultó a Claude Code, con el modelo Claude Opus 5.5 (Anthropic, 2026), para apoyo en la elaboración de este proyecto, sobre todo para formatear fórmulas, crear mapas y generar código (tanto para la limpieza de datos antes del análisis como para el análisis en sí en el `.Rmd` final). El contenido de mis conversaciones con Claude en el marco de este proyecto se puede encontrar en `context/ai_conversations.md` en el repo de GitHub.
 
